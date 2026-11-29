@@ -9,7 +9,7 @@ on:
         description: "Date to check (YYYY-MM-DD). Leave blank for today."
         required: false
       mode:
-        description: "daily = normal shortlist, backtest = test the rules on past matches"
+        description: "daily = normal shortlist, backtest = test the rules on past matches, settle = mark results only"
         required: false
         default: daily
       backtest_days:
@@ -43,7 +43,11 @@ jobs:
           RUN_DATE: ${{ github.event.inputs.run_date }}
           BACKTEST_DAYS: ${{ github.event.inputs.backtest_days }}
         run: |
-          if [ "${{ github.event.inputs.mode }}" = "backtest" ]; then python backtest.py; else python run.py; fi
+          case "${{ github.event.inputs.mode }}" in
+            backtest) python backtest.py ;;
+            settle) python settle.py ;;
+            *) python run.py ;;
+          esac
       - name: Save results and publish page
         run: |
           git config user.name "shortlist-bot"
