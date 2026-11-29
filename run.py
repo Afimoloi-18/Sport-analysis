@@ -22,6 +22,10 @@ def main():
         print(msg, flush=True)
         lines.append(msg)
 
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and os.path.exists(f"data/picks/{day}.json"):
+        print(f"List for {day} already exists; scheduled run skipped so it is not overwritten")
+        return 0
+
     picks, cuts, checked, excluded = [], [], 0, 0
     rows = ledger.read()
     key = os.environ.get("API_FOOTBALL_KEY")
