@@ -4,32 +4,32 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-11-27,1649281,2026-11-27T17:00:00+00:00,Libya,Premier League,Al-Madina,Al Shomooa SC,home,1X,2,,3-1,won
 2026-11-27,1576025,2026-11-27T19:45:00+00:00,Wales,Premier League,Flint Town United,The New Saints,away,X2,3,,0-4,won
 2026-11-27,1641943,2026-11-28T08:00:00+00:00,Laos,Lao League,Ezra,Namtha United,home,1,3,,2-0,won
-2026-11-27,1552240,2026-11-28T17:45:00+00:00,Netherlands,Eredivisie,PSV Eindhoven,GO Ahead Eagles,home,1,3,,,pending
+2026-11-27,1552240,2026-11-28T17:45:00+00:00,Netherlands,Eredivisie,PSV Eindhoven,GO Ahead Eagles,home,1,3,,4-0,won
 2026-11-27,1649500,2026-11-28T01:00:00+00:00,USA,Major League Soccer,Columbus Crew,Inter Miami,home,1,3,,1-0,won
 2026-11-27,1516197,2026-11-28T11:15:00+00:00,Uzbekistan,Super League,Neftchi,Dinamo Samarqand,home,1,3,,2-2,lost
-2026-11-27,1585369,2026-11-28T15:00:00+00:00,England,National League,Boreham Wood,Gateshead,home,1,3,,,pending
-2026-11-27,1603081,2026-11-28T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Ahli Jeddah,Al Taawon,home,1,3,,,pending
-2026-11-27,1570470,2026-11-28T20:00:00+00:00,Spain,La Liga,Real Madrid,Alaves,home,1,3,,,pending
+2026-11-27,1585369,2026-11-28T15:00:00+00:00,England,National League,Boreham Wood,Gateshead,home,1,3,,3-1,won
+2026-11-27,1603081,2026-11-28T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Ahli Jeddah,Al Taawon,home,1,3,,3-1,won
+2026-11-27,1570470,2026-11-28T20:00:00+00:00,Spain,La Liga,Real Madrid,Alaves,home,1,3,,1-2,void (red card)
 2026-11-27,1634866,2026-11-28T09:00:00+00:00,Myanmar,National League,Shan United,Sagaing United,home,1,3,,4-0,won
 2026-11-26,1577598,2026-11-26T16:00:00+00:00,Russia,First League,Nizhny Novgorod,Tekstilshchik,home,1X,2,,1-2,void (red card)
 2026-11-29,1635108,2026-11-29T16:30:00+00:00,Bosnia,Premijer Liga,Borac Banja Luka,FK Sarajevo,home,1,3,1.65,,pending
 2026-11-29,1637728,2026-11-29T12:00:00+00:00,Indonesia,Liga 2,Tornado Pekanbaru,Persiba Balikpapan,home,1,3,,,pending
 2026-11-29,1560086,2026-11-29T12:00:00+00:00,Czech-Republic,Czech Liga,Slavia Praha,Baník Ostrava,home,1,3,1.25,,pending
 2026-11-29,1651631,2026-11-29T20:00:00+00:00,Argentina,Liga Profesional Argentina,Rosario Central,Barracas Central,home,1,3,1.5,,pending
-2026-11-29,1555831,2026-11-29T05:00:00+00:00,Japan,J3 League,Fukushima United,Gainare Tottori,home,1X,3,1.29,,pending
-2026-11-29,1647135,2026-11-29T00:30:00+00:00,Aruba,Division di Honor,Britannia,Estrella,home,1X,2,,,pending
-2026-11-29,1651112,2026-11-29T01:30:00+00:00,Panama,Liga Panameña de Fútbol,Plaza Amador,Tauro FC,home,1X,2,1.22,,pending
+2026-11-29,1555831,2026-11-29T05:00:00+00:00,Japan,J3 League,Fukushima United,Gainare Tottori,home,1X,3,1.29,0-0,won
+2026-11-29,1647135,2026-11-29T00:30:00+00:00,Aruba,Division di Honor,Britannia,Estrella,home,1X,2,,2-0,won
+2026-11-29,1651112,2026-11-29T01:30:00+00:00,Panama,Liga Panameña de Fútbol,Plaza Amador,Tauro FC,home,1X,2,1.22,3-1,void (red card)
 2026-11-29,1652949,2026-11-29T13:00:00+00:00,Sudan,Sudani Premier League,Al-Merreikh II,Al Nasr Omdurman,home,1X,2,,,pending
-2026-11-29,1641947,2026-11-29T08:00:00+00:00,Laos,Lao League,Salavan United,Champasak United,home,1X,2,,,pending
+2026-11-29,1641947,2026-11-29T08:00:00+00:00,Laos,Lao League,Salavan United,Champasak United,home,1X,2,,5-1,won
 2026-11-29,1558051,2026-11-29T16:30:00+00:00,Slovenia,1. SNL,Koper,Celje,home,1X,2,1.5,,pending
 2026-11-29,1576248,2026-11-29T12:30:00+00:00,Germany,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,home,1X,2,1.2,,pending
 2026-11-29,1604072,2026-11-29T12:30:00+00:00,Saudi-Arabia,Division 1,Damac,Al Jeel,home,1X,2,,,pending
 2026-11-29,1628050,2026-11-29T14:00:00+00:00,Iraq,Iraqi League,Al-Jolan SC,Erbil,home,1X,2,,,pending
 2026-11-29,1651863,2026-11-29T14:00:00+00:00,Lesotho,Premier League,Lijabatho,LMPS,home,1X,2,,,pending
-2026-11-29,1652982,2026-11-29T01:00:00+00:00,Nicaragua,Primera Division,Real Estelí,H&H Export,home,1X,2,,,pending
+2026-11-29,1652982,2026-11-29T01:00:00+00:00,Nicaragua,Primera Division,Real Estelí,H&H Export,home,1X,2,,4-0,won
 2026-11-29,1575549,2026-11-29T20:30:00+00:00,Portugal,Primeira Liga,FC Porto,Sporting CP,home,1X,2,1.25,,pending
-2026-11-29,1651633,2026-11-28T22:00:00+00:00,Venezuela,Segunda División,Deportivo Lara,Fundación Lara Deportiva,home,1X,2,,,pending
-2026-11-29,1606791,2026-11-29T05:00:00+00:00,Japan,J2 League,Tegevajaro Miyazaki,Sagan Tosu,home,1X,2,1.29,,pending
+2026-11-29,1651633,2026-11-28T22:00:00+00:00,Venezuela,Segunda División,Deportivo Lara,Fundación Lara Deportiva,home,1X,2,,1-0,void (red card)
+2026-11-29,1606791,2026-11-29T05:00:00+00:00,Japan,J2 League,Tegevajaro Miyazaki,Sagan Tosu,home,1X,2,1.29,1-2,void (red card)
 2026-11-29,1639118,2026-11-29T12:30:00+00:00,Philippines,PFL,Mendiola,Philippine Army,home,1X,2,,,pending
 2026-11-29,1630270,2026-11-29T13:00:00+00:00,Moldova,Super Liga,Petrocub,Politehnica UTM,home,1X,2,,,pending
 2026-11-29,1581571,2026-11-29T15:00:00+00:00,Armenia,Premier League,Pyunik Yerevan,Ararat,home,1X,2,,,pending
@@ -47,10 +47,10 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-11-28,1640130,2026-11-28T08:30:00+00:00,Bangladesh,Premier League,City Club,PWD Sports Club,home,1X,2,,3-2,won
 2026-11-28,1637727,2026-11-28T12:00:00+00:00,Indonesia,Liga 2,PSPS,Persikad Depok FC,home,1X,2,1.22,3-0,won
 2026-11-28,1526042,2026-11-28T10:00:00+00:00,Belarus,Premier League,Naftan,Dinamo Minsk,away,X2,3,,1-2,won
-2026-11-28,1552234,2026-11-28T20:00:00+00:00,Netherlands,Eredivisie,Cambuur,Sparta Rotterdam,home,1X,2,1.3,,pending
-2026-11-28,1494816,2026-11-28T17:00:00+00:00,Norway,Eliteserien,Rosenborg,Molde,home,1X,2,1.29,,pending
-2026-11-28,1649499,2026-11-28T17:30:00+00:00,USA,Major League Soccer,Charlotte,Chicago Fire,home,1X,2,1.57,,pending
-2026-11-28,1563296,2026-11-28T15:00:00+00:00,England,Championship,West Brom,Bristol City,home,1X,2,1.2,,pending
-2026-11-28,1551606,2026-11-28T14:30:00+00:00,Slovakia,Super Liga,Komárno,Žilina,away,X2,3,1.4,,pending
-2026-11-28,1551607,2026-11-28T14:30:00+00:00,Slovakia,Super Liga,Podbrezová,Dunajska Streda,away,X2,3,1.22,,pending
-2026-11-28,1651857,2026-11-28T11:00:00+00:00,Lesotho,Premier League,Machokha,Bantu,away,X2,3,,,pending
+2026-11-28,1552234,2026-11-28T20:00:00+00:00,Netherlands,Eredivisie,Cambuur,Sparta Rotterdam,home,1X,2,1.3,2-2,won
+2026-11-28,1494816,2026-11-28T17:00:00+00:00,Norway,Eliteserien,Rosenborg,Molde,home,1X,2,1.29,2-1,won
+2026-11-28,1649499,2026-11-28T17:30:00+00:00,USA,Major League Soccer,Charlotte,Chicago Fire,home,1X,2,1.57,2-1,won
+2026-11-28,1563296,2026-11-28T15:00:00+00:00,England,Championship,West Brom,Bristol City,home,1X,2,1.2,1-0,void (red card)
+2026-11-28,1551606,2026-11-28T14:30:00+00:00,Slovakia,Super Liga,Komárno,Žilina,away,X2,3,1.4,0-3,won
+2026-11-28,1551607,2026-11-28T14:30:00+00:00,Slovakia,Super Liga,Podbrezová,Dunajska Streda,away,X2,3,1.22,1-1,won
+2026-11-28,1651857,2026-11-28T11:00:00+00:00,Lesotho,Premier League,Machokha,Bantu,away,X2,3,,1-3,won
