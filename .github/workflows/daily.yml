@@ -2,8 +2,8 @@ name: Daily shortlist
 
 on:
   schedule:
-    - cron: "23 3 * * *"  # 05:23 SA time (GitHub often runs scheduled jobs late; off-peak minutes help)
-    - cron: "41 4 * * *"  # 06:41 SA time backup: skipped if the day's list already exists
+    - cron: "23 3 * * 1,6,0"  # Mon (whole week), Sat, Sun: 05:23 SA time (GitHub often runs scheduled jobs late; off-peak minutes help)
+    - cron: "41 4 * * 1,6,0"  # 06:41 SA time backup: skipped if the day's list already exists
   workflow_dispatch:       # "Run workflow" button for a manual run
     inputs:
       run_date:

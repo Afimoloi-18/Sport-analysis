@@ -100,5 +100,6 @@
   "include_only_league_ids": [],
   "min_picks": 12,
   "top_up_days": 1,
-  "min_odds": 1.2
+  "min_odds": 1.2,
+  "monday_span_days": 5
 }

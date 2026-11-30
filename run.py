@@ -40,14 +40,17 @@ def main():
             filt = Filter(cfg, league_types)
 
             league_games, extras, skipped = {}, {}, 0
-            days = [day]
-            if cfg.get("top_up_days", 1) > 0:
-                d0 = date.fromisoformat(day)
-                days += [(d0 + timedelta(days=i)).isoformat() for i in range(1, cfg.get("top_up_days", 1) + 1)]
+            d0 = date.fromisoformat(day)
+            batch = d0.weekday() == 0 and cfg.get("monday_span_days", 5) > 1  # Monday: whole working week
+            if batch:
+                days = [(d0 + timedelta(days=i)).isoformat() for i in range(cfg["monday_span_days"])]
+                log(f"Monday batch: {days[0]} to {days[-1]}")
+            else:
+                days = [day] + [(d0 + timedelta(days=i)).isoformat() for i in range(1, cfg.get("top_up_days", 1) + 1)]
             for i, d in enumerate(days):
-                if i > 0 and len(picks) >= cfg.get("min_picks", 12):
+                if not batch and i > 0 and len(picks) >= cfg.get("min_picks", 12):
                     break
-                if i > 0:
+                if not batch and i > 0:
                     log(f"Only {len(picks)} picks, topping up with {d}")
                 fixtures = [norm(x) for x in api.get("/fixtures", date=d, timezone=tz)]
                 upcoming = [f for f in fixtures if f["status"] == "NS"]
