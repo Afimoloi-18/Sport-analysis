@@ -12,7 +12,9 @@
     "form_last_n": 5,
     "form_min_wins": 3,
     "form_max_losses": 1,
-    "straight_win_min_goals": 12
+    "straight_win_min_goals": 12,
+    "straight_win_min_ppg_gap": 1.0,
+    "away_max_conceded5": 5
   },
   "exclude_league_name_patterns": [
     "wom[ae]n",

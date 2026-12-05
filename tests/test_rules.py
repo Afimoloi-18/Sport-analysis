@@ -39,6 +39,16 @@ class Rules(unittest.TestCase):
         ev = rules.evaluate(FIX, strong_home(), cfg)
         self.assertEqual((ev["verdict"], ev["home"]["score"]), ("1X", 3))
 
+    def test_straight_win_needs_ppg_gap(self):
+        ev = rules.evaluate(FIX, strong_home(), dict(CFG, straight_win_min_ppg_gap=2.0))  # gap is 1.33
+        self.assertEqual(ev["verdict"], "1X")
+
+    def test_leaky_away_side_is_cut(self):
+        fx = dict(FIX, home_id=2, away_id=1, home="T2", away="T1")
+        ev = rules.evaluate(fx, strong_home(), dict(CFG, away_max_conceded5=3))  # team 1 conceded 4
+        self.assertIsNone(ev["verdict"])
+        self.assertIn("leaky", ev["reason"])
+
     def test_gate_fail_cuts(self):
         games = [x for x in strong_home()]
         for x in games:  # team 1 home goals -> 1 each, so 1+2+1+1+2 = 7 in last 5

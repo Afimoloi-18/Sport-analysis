@@ -11,7 +11,7 @@ Rulebook (agreed):
   Rule 2 H2H: last 3 league meetings within current + previous season; >= 2 wins.
          Fewer than 2 meetings in the window = fail.
   Rule 3 form: last 5 league games, >= 3 wins and <= 1 loss.
-  Verdict  Home 3/3 with 12+ goals = 1, other home 3/3 = 1X | Home 2/3 = 1X | Away 3/3 = X2 | Away 2/3 = cut | < 2/3 = cut.
+  Verdict  Home 3/3 with 12+ goals and season PPG 1.0+ above opponent = 1, other home 3/3 = 1X | Home 2/3 = 1X | Away 3/3 with <= 5 conceded in last 5 = X2 | Away 2/3 = cut | < 2/3 = cut.
   Ranking  home 1, then home 1X, then away X2.
 """
 
@@ -36,6 +36,17 @@ def last_games(games, team_id, before, n):
     mine = [g for g in games if (g["home_id"] == team_id or g["away_id"] == team_id) and g["date"] < before]
     mine.sort(key=lambda g: g["date"], reverse=True)
     return mine[:n]
+
+
+def ppg(games, team_id, season, before):
+    gs = [g for g in games if g["season"] == season and g["date"] < before and team_id in (g["home_id"], g["away_id"])]
+    if not gs:
+        return None
+    return round(sum({"W": 3, "D": 1, "L": 0}[outcome(g, team_id)[0]] for g in gs) / len(gs), 2)
+
+
+def conceded(games, team_id):
+    return sum(outcome(g, team_id)[2] for g in games)
 
 
 def gate(games5, team_id, cfg):
@@ -130,6 +141,11 @@ def evaluate(fixture, games, cfg):
         side[key] = {"gate": gt, "form": fm, "r1": r1, "r2": r2, "r3": r3, "score": int(r1) + int(r2) + int(r3)}
 
     H, A = side["home"], side["away"]
+    hp, ap = ppg(games, h, fixture["season"], before), ppg(games, a, fixture["season"], before)
+    gap = round(hp - ap, 2) if hp is not None and ap is not None else None
+    H["ppg"], A["ppg"] = hp, ap
+    A["conceded5"] = conceded(a5, a)
+    H["conceded5"] = conceded(h5, h)
     home_ok = H["gate"]["pass"] and H["score"] >= 2
     away_live = A["gate"]["pass"] and A["score"] >= 2
 
@@ -137,10 +153,14 @@ def evaluate(fixture, games, cfg):
     if home_ok and away_live:
         reason = "Conflict: both teams pass 2+ rules"
     elif home_ok:
-        straight = H["score"] == 3 and H["gate"]["goals"] >= cfg.get("straight_win_min_goals", 0)
+        straight = (H["score"] == 3 and H["gate"]["goals"] >= cfg.get("straight_win_min_goals", 0)
+                    and gap is not None and gap >= cfg.get("straight_win_min_ppg_gap", 0))
         backed, verdict = "home", ("1" if straight else "1X")
     elif A["gate"]["pass"] and A["score"] == 3:
-        backed, verdict = "away", "X2"
+        if A["conceded5"] <= cfg.get("away_max_conceded5", 99):
+            backed, verdict = "away", "X2"
+        else:
+            reason = f'Away 3/3 but leaky defence ({A["conceded5"]} conceded in last 5)'
     else:
         reason = _cut_reason(H, A)
 
@@ -153,6 +173,7 @@ def evaluate(fixture, games, cfg):
         "common": co,
         "h2h": hh,
         "history": {"home_games": len(h10), "away_games": len(a10)},
+        "ppg_gap": gap,
     }
 
 
