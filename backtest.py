@@ -53,7 +53,7 @@ def main():
                 if not league_games[lid]:
                     continue
                 ev = rules.evaluate(f, league_games[lid], R)
-                matches.append({"day": d, "f": f, "ev": ev, "r": res(f["hg"], f["ag"])})
+                matches.append({"day": d, "f": f, "ev": ev, "r": res(f["hg"], f["ag"]), "games": league_games[lid]})
             print(d, len(done), "matches, calls so far", api.calls, flush=True)
     except (BudgetExceeded, PlanError, ApiError) as ex:
         notes.append(f"Stopped early: {ex}")
@@ -68,6 +68,8 @@ def main():
         notes.append(f"Red-card check incomplete: {ex}")
 
     out = analyse(matches)
+    for m in matches:
+        m.pop("games", None)
     out["red_void"] = voided
     out.update({"days": days_back, "end": end.isoformat(), "notes": notes, "calls": api.calls})
     os.makedirs("data", exist_ok=True)
@@ -151,6 +153,7 @@ def analyse(M):
     for m in picks:
         by[m["f"]["country"]].append(hit(m["ev"]["verdict"], m["r"]))
     o["countries"] = sorted(([k, rate(v)] for k, v in by.items()), key=lambda kv: -kv[1]["n"])[:25]
+    o["features"] = [features(m) for m in picks]
     o["pick_list"] = [
         {"day": m["day"], "home": m["f"]["home"], "away": m["f"]["away"], "country": m["f"]["country"],
          "league": m["f"]["league"], "bet": m["ev"]["verdict"], "score": f'{m["f"]["hg"]}-{m["f"]["ag"]}',
@@ -207,3 +210,40 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}td,th{{text-align:lef
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+def _ppg(games, tid, season, before):
+    gs = [g for g in games if g["season"] == season and g["date"] < before and tid in (g["home_id"], g["away_id"])]
+    if not gs:
+        return None, 0
+    pts = 0
+    for g in gs:
+        r = rules.outcome(g, tid)[0]
+        pts += 3 if r == "W" else 1 if r == "D" else 0
+    return round(pts / len(gs), 2), len(gs)
+
+
+def features(m):
+    f, ev = m["f"], m["ev"]
+    b = ev["backed"]
+    o = "away" if b == "home" else "home"
+    bid, oid = f[f"{b}_id"], f[f"{o}_id"]
+    G = m["games"]
+    b5 = rules.last_games(G, bid, f["date"], 5)
+    o5 = rules.last_games(G, oid, f["date"], 5)
+    conc = lambda gs, t: sum(rules.outcome(g, t)[2] for g in gs)
+    scored = lambda gs, t: sum(rules.outcome(g, t)[1] for g in gs)
+    bp, bn = _ppg(G, bid, f["season"], f["date"])
+    op, on = _ppg(G, oid, f["season"], f["date"])
+    won = hit(ev["verdict"], m["r"])
+    return {
+        "day": m["day"], "match": f'{f["home"]} v {f["away"]}', "country": f["country"], "league": f["league"],
+        "bet": ev["verdict"], "side": b, "score": f'{f["hg"]}-{f["ag"]}', "result": m["r"], "won": won,
+        "rules": ev[b]["score"], "b_goals5": ev[b]["gate"]["goals"], "b_conc5": conc(b5, bid),
+        "b_form": ev[b]["form"]["string"], "o_form": ev[o]["form"]["string"],
+        "o_goals5": scored(o5, oid), "o_conc5": conc(o5, oid),
+        "o_wins5": ev[o]["form"]["w"], "o_losses5": ev[o]["form"]["l"],
+        "b_ppg": bp, "o_ppg": op, "ppg_gap": round(bp - op, 2) if bp is not None and op is not None else None,
+        "b_games": bn, "common": len(ev["common"]["rows"]), "h2h_n": len(ev["h2h"]["meetings"]),
+        "r1": ev[b]["r1"], "r2": ev[b]["r2"], "r3": ev[b]["r3"],
+    }
