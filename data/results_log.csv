@@ -89,23 +89,15 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-11-30,1550218,2026-12-04T19:45:00+00:00,Italy,Serie A,Bologna,AS Roma,away,X2,3,1.2,1-0,lost
 2026-11-30,1603093,2026-12-04T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Nassr,Al-Qadisiyah FC,away,X2,3,1.67,1-0,lost
 2026-11-30,1642138,2026-12-04T15:10:00+00:00,Oman,Professional League,Sohar,Al-Nahda,away,X2,3,,1-1,void (red card)
-2026-12-05,1600388,2026-12-05T16:00:00+00:00,South-Africa,Premier Soccer League,Mamelodi Sundowns,Polokwane City,home,1,3,1.2,,pending
-2026-12-05,1576034,2026-12-05T17:15:00+00:00,Wales,Premier League,The New Saints,Penybont,home,1,3,1.3,,pending
 2026-12-05,1639122,2026-12-05T11:00:00+00:00,Philippines,PFL,Manila Digger,Philippine Army,home,1,3,,16-0,won
-2026-12-05,1601167,2026-12-05T13:00:00+00:00,Malaysia,Super League,Selangor,DPMM FC Brunei,home,1,3,1.44,,pending
-2026-12-05,1581576,2026-12-05T14:00:00+00:00,Armenia,Premier League,Ararat-Armenia,Pyunik Yerevan,home,1,3,2.3,,pending
-2026-12-05,1561466,2026-12-05T14:30:00+00:00,Russia,Premier League,Zenit,Baltika,home,1,3,1.53,,pending
-2026-12-05,1600387,2026-12-05T13:30:00+00:00,South-Africa,Premier Soccer League,Orlando Pirates,Stellenbosch,home,1X,3,,,pending
-2026-12-05,1584485,2026-12-05T16:00:00+00:00,Turkey,Süper Lig,Başakşehir,Fenerbahçe,home,1X,2,1.85,,pending
+2026-12-05,1601167,2026-12-05T13:00:00+00:00,Malaysia,Super League,Selangor,DPMM FC Brunei,home,1,3,1.44,3-3,lost
+2026-12-05,1641949,2026-12-05T08:00:00+00:00,Laos,Lao League,Savannakhet,Salavan United,away,X2,3,,0-3,won
+2026-12-05,1600388,2026-12-05T16:00:00+00:00,South-Africa,Premier Soccer League,Mamelodi Sundowns,Polokwane City,home,1,3,1.3,,pending
+2026-12-05,1584485,2026-12-05T16:00:00+00:00,Turkey,Süper Lig,Başakşehir,Fenerbahçe,home,1X,2,2.1,,pending
 2026-12-05,1559212,2026-12-05T19:00:00+00:00,Belgium,Challenger Pro League,Beerschot VA,Club Brugge II,home,1X,2,,,pending
 2026-12-05,1650021,2026-12-05T21:00:00+00:00,Antigua-And-Barbuda,Premier Division,Grenades,Pigotts Bullets,home,1X,2,,,pending
 2026-12-05,1649300,2026-12-05T16:00:00+00:00,Libya,Premier League,Military Union SC,Al Sadaqa,home,1X,2,,,pending
 2026-12-05,1555093,2026-12-05T17:00:00+00:00,Switzerland,Challenge League,Stade Lausanne-Ouchy,FC Winterthur,home,1X,2,1.35,,pending
 2026-12-05,1634143,2026-12-05T17:00:00+00:00,Botswana,Premier League,Galaxy,TAFIC,home,1X,2,,,pending
-2026-12-05,1585387,2026-12-05T15:00:00+00:00,England,National League,Yeovil Town,Hartlepool,home,1X,2,1.3,,pending
 2026-12-05,1552244,2026-12-05T19:00:00+00:00,Netherlands,Eredivisie,AZ Alkmaar,PSV Eindhoven,away,X2,3,1.44,,pending
-2026-12-05,1556729,2026-12-05T17:30:00+00:00,Scotland,Premiership,ST Mirren,Heart Of Midlothian,away,X2,3,1.2,,pending
-2026-12-05,1641949,2026-12-05T08:00:00+00:00,Laos,Lao League,Savannakhet,Salavan United,away,X2,3,,0-3,won
-2026-12-05,1494827,2026-12-05T17:00:00+00:00,Norway,Eliteserien,Valerenga,Rosenborg,away,X2,3,1.22,,pending
-2026-12-05,1576030,2026-12-05T17:15:00+00:00,Wales,Premier League,Barry Town,Colwyn Bay,away,X2,3,1.25,,pending
-2026-12-05,1574800,2026-12-05T13:45:00+00:00,France,Ligue 3,Gobelins,Versailles,away,X2,3,1.29,,pending
+2026-12-05,1494827,2026-12-05T17:00:00+00:00,Norway,Eliteserien,Valerenga,Rosenborg,away,X2,3,1.25,,pending
