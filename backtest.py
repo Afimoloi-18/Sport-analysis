@@ -208,9 +208,6 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}td,th{{text-align:lef
 </main></body></html>"""
 
 
-if __name__ == "__main__":
-    sys.exit(main())
-
 
 def _ppg(games, tid, season, before):
     gs = [g for g in games if g["season"] == season and g["date"] < before and tid in (g["home_id"], g["away_id"])]
@@ -247,3 +244,7 @@ def features(m):
         "b_games": bn, "common": len(ev["common"]["rows"]), "h2h_n": len(ev["h2h"]["meetings"]),
         "r1": ev[b]["r1"], "r2": ev[b]["r2"], "r3": ev[b]["r3"],
     }
+
+
+if __name__ == "__main__":
+    sys.exit(main())
