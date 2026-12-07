@@ -68,6 +68,7 @@ def main():
         notes.append(f"Red-card check incomplete: {ex}")
 
     out = analyse(matches)
+    out["variants"] = variants(matches, R)
     for m in matches:
         m.pop("games", None)
     out["red_void"] = voided
@@ -199,6 +200,7 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}td,th{{text-align:lef
 <h1>Model Backtest</h1><p class="lead">Last {o['days']} days to {e(o['end'])} · {o['n']} finished men's pro league matches · each judged only on games before kick-off · {o.get('red_void',0)} red-card matches voided</p>{notes}
 <h2>How the picks did</h2><div class="box"><table>{picks}</table></div>
 <h2>Picks per day</h2><div class="box"><table><tr><th>Day</th><th>Picks</th></tr>{"".join(f"<tr><td>{e(d)}</td><td>{n}</td></tr>" for d, n in o["per_day"].items())}<tr><td><b>Average</b></td><td><b>{o["per_day_summary"]["avg"]}</b> · {o["per_day_summary"]["days_under_12"]} days under 12</td></tr></table></div>
+<h2>Loosening one rule at a time (extra picks it adds)</h2><div class="box"><table><tr><th>Change</th><th>All picks</th><th>Extra picks only</th></tr>{"".join(f'<tr><td>{e(k)}</td><td>{pct(v["picks"])}</td><td>{pct(v["extra"])}</td></tr>' for k, v in o.get("variants", {}).items())}</table></div>
 <h2>Blind-bet baseline (every match)</h2><div class="box"><table>{rows(o['base'])}</table></div>
 <h2>What each rule is worth (sides that passed the goals gate)</h2><div class="box"><table><tr><th>Rule</th><th>Side won</th><th>Side didn't lose</th></tr>{sides}</table></div>
 <h2>Matches we cut: would they have landed?</h2><div class="box"><table><tr><th>Group</th><th>Bet</th><th>Hit rate</th></tr>{cuts}</table></div>
@@ -244,6 +246,44 @@ def features(m):
         "b_games": bn, "common": len(ev["common"]["rows"]), "h2h_n": len(ev["h2h"]["meetings"]),
         "r1": ev[b]["r1"], "r2": ev[b]["r2"], "r3": ev[b]["r3"],
     }
+
+
+
+VARIANTS = {
+    "Current rules": {},
+    "Goals gate 8 (not 10)": {"gate_min_goals": 8},
+    "Goals gate 6": {"gate_min_goals": 6},
+    "No goals gate": {"gate_min_goals": 0},
+    "H2H: 1 meeting enough (win it)": {"h2h_min_meetings": 1, "h2h_min_wins": 1},
+    "Form: 2 wins enough": {"form_min_wins": 2},
+    "Form: 2 losses allowed": {"form_max_losses": 2},
+    "Common opp.: level is enough": {"common_need_better": 0},
+    "Away 2/3 allowed as X2": {"away_allow_two": True},
+    "Away defence: 7 conceded allowed": {"away_max_conceded5": 7},
+}
+
+
+def variants(M, R):
+    """Loosen one rule at a time; judge the EXTRA picks it would add."""
+    base = {}
+    for m in M:
+        ev = rules.evaluate(m["f"], m["games"], R)
+        if ev["verdict"]:
+            base[m["f"]["id"]] = ev["verdict"]
+    out = {}
+    for name, change in VARIANTS.items():
+        cfg = dict(R, **change)
+        picks, extra = [], []
+        for m in M:
+            ev = rules.evaluate(m["f"], m["games"], cfg)
+            if not ev["verdict"]:
+                continue
+            h = hit(ev["verdict"], m["r"])
+            picks.append(h)
+            if m["f"]["id"] not in base:
+                extra.append(h)
+        out[name] = {"picks": rate(picks), "extra": rate(extra)}
+    return out
 
 
 if __name__ == "__main__":

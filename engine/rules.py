@@ -72,7 +72,7 @@ def _results_by_opponent(games10, team_id):
     return out
 
 
-def common_opponents(home10, home_id, away10, away_id):
+def common_opponents(home10, home_id, away10, away_id, need_better=1):
     """Returns per-side pass flags plus the comparison table."""
     rh = _results_by_opponent(home10, home_id)
     ra = _results_by_opponent(away10, away_id)
@@ -91,8 +91,8 @@ def common_opponents(home10, home_id, away10, away_id):
         rows.append({"opponent": h["name"], "home": h, "away": a, "edge": edge})
     rows.sort(key=lambda r: r["opponent"])
     return {
-        "home_pass": home_better >= 1 and away_better == 0,
-        "away_pass": away_better >= 1 and home_better == 0,
+        "home_pass": home_better >= need_better and away_better == 0 and bool(shared),
+        "away_pass": away_better >= need_better and home_better == 0 and bool(shared),
         "home_better": home_better,
         "away_better": away_better,
         "rows": rows,
@@ -132,7 +132,7 @@ def evaluate(fixture, games, cfg):
     a10 = last_games(games, a, before, cfg["common_last_n"])
 
     side = {}
-    co = common_opponents(h10, h, a10, a)
+    co = common_opponents(h10, h, a10, a, cfg.get("common_need_better", 1))
     hh = head_to_head(games, h, a, seasons, before, cfg)
     for key, tid, g5 in (("home", h, h5), ("away", a, a5)):
         gt = gate(g5, tid, cfg)
@@ -156,7 +156,7 @@ def evaluate(fixture, games, cfg):
         straight = (H["score"] == 3 and H["gate"]["goals"] >= cfg.get("straight_win_min_goals", 0)
                     and gap is not None and gap >= cfg.get("straight_win_min_ppg_gap", 0))
         backed, verdict = "home", ("1" if straight else "1X")
-    elif A["gate"]["pass"] and A["score"] == 3:
+    elif A["gate"]["pass"] and (A["score"] == 3 or (cfg.get("away_allow_two") and A["score"] == 2)):
         if A["conceded5"] <= cfg.get("away_max_conceded5", 99):
             backed, verdict = "away", "X2"
         else:
