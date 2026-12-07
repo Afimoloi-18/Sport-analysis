@@ -27,6 +27,16 @@ def strong_home():
     ]
 
 
+def one_h2h(drawn):
+    """Keep only the 2025 meeting; make it a draw if drawn=True."""
+    games = [x for x in strong_home() if not ({x["home_id"], x["away_id"]} == {1, 2} and x["season"] == 2024)]
+    if drawn:
+        for x in games:
+            if {x["home_id"], x["away_id"]} == {1, 2}:
+                x["hg"], x["ag"] = 1, 1
+    return games
+
+
 class Rules(unittest.TestCase):
     def test_home_three_of_three_is_straight_win(self):
         ev = rules.evaluate(FIX, strong_home(), CFG)
@@ -49,6 +59,11 @@ class Rules(unittest.TestCase):
         self.assertIsNone(ev["verdict"])
         self.assertIn("leaky", ev["reason"])
 
+    def test_single_h2h_meeting_won_passes(self):
+        ev = rules.evaluate(FIX, one_h2h(drawn=False), CFG)
+        self.assertTrue(ev["home"]["r2"])
+        self.assertEqual(len(ev["h2h"]["meetings"]), 1)
+
     def test_gate_fail_cuts(self):
         games = [x for x in strong_home()]
         for x in games:  # team 1 home goals -> 1 each, so 1+2+1+1+2 = 7 in last 5
@@ -59,8 +74,8 @@ class Rules(unittest.TestCase):
         self.assertIsNone(ev["verdict"])
 
     def test_home_two_of_three_is_1x(self):
-        games = [x for x in strong_home() if not ({x["home_id"], x["away_id"]} == {1, 2} and x["season"] == 2024)]
-        ev = rules.evaluate(FIX, games, CFG)  # only 1 H2H meeting -> rule 2 fails
+        games = one_h2h(drawn=True)
+        ev = rules.evaluate(FIX, games, CFG)  # only meeting was a draw -> rule 2 fails
         self.assertFalse(ev["home"]["r2"])
         self.assertEqual(ev["verdict"], "1X")
 
@@ -68,8 +83,7 @@ class Rules(unittest.TestCase):
         fx = dict(FIX, home_id=2, away_id=1, home="T2", away="T1")
         ev = rules.evaluate(fx, strong_home(), CFG)
         self.assertEqual((ev["verdict"], ev["backed"]), ("X2", "away"))
-        games = [x for x in strong_home() if not ({x["home_id"], x["away_id"]} == {1, 2} and x["season"] == 2024)]
-        ev = rules.evaluate(fx, games, CFG)
+        ev = rules.evaluate(fx, one_h2h(drawn=True), CFG)
         self.assertIsNone(ev["verdict"])
         self.assertIn("Away 2/3", ev["reason"])
 
