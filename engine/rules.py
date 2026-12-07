@@ -109,9 +109,10 @@ def head_to_head(games, home_id, away_id, seasons, before, cfg):
     hw = sum(1 for g in last if outcome(g, home_id)[0] == "W")
     aw = sum(1 for g in last if outcome(g, away_id)[0] == "W")
     enough = len(last) >= cfg["h2h_min_meetings"]
+    need = min(cfg["h2h_min_wins"], len(last))  # with a single meeting, it must have been won
     return {
-        "home_pass": enough and hw >= cfg["h2h_min_wins"],
-        "away_pass": enough and aw >= cfg["h2h_min_wins"],
+        "home_pass": enough and need > 0 and hw >= need,
+        "away_pass": enough and need > 0 and aw >= need,
         "meetings": [
             {"date": g["date"][:10], "home": g["home"], "away": g["away"], "score": f'{g["hg"]}-{g["ag"]}'}
             for g in last
