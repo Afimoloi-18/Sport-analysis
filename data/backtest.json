@@ -11898,15 +11898,27 @@
     "pct": 83
    }
   },
-  "H2H: 1 meeting enough (win it)": {
+  "H2H: 1 meeting enough (must have won it)": {
    "picks": {
-    "n": 438,
-    "won": 381,
-    "pct": 87
+    "n": 320,
+    "won": 290,
+    "pct": 91
    },
    "extra": {
-    "n": 150,
-    "won": 127,
+    "n": 30,
+    "won": 29,
+    "pct": 97
+   }
+  },
+  "H2H 1 meeting + gate 8": {
+   "picks": {
+    "n": 447,
+    "won": 395,
+    "pct": 88
+   },
+   "extra": {
+    "n": 157,
+    "won": 134,
     "pct": 85
    }
   },
