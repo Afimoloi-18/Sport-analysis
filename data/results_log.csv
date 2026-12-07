@@ -101,14 +101,31 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-05,1634143,2026-12-05T17:00:00+00:00,Botswana,Premier League,Galaxy,TAFIC,home,1X,2,,,pending
 2026-12-05,1552244,2026-12-05T19:00:00+00:00,Netherlands,Eredivisie,AZ Alkmaar,PSV Eindhoven,away,X2,3,1.44,1-2,void (red card)
 2026-12-05,1494827,2026-12-05T17:00:00+00:00,Norway,Eliteserien,Valerenga,Rosenborg,away,X2,3,1.25,3-3,won
-2026-12-06,1635118,2026-12-06T14:00:00+00:00,Bosnia,Premijer Liga,Borac Banja Luka,Siroki Brijeg,home,1,3,1.2,,pending
-2026-12-06,1619780,2026-12-06T18:30:00+00:00,Gibraltar,Premier Division,Lions Gibraltar,College 1975,home,1,3,,,pending
-2026-12-06,1589551,2026-12-06T15:00:00+00:00,Luxembourg,National Division,FC Differdange 03,UNA Strassen,home,1X,2,1.22,,pending
-2026-12-06,1619646,2026-12-06T13:00:00+00:00,Burundi,Ligue A,Musongati,Aigle Noir,home,1X,2,,,pending
-2026-12-06,1550223,2026-12-06T14:00:00+00:00,Italy,Serie A,Lazio,Atalanta,home,1X,2,1.3,,pending
-2026-12-06,1637010,2026-12-06T13:00:00+00:00,Greece,Super League 2,Panserraikos,PAOK II,home,1X,2,,,pending
-2026-12-06,1505585,2026-12-06T21:00:00+00:00,Chile,Primera División,Universidad de Chile,Union La Calera,home,1X,2,1.3,,pending
-2026-12-06,1645290,2026-12-06T19:30:00+00:00,Suriname,Eerste Divisie,Leo Victor,Inter Moengotapoe,home,1X,2,1.36,,pending
-2026-12-06,1647140,2026-12-06T00:30:00+00:00,Aruba,Division di Honor,Sporting,RCA,home,1X,2,,,pending
-2026-12-06,1648826,2026-12-06T14:00:00+00:00,Malta,Premier League,Marsaxlokk,Valletta FC,home,1X,2,1.55,,pending
-2026-12-06,1648814,2026-12-06T16:30:00+00:00,Malta,Premier League,Mosta,Zabbar St. Patrick,away,X2,3,1.3,,pending
+2026-12-06,1635118,2026-12-06T14:00:00+00:00,Bosnia,Premijer Liga,Borac Banja Luka,Siroki Brijeg,home,1,3,1.2,1-0,won
+2026-12-06,1619780,2026-12-06T18:30:00+00:00,Gibraltar,Premier Division,Lions Gibraltar,College 1975,home,1,3,,6-1,won
+2026-12-06,1589551,2026-12-06T15:00:00+00:00,Luxembourg,National Division,FC Differdange 03,UNA Strassen,home,1X,2,1.22,2-0,won
+2026-12-06,1619646,2026-12-06T13:00:00+00:00,Burundi,Ligue A,Musongati,Aigle Noir,home,1X,2,,1-0,won
+2026-12-06,1550223,2026-12-06T14:00:00+00:00,Italy,Serie A,Lazio,Atalanta,home,1X,2,1.3,2-2,void (red card)
+2026-12-06,1637010,2026-12-06T13:00:00+00:00,Greece,Super League 2,Panserraikos,PAOK II,home,1X,2,,3-1,won
+2026-12-06,1505585,2026-12-06T21:00:00+00:00,Chile,Primera División,Universidad de Chile,Union La Calera,home,1X,2,1.3,0-1,lost
+2026-12-06,1645290,2026-12-06T19:30:00+00:00,Suriname,Eerste Divisie,Leo Victor,Inter Moengotapoe,home,1X,2,1.36,2-1,won
+2026-12-06,1647140,2026-12-06T00:30:00+00:00,Aruba,Division di Honor,Sporting,RCA,home,1X,2,,1-1,won
+2026-12-06,1648826,2026-12-06T14:00:00+00:00,Malta,Premier League,Marsaxlokk,Valletta FC,home,1X,2,1.55,0-2,void (red card)
+2026-12-06,1648814,2026-12-06T16:30:00+00:00,Malta,Premier League,Mosta,Zabbar St. Patrick,away,X2,3,1.3,1-3,won
+2026-12-07,1646643,2026-12-07T13:00:00+00:00,India,I-League,Nagaland United,Chanmari,home,1X,2,,,pending
+2026-12-07,1585397,2026-12-08T19:00:00+00:00,England,National League,Boreham Wood,Sutton Utd,home,1,3,1.3,,pending
+2026-12-07,1563316,2026-12-08T19:45:00+00:00,England,Championship,West Brom,Cardiff,home,1X,2,1.2,,pending
+2026-12-07,1650025,2026-12-07T23:00:00+00:00,Antigua-And-Barbuda,Premier Division,Potters Tigers,All Saints United,home,1X,2,,,pending
+2026-12-07,1639377,2026-12-09T07:00:00+00:00,Chinese-Taipei,Taiwan Football Premier League,Hang Yuen,Taipower,home,1X,3,,,pending
+2026-12-07,1649282,2026-12-09T13:30:00+00:00,Libya,Premier League,Assabah SC,Al Ahli Tripoli,away,X2,3,,,pending
+2026-12-07,1627280,2026-12-09T14:00:00+00:00,Angola,Girabola,Sagrada Esperança,Petro de Luanda,away,X2,3,,,pending
+2026-12-07,1651704,2026-12-10T14:20:00+00:00,Kuwait,Division 1,Yarmouk,Ittihad Al-Shorta,home,1X,2,,,pending
+2026-12-07,1642215,2026-12-10T14:00:00+00:00,India,Indian Super League,Chennaiyin,Churchill Brothers,home,1X,2,,,pending
+2026-12-07,1654379,2026-12-11T14:00:00+00:00,Algeria,Ligue 2,GC Mascara,ASM Oran,home,1X,2,,,pending
+2026-12-07,1604024,2026-12-11T12:35:00+00:00,Saudi-Arabia,Division 1,Al Ula,Al Jeel,home,1X,2,,,pending
+2026-12-07,1628070,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al-Jolan SC,Karbala,home,1X,2,,,pending
+2026-12-07,1628075,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al Zawra'a,Newroz,home,1X,2,,,pending
+2026-12-07,1649308,2026-12-11T16:00:00+00:00,Libya,Premier League,Al Hilal,Al Sadaqa,home,1X,2,,,pending
+2026-12-07,1558302,2026-12-11T19:30:00+00:00,Poland,I Liga,Arka Gdynia,Odra Opole,home,1X,2,1.2,,pending
+2026-12-07,1555233,2026-12-11T13:00:00+00:00,Israel,Liga Leumit,Kafr Qasim,Hapoel Kfar Shalem,away,X2,3,,,pending
+2026-12-07,1644305,2026-12-11T12:40:00+00:00,United-Arab-Emirates,Division 1,Al Jazira Al Hamra,Dibba Al Hisn,away,X2,3,,,pending
