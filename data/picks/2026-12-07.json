@@ -551,6 +551,194 @@
   },
   {
    "fixture": {
+    "id": 1605141,
+    "date": "2026-12-08T10:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 343,
+    "league": "First League",
+    "country": "Armenia",
+    "home_id": 3690,
+    "away_id": 27987,
+    "home": "Banants II",
+    "away": "Olympia Yerevan",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "X2",
+    "backed": "away",
+    "reason": "",
+    "home": {
+     "gate": {
+      "pass": false,
+      "goals": 5,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "WDWLL",
+      "w": 2,
+      "d": 1,
+      "l": 2
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 1.07,
+     "conceded5": 6
+    },
+    "away": {
+     "gate": {
+      "pass": true,
+      "goals": 18,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WWWWD",
+      "w": 4,
+      "d": 1,
+      "l": 0
+     },
+     "r1": true,
+     "r2": true,
+     "r3": true,
+     "score": 3,
+     "ppg": 2.57,
+     "conceded5": 4
+    },
+    "common": {
+     "home_pass": false,
+     "away_pass": true,
+     "home_better": 0,
+     "away_better": 4,
+     "rows": [
+      {
+       "opponent": "Araks Ararat",
+       "home": {
+        "name": "Araks Ararat",
+        "res": "L",
+        "score": "1-4",
+        "date": "2026-11-02"
+       },
+       "away": {
+        "name": "Araks Ararat",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-09-01"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Ararat II",
+       "home": {
+        "name": "Ararat II",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-11-08"
+       },
+       "away": {
+        "name": "Ararat II",
+        "res": "W",
+        "score": "5-1",
+        "date": "2026-12-01"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Ararat-Armenia II",
+       "home": {
+        "name": "Ararat-Armenia II",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-09-08"
+       },
+       "away": {
+        "name": "Ararat-Armenia II",
+        "res": "W",
+        "score": "5-0",
+        "date": "2026-11-21"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Lernayin Artsakh",
+       "home": {
+        "name": "Lernayin Artsakh",
+        "res": "L",
+        "score": "0-5",
+        "date": "2026-09-02"
+       },
+       "away": {
+        "name": "Lernayin Artsakh",
+        "res": "W",
+        "score": "4-1",
+        "date": "2026-11-08"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Mika",
+       "home": {
+        "name": "Mika",
+        "res": "D",
+        "score": "1-1",
+        "date": "2026-09-15"
+       },
+       "away": {
+        "name": "Mika",
+        "res": "W",
+        "score": "2-0",
+        "date": "2026-11-26"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Shirak II",
+       "home": {
+        "name": "Shirak II",
+        "res": "W",
+        "score": "2-0",
+        "date": "2026-12-02"
+       },
+       "away": {
+        "name": "Shirak II",
+        "res": "W",
+        "score": "3-0",
+        "date": "2026-09-15"
+       },
+       "edge": "level"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": false,
+     "away_pass": true,
+     "meetings": [
+      {
+       "date": "2026-08-03",
+       "home": "Olympia Yerevan",
+       "away": "Banants II",
+       "score": "2-0"
+      }
+     ],
+     "home_wins": 0,
+     "away_wins": 1
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": -1.5
+   },
+   "day_index": 1,
+   "odds": null,
+   "bookmaker": null
+  },
+  {
+   "fixture": {
     "id": 1639377,
     "date": "2026-12-09T07:00:00+00:00",
     "status": "NS",
@@ -744,6 +932,210 @@
      "away_games": 10
     },
     "ppg_gap": 0.89
+   },
+   "day_index": 2,
+   "odds": null,
+   "bookmaker": null
+  },
+  {
+   "fixture": {
+    "id": 1605231,
+    "date": "2026-12-09T10:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 343,
+    "league": "First League",
+    "country": "Armenia",
+    "home_id": 27992,
+    "away_id": 25114,
+    "home": "Sardarapat 2",
+    "away": "Araks Ararat",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "1X",
+    "backed": "home",
+    "reason": "",
+    "home": {
+     "gate": {
+      "pass": true,
+      "goals": 11,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WWWWL",
+      "w": 4,
+      "d": 0,
+      "l": 1
+     },
+     "r1": false,
+     "r2": true,
+     "r3": true,
+     "score": 2,
+     "ppg": 1.29,
+     "conceded5": 3
+    },
+    "away": {
+     "gate": {
+      "pass": false,
+      "goals": 9,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "WLLDW",
+      "w": 2,
+      "d": 1,
+      "l": 2
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 1.57,
+     "conceded5": 8
+    },
+    "common": {
+     "home_pass": false,
+     "away_pass": false,
+     "home_better": 1,
+     "away_better": 4,
+     "rows": [
+      {
+       "opponent": "Andranik",
+       "home": {
+        "name": "Andranik",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-12-02"
+       },
+       "away": {
+        "name": "Andranik",
+        "res": "L",
+        "score": "1-3",
+        "date": "2026-11-26"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Ararat-Armenia II",
+       "home": {
+        "name": "Ararat-Armenia II",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-09-22"
+       },
+       "away": {
+        "name": "Ararat-Armenia II",
+        "res": "W",
+        "score": "3-1",
+        "date": "2026-10-13"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "BKMA II",
+       "home": {
+        "name": "BKMA II",
+        "res": "L",
+        "score": "0-4",
+        "date": "2026-09-08"
+       },
+       "away": {
+        "name": "BKMA II",
+        "res": "D",
+        "score": "0-0",
+        "date": "2026-09-21"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Banants II",
+       "home": {
+        "name": "Banants II",
+        "res": "W",
+        "score": "2-0",
+        "date": "2026-10-14"
+       },
+       "away": {
+        "name": "Banants II",
+        "res": "W",
+        "score": "4-1",
+        "date": "2026-11-02"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Bentonit Ijevan",
+       "home": {
+        "name": "Bentonit Ijevan",
+        "res": "L",
+        "score": "2-3",
+        "date": "2026-10-21"
+       },
+       "away": {
+        "name": "Bentonit Ijevan",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-11-09"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Lernayin Artsakh",
+       "home": {
+        "name": "Lernayin Artsakh",
+        "res": "L",
+        "score": "2-4",
+        "date": "2026-09-15"
+       },
+       "away": {
+        "name": "Lernayin Artsakh",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-10-08"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Mika",
+       "home": {
+        "name": "Mika",
+        "res": "L",
+        "score": "2-3",
+        "date": "2026-10-08"
+       },
+       "away": {
+        "name": "Mika",
+        "res": "L",
+        "score": "0-2",
+        "date": "2026-10-20"
+       },
+       "edge": "level"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": true,
+     "away_pass": false,
+     "meetings": [
+      {
+       "date": "2026-11-20",
+       "home": "Araks Ararat",
+       "away": "Sardarapat 2",
+       "score": "0-2"
+      }
+     ],
+     "home_wins": 1,
+     "away_wins": 0
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": -0.28
    },
    "day_index": 2,
    "odds": null,
@@ -1450,6 +1842,194 @@
    "day_index": 3,
    "odds": null,
    "bookmaker": null
+  },
+  {
+   "fixture": {
+    "id": 1558302,
+    "date": "2026-12-11T19:30:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 107,
+    "league": "I Liga",
+    "country": "Poland",
+    "home_id": 344,
+    "away_id": 3488,
+    "home": "Arka Gdynia",
+    "away": "Odra Opole",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "1X",
+    "backed": "home",
+    "reason": "",
+    "home": {
+     "gate": {
+      "pass": true,
+      "goals": 10,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "DWWWD",
+      "w": 3,
+      "d": 2,
+      "l": 0
+     },
+     "r1": true,
+     "r2": true,
+     "r3": true,
+     "score": 3,
+     "ppg": 1.47,
+     "conceded5": 6
+    },
+    "away": {
+     "gate": {
+      "pass": false,
+      "goals": 7,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "WLLLL",
+      "w": 1,
+      "d": 0,
+      "l": 4
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 0.88,
+     "conceded5": 14
+    },
+    "common": {
+     "home_pass": true,
+     "away_pass": false,
+     "home_better": 2,
+     "away_better": 0,
+     "rows": [
+      {
+       "opponent": "Lechia Gdansk",
+       "home": {
+        "name": "Lechia Gdansk",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-10-18"
+       },
+       "away": {
+        "name": "Lechia Gdansk",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-11-22"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Nieciecza",
+       "home": {
+        "name": "Nieciecza",
+        "res": "W",
+        "score": "3-1",
+        "date": "2026-10-24"
+       },
+       "away": {
+        "name": "Nieciecza",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-09-19"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Pogo\u0144 Grod. Mazowiecki",
+       "home": {
+        "name": "Pogo\u0144 Grod. Mazowiecki",
+        "res": "W",
+        "score": "3-2",
+        "date": "2026-11-21"
+       },
+       "away": {
+        "name": "Pogo\u0144 Grod. Mazowiecki",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-12-05"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Pogo\u0144 Siedlce",
+       "home": {
+        "name": "Pogo\u0144 Siedlce",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-09-20"
+       },
+       "away": {
+        "name": "Pogo\u0144 Siedlce",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-10-25"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Polonia Warszawa",
+       "home": {
+        "name": "Polonia Warszawa",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-10-10"
+       },
+       "away": {
+        "name": "Polonia Warszawa",
+        "res": "L",
+        "score": "1-3",
+        "date": "2026-11-28"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Ruch Chorz\u00f3w",
+       "home": {
+        "name": "Ruch Chorz\u00f3w",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-11-28"
+       },
+       "away": {
+        "name": "Ruch Chorz\u00f3w",
+        "res": "L",
+        "score": "0-3",
+        "date": "2026-10-16"
+       },
+       "edge": "home"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": true,
+     "away_pass": false,
+     "meetings": [
+      {
+       "date": "2026-07-24",
+       "home": "Odra Opole",
+       "away": "Arka Gdynia",
+       "score": "0-1"
+      }
+     ],
+     "home_wins": 1,
+     "away_wins": 0
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": 0.59
+   },
+   "day_index": 4,
+   "odds": 1.2,
+   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -2429,187 +3009,187 @@
   },
   {
    "fixture": {
-    "id": 1558302,
+    "id": 1567982,
     "date": "2026-12-11T19:30:00+00:00",
     "status": "NS",
     "season": 2026,
-    "league_id": 107,
-    "league": "I Liga",
-    "country": "Poland",
-    "home_id": 344,
-    "away_id": 3488,
-    "home": "Arka Gdynia",
-    "away": "Odra Opole",
+    "league_id": 219,
+    "league": "2. Liga",
+    "country": "Austria",
+    "home_id": 8332,
+    "away_id": 1394,
+    "home": "Voitsberg",
+    "away": "FC BW Linz",
     "hg": null,
     "ag": null
    },
    "eval": {
-    "verdict": "1X",
-    "backed": "home",
+    "verdict": "X2",
+    "backed": "away",
     "reason": "",
     "home": {
      "gate": {
       "pass": true,
-      "goals": 10,
+      "goals": 15,
       "games": 5
      },
      "form": {
       "pass": true,
-      "string": "DWWWD",
-      "w": 3,
-      "d": 2,
-      "l": 0
+      "string": "WWWLW",
+      "w": 4,
+      "d": 0,
+      "l": 1
      },
-     "r1": true,
+     "r1": false,
      "r2": false,
      "r3": true,
-     "score": 2,
-     "ppg": 1.47,
+     "score": 1,
+     "ppg": 1.5,
      "conceded5": 6
     },
     "away": {
      "gate": {
-      "pass": false,
-      "goals": 7,
+      "pass": true,
+      "goals": 20,
       "games": 5
      },
      "form": {
-      "pass": false,
-      "string": "WLLLL",
-      "w": 1,
+      "pass": true,
+      "string": "WWWWW",
+      "w": 5,
       "d": 0,
-      "l": 4
+      "l": 0
      },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.88,
-     "conceded5": 14
+     "r1": true,
+     "r2": true,
+     "r3": true,
+     "score": 3,
+     "ppg": 2.67,
+     "conceded5": 2
     },
     "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 2,
-     "away_better": 0,
+     "home_pass": false,
+     "away_pass": true,
+     "home_better": 0,
+     "away_better": 4,
      "rows": [
       {
-       "opponent": "Lechia Gdansk",
+       "opponent": "Admira Wacker",
        "home": {
-        "name": "Lechia Gdansk",
+        "name": "Admira Wacker",
         "res": "L",
-        "score": "1-2",
-        "date": "2026-10-18"
+        "score": "2-3",
+        "date": "2026-10-11"
        },
        "away": {
-        "name": "Lechia Gdansk",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-22"
+        "name": "Admira Wacker",
+        "res": "W",
+        "score": "3-0",
+        "date": "2026-09-18"
        },
-       "edge": "level"
+       "edge": "away"
       },
       {
-       "opponent": "Nieciecza",
+       "opponent": "Austria Salzburg",
        "home": {
-        "name": "Nieciecza",
+        "name": "Austria Salzburg",
         "res": "W",
-        "score": "3-1",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Nieciecza",
-        "res": "L",
-        "score": "0-1",
+        "score": "2-1",
         "date": "2026-09-19"
        },
-       "edge": "home"
-      },
-      {
-       "opponent": "Pogo\u0144 Grod. Mazowiecki",
-       "home": {
-        "name": "Pogo\u0144 Grod. Mazowiecki",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-11-21"
-       },
        "away": {
-        "name": "Pogo\u0144 Grod. Mazowiecki",
+        "name": "Austria Salzburg",
         "res": "W",
-        "score": "2-1",
-        "date": "2026-12-05"
+        "score": "1-0",
+        "date": "2026-10-23"
        },
        "edge": "level"
       },
       {
-       "opponent": "Pogo\u0144 Siedlce",
+       "opponent": "FC Liefering",
        "home": {
-        "name": "Pogo\u0144 Siedlce",
+        "name": "FC Liefering",
+        "res": "L",
+        "score": "2-3",
+        "date": "2026-08-28"
+       },
+       "away": {
+        "name": "FC Liefering",
+        "res": "W",
+        "score": "4-1",
+        "date": "2026-10-17"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "First Vienna",
+       "home": {
+        "name": "First Vienna",
         "res": "L",
         "score": "1-2",
-        "date": "2026-09-20"
-       },
-       "away": {
-        "name": "Pogo\u0144 Siedlce",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-25"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Polonia Warszawa",
-       "home": {
-        "name": "Polonia Warszawa",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Polonia Warszawa",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-28"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Ruch Chorz\u00f3w",
-       "home": {
-        "name": "Ruch Chorz\u00f3w",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Ruch Chorz\u00f3w",
-        "res": "L",
-        "score": "0-3",
         "date": "2026-10-16"
        },
-       "edge": "home"
+       "away": {
+        "name": "First Vienna",
+        "res": "W",
+        "score": "6-0",
+        "date": "2026-10-31"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Sturm Graz II",
+       "home": {
+        "name": "Sturm Graz II",
+        "res": "L",
+        "score": "0-2",
+        "date": "2026-10-31"
+       },
+       "away": {
+        "name": "Sturm Graz II",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-11-28"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "WSPG Wels",
+       "home": {
+        "name": "WSPG Wels",
+        "res": "W",
+        "score": "6-2",
+        "date": "2026-10-23"
+       },
+       "away": {
+        "name": "WSPG Wels",
+        "res": "W",
+        "score": "4-1",
+        "date": "2026-09-12"
+       },
+       "edge": "level"
       }
      ]
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
-       "date": "2026-07-24",
-       "home": "Odra Opole",
-       "away": "Arka Gdynia",
-       "score": "0-1"
+       "date": "2026-08-23",
+       "home": "FC BW Linz",
+       "away": "Voitsberg",
+       "score": "5-1"
       }
      ],
-     "home_wins": 1,
-     "away_wins": 0
+     "home_wins": 0,
+     "away_wins": 1
     },
     "history": {
      "home_games": 10,
      "away_games": 10
     },
-    "ppg_gap": 0.59
+    "ppg_gap": -1.17
    },
    "day_index": 4,
    "odds": 1.2,
@@ -3305,9 +3885,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.36,
      "conceded5": 7
     },
@@ -3433,7 +4013,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-10",
@@ -4281,9 +4861,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.88,
      "conceded5": 5
     },
@@ -4425,7 +5005,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-09-19",
@@ -6350,7 +6930,7 @@
    "eval": {
     "verdict": "1",
     "backed": "home",
-    "reason": "Odds too low (@1.06, minimum 1.20)",
+    "reason": "Odds too low (@1.08, minimum 1.20)",
     "home": {
      "gate": {
       "pass": true,
@@ -6545,8 +7125,8 @@
     "verdict_was": "1"
    },
    "day_index": 0,
-   "odds": 1.06,
-   "bookmaker": "Bet365"
+   "odds": 1.08,
+   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -10775,9 +11355,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 2.07,
      "conceded5": 4
     },
@@ -10919,7 +11499,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-10",
@@ -10993,9 +11573,9 @@
       "l": 0
      },
      "r1": true,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 2,
+     "score": 3,
      "ppg": 2.31,
      "conceded5": 4
     },
@@ -11137,7 +11717,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-09-05",
@@ -12528,7 +13108,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: gate fail (4 goals in last 5); Away: 0/3 rules",
+    "reason": "Home: gate fail (4 goals in last 5); Away: 1/3 rules",
     "home": {
      "gate": {
       "pass": false,
@@ -12563,9 +13143,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.9,
      "conceded5": 8
     },
@@ -12691,7 +13271,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-08-30",
@@ -19029,9 +19609,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.64,
      "conceded5": 5
     },
@@ -19173,7 +19753,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-08-09",
@@ -20486,9 +21066,9 @@
       "l": 3
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 0.55,
      "conceded5": 9
     },
@@ -20617,7 +21197,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -21498,192 +22078,6 @@
      "away_games": 6
     },
     "ppg_gap": -0.67
-   },
-   "day_index": 1
-  },
-  {
-   "fixture": {
-    "id": 1605141,
-    "date": "2026-12-08T10:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 343,
-    "league": "First League",
-    "country": "Armenia",
-    "home_id": 3690,
-    "away_id": 27987,
-    "home": "Banants II",
-    "away": "Olympia Yerevan",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Away 2/3 (downgraded to cut)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WDWLL",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.07,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 18,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWD",
-      "w": 4,
-      "d": 1,
-      "l": 0
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.57,
-     "conceded5": 4
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 4,
-     "rows": [
-      {
-       "opponent": "Araks Ararat",
-       "home": {
-        "name": "Araks Ararat",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-11-02"
-       },
-       "away": {
-        "name": "Araks Ararat",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-09-01"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Ararat II",
-       "home": {
-        "name": "Ararat II",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-08"
-       },
-       "away": {
-        "name": "Ararat II",
-        "res": "W",
-        "score": "5-1",
-        "date": "2026-12-01"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Ararat-Armenia II",
-       "home": {
-        "name": "Ararat-Armenia II",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-09-08"
-       },
-       "away": {
-        "name": "Ararat-Armenia II",
-        "res": "W",
-        "score": "5-0",
-        "date": "2026-11-21"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Lernayin Artsakh",
-       "home": {
-        "name": "Lernayin Artsakh",
-        "res": "L",
-        "score": "0-5",
-        "date": "2026-09-02"
-       },
-       "away": {
-        "name": "Lernayin Artsakh",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-11-08"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Mika",
-       "home": {
-        "name": "Mika",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-09-15"
-       },
-       "away": {
-        "name": "Mika",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-11-26"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Shirak II",
-       "home": {
-        "name": "Shirak II",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-12-02"
-       },
-       "away": {
-        "name": "Shirak II",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-09-15"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-08-03",
-       "home": "Olympia Yerevan",
-       "away": "Banants II",
-       "score": "2-0"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.5
    },
    "day_index": 1
   },
@@ -30178,9 +30572,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 0.67,
      "conceded5": 2
     },
@@ -30290,7 +30684,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2025-12-29",
@@ -33071,9 +33465,9 @@
       "l": 3
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.11,
      "conceded5": 9
     },
@@ -33135,7 +33529,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2025-08-29",
@@ -33189,9 +33583,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 2.0,
      "conceded5": 6
     },
@@ -33304,7 +33698,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -34741,9 +35135,9 @@
       "l": 2
      },
      "r1": true,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 1,
+     "score": 2,
      "ppg": 1.33,
      "conceded5": 8
     },
@@ -34821,7 +35215,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-10",
@@ -34860,7 +35254,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: 0/3 rules; Away: gate fail (7 goals in last 5)",
+    "reason": "Home: 1/3 rules; Away: gate fail (7 goals in last 5)",
     "home": {
      "gate": {
       "pass": true,
@@ -34875,9 +35269,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.95,
      "conceded5": 6
     },
@@ -34926,7 +35320,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -35318,7 +35712,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: gate fail (6 goals in last 5); Away: 0/3 rules",
+    "reason": "Home: gate fail (6 goals in last 5); Away: 1/3 rules",
     "home": {
      "gate": {
       "pass": false,
@@ -35353,9 +35747,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.71,
      "conceded5": 8
     },
@@ -35417,7 +35811,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-10",
@@ -38311,208 +38705,6 @@
   },
   {
    "fixture": {
-    "id": 1605231,
-    "date": "2026-12-09T10:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 343,
-    "league": "First League",
-    "country": "Armenia",
-    "home_id": 27992,
-    "away_id": 25114,
-    "home": "Sardarapat 2",
-    "away": "Araks Ararat",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 1/3 rules; Away: gate fail (9 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWL",
-      "w": 4,
-      "d": 0,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 1.29,
-     "conceded5": 3
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLLDW",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.57,
-     "conceded5": 8
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 4,
-     "rows": [
-      {
-       "opponent": "Andranik",
-       "home": {
-        "name": "Andranik",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-12-02"
-       },
-       "away": {
-        "name": "Andranik",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-26"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Ararat-Armenia II",
-       "home": {
-        "name": "Ararat-Armenia II",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-09-22"
-       },
-       "away": {
-        "name": "Ararat-Armenia II",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-10-13"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "BKMA II",
-       "home": {
-        "name": "BKMA II",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-09-08"
-       },
-       "away": {
-        "name": "BKMA II",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-09-21"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Banants II",
-       "home": {
-        "name": "Banants II",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-14"
-       },
-       "away": {
-        "name": "Banants II",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-11-02"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Bentonit Ijevan",
-       "home": {
-        "name": "Bentonit Ijevan",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-10-21"
-       },
-       "away": {
-        "name": "Bentonit Ijevan",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-09"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Lernayin Artsakh",
-       "home": {
-        "name": "Lernayin Artsakh",
-        "res": "L",
-        "score": "2-4",
-        "date": "2026-09-15"
-       },
-       "away": {
-        "name": "Lernayin Artsakh",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-08"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Mika",
-       "home": {
-        "name": "Mika",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-10-08"
-       },
-       "away": {
-        "name": "Mika",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-10-20"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-11-20",
-       "home": "Araks Ararat",
-       "away": "Sardarapat 2",
-       "score": "0-2"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.28
-   },
-   "day_index": 2
-  },
-  {
-   "fixture": {
     "id": 1630476,
     "date": "2026-12-09T10:00:00+00:00",
     "status": "NS",
@@ -38565,9 +38757,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 1,
+     "score": 2,
      "ppg": 2.38,
      "conceded5": 1
     },
@@ -38693,7 +38885,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-09-09",
@@ -39629,9 +39821,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.57,
      "conceded5": 6
     },
@@ -39741,7 +39933,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-04-10",
@@ -42398,9 +42590,9 @@
       "l": 2
      },
      "r1": true,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 1,
+     "score": 2,
      "ppg": 1.27,
      "conceded5": 5
     },
@@ -42542,7 +42734,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-11-22",
@@ -42807,9 +42999,9 @@
       "l": 0
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 1,
+     "score": 2,
      "ppg": 1.82,
      "conceded5": 5
     },
@@ -42954,7 +43146,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -49062,9 +49254,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.65,
      "conceded5": 7
     },
@@ -49110,7 +49302,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-10",
@@ -49164,9 +49356,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 1,
+     "score": 2,
      "ppg": 1.79,
      "conceded5": 4
     },
@@ -49263,7 +49455,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -51159,7 +51351,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: gate fail (8 goals in last 5); Away: 0/3 rules",
+    "reason": "Home: gate fail (8 goals in last 5); Away: 1/3 rules",
     "home": {
      "gate": {
       "pass": false,
@@ -51194,9 +51386,9 @@
       "l": 0
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.29,
      "conceded5": 6
     },
@@ -51290,7 +51482,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-04-05",
@@ -51575,7 +51767,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: gate fail (9 goals in last 5); Away: 1/3 rules",
+    "reason": "Away 2/3 (downgraded to cut)",
     "home": {
      "gate": {
       "pass": false,
@@ -51610,9 +51802,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 1,
+     "score": 2,
      "ppg": 1.4,
      "conceded5": 5
     },
@@ -51738,7 +51930,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-08-24",
@@ -51812,9 +52004,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.35,
      "conceded5": 3
     },
@@ -51924,7 +52116,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-08-23",
@@ -55479,9 +55671,9 @@
       "l": 0
      },
      "r1": true,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 1,
+     "score": 2,
      "ppg": 1.5,
      "conceded5": 1
     },
@@ -55546,7 +55738,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -57008,7 +57200,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: gate fail (4 goals in last 5); Away: 0/3 rules",
+    "reason": "Home: gate fail (4 goals in last 5); Away: 1/3 rules",
     "home": {
      "gate": {
       "pass": false,
@@ -57043,9 +57235,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 2.0,
      "conceded5": 4
     },
@@ -57187,7 +57379,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-09-10",
@@ -59202,9 +59394,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.0,
      "conceded5": 11
     },
@@ -59298,7 +59490,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-24",
@@ -64412,9 +64604,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 1,
+     "score": 2,
      "ppg": 1.77,
      "conceded5": 3
     },
@@ -64556,7 +64748,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-09-20",
@@ -65227,9 +65419,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.0,
      "conceded5": 7
     },
@@ -65358,7 +65550,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -65631,9 +65823,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.67,
      "conceded5": 8
     },
@@ -65775,7 +65967,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-08-18",
@@ -68151,9 +68343,9 @@
       "l": 0
      },
      "r1": true,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 2,
+     "score": 3,
      "ppg": 3.0,
      "conceded5": 1
     },
@@ -68263,7 +68455,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-05-16",
@@ -77585,9 +77777,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.4,
      "conceded5": 4
     },
@@ -77697,7 +77889,7 @@
     },
     "h2h": {
      "home_pass": false,
-     "away_pass": false,
+     "away_pass": true,
      "meetings": [
       {
        "date": "2026-10-11",
@@ -81368,192 +81560,6 @@
   },
   {
    "fixture": {
-    "id": 1567982,
-    "date": "2026-12-11T19:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 219,
-    "league": "2. Liga",
-    "country": "Austria",
-    "home_id": 8332,
-    "away_id": 1394,
-    "home": "Voitsberg",
-    "away": "FC BW Linz",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Away 2/3 (downgraded to cut)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 15,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWLW",
-      "w": 4,
-      "d": 0,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 1.5,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 20,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWW",
-      "w": 5,
-      "d": 0,
-      "l": 0
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.67,
-     "conceded5": 2
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 4,
-     "rows": [
-      {
-       "opponent": "Admira Wacker",
-       "home": {
-        "name": "Admira Wacker",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "Admira Wacker",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-09-18"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Austria Salzburg",
-       "home": {
-        "name": "Austria Salzburg",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-09-19"
-       },
-       "away": {
-        "name": "Austria Salzburg",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-23"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Liefering",
-       "home": {
-        "name": "FC Liefering",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-08-28"
-       },
-       "away": {
-        "name": "FC Liefering",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-10-17"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "First Vienna",
-       "home": {
-        "name": "First Vienna",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-16"
-       },
-       "away": {
-        "name": "First Vienna",
-        "res": "W",
-        "score": "6-0",
-        "date": "2026-10-31"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Sturm Graz II",
-       "home": {
-        "name": "Sturm Graz II",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Sturm Graz II",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-28"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "WSPG Wels",
-       "home": {
-        "name": "WSPG Wels",
-        "res": "W",
-        "score": "6-2",
-        "date": "2026-10-23"
-       },
-       "away": {
-        "name": "WSPG Wels",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-09-12"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-08-23",
-       "home": "FC BW Linz",
-       "away": "Voitsberg",
-       "score": "5-1"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.17
-   },
-   "day_index": 4
-  },
-  {
-   "fixture": {
     "id": 1575253,
     "date": "2026-12-11T19:30:00+00:00",
     "status": "NS",
@@ -82706,7 +82712,7 @@
    "eval": {
     "verdict": null,
     "backed": null,
-    "reason": "Home: 0/3 rules; Away: gate fail (6 goals in last 5)",
+    "reason": "Home: 1/3 rules; Away: gate fail (6 goals in last 5)",
     "home": {
      "gate": {
       "pass": true,
@@ -82721,9 +82727,9 @@
       "l": 2
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": false,
-     "score": 0,
+     "score": 1,
      "ppg": 1.59,
      "conceded5": 4
     },
@@ -82836,7 +82842,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -82891,9 +82897,9 @@
       "l": 1
      },
      "r1": false,
-     "r2": false,
+     "r2": true,
      "r3": true,
-     "score": 1,
+     "score": 2,
      "ppg": 1.78,
      "conceded5": 2
     },
@@ -82990,7 +82996,7 @@
      ]
     },
     "h2h": {
-     "home_pass": false,
+     "home_pass": true,
      "away_pass": false,
      "meetings": [
       {
@@ -84382,6 +84388,6 @@
   "2026-12-10: 104 fixtures, 104 not started, 49 in men's pro leagues",
   "2026-12-11: 234 fixtures, 225 not started, 143 in men's pro leagues",
   "4 picks dropped for odds under 1.2",
-  "API calls used: 340, provider says 7420 left today"
+  "API calls used: 344, provider says 5578 left today"
  ]
 }

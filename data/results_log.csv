@@ -116,16 +116,19 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-07,1585397,2026-12-08T19:00:00+00:00,England,National League,Boreham Wood,Sutton Utd,home,1,3,1.3,,pending
 2026-12-07,1563316,2026-12-08T19:45:00+00:00,England,Championship,West Brom,Cardiff,home,1X,2,1.2,,pending
 2026-12-07,1650025,2026-12-07T23:00:00+00:00,Antigua-And-Barbuda,Premier Division,Potters Tigers,All Saints United,home,1X,2,,,pending
+2026-12-07,1605141,2026-12-08T10:00:00+00:00,Armenia,First League,Banants II,Olympia Yerevan,away,X2,3,,,pending
 2026-12-07,1639377,2026-12-09T07:00:00+00:00,Chinese-Taipei,Taiwan Football Premier League,Hang Yuen,Taipower,home,1X,3,,,pending
+2026-12-07,1605231,2026-12-09T10:00:00+00:00,Armenia,First League,Sardarapat 2,Araks Ararat,home,1X,2,,,pending
 2026-12-07,1649282,2026-12-09T13:30:00+00:00,Libya,Premier League,Assabah SC,Al Ahli Tripoli,away,X2,3,,,pending
 2026-12-07,1627280,2026-12-09T14:00:00+00:00,Angola,Girabola,Sagrada Esperança,Petro de Luanda,away,X2,3,,,pending
 2026-12-07,1651704,2026-12-10T14:20:00+00:00,Kuwait,Division 1,Yarmouk,Ittihad Al-Shorta,home,1X,2,,,pending
 2026-12-07,1642215,2026-12-10T14:00:00+00:00,India,Indian Super League,Chennaiyin,Churchill Brothers,home,1X,2,,,pending
+2026-12-07,1558302,2026-12-11T19:30:00+00:00,Poland,I Liga,Arka Gdynia,Odra Opole,home,1X,3,1.2,,pending
 2026-12-07,1654379,2026-12-11T14:00:00+00:00,Algeria,Ligue 2,GC Mascara,ASM Oran,home,1X,2,,,pending
 2026-12-07,1604024,2026-12-11T12:35:00+00:00,Saudi-Arabia,Division 1,Al Ula,Al Jeel,home,1X,2,,,pending
 2026-12-07,1628070,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al-Jolan SC,Karbala,home,1X,2,,,pending
 2026-12-07,1628075,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al Zawra'a,Newroz,home,1X,2,,,pending
 2026-12-07,1649308,2026-12-11T16:00:00+00:00,Libya,Premier League,Al Hilal,Al Sadaqa,home,1X,2,,,pending
-2026-12-07,1558302,2026-12-11T19:30:00+00:00,Poland,I Liga,Arka Gdynia,Odra Opole,home,1X,2,1.2,,pending
+2026-12-07,1567982,2026-12-11T19:30:00+00:00,Austria,2. Liga,Voitsberg,FC BW Linz,away,X2,3,1.2,,pending
 2026-12-07,1555233,2026-12-11T13:00:00+00:00,Israel,Liga Leumit,Kafr Qasim,Hapoel Kfar Shalem,away,X2,3,,,pending
 2026-12-07,1644305,2026-12-11T12:40:00+00:00,United-Arab-Emirates,Division 1,Al Jazira Al Hamra,Dibba Al Hisn,away,X2,3,,,pending
