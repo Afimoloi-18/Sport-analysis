@@ -145,3 +145,20 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-11,1555448,2026-12-12T17:00:00+00:00,Switzerland,Super League,FC Zurich,Grasshoppers,home,1X,2,1.25,,pending
 2026-12-11,1555857,2026-12-12T06:00:00+00:00,Japan,J3 League,Osaka,Sagamihara,away,X2,3,1.53,,pending
 2026-12-11,1555851,2026-12-12T05:00:00+00:00,Japan,J3 League,Kitakyushu,Fukushima United,away,X2,3,1.44,,pending
+2026-12-13,1556730,2026-12-13T15:00:00+00:00,Scotland,Premiership,Celtic,Hibernian,home,1,3,,,pending
+2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Rapid,Uta Arad,home,1,3,1.73,,pending
+2026-12-13,1654465,2026-12-13T01:00:00+00:00,Honduras,Liga Nacional,CD Olimpia,Real Espana,home,1X,3,,,pending
+2026-12-13,1641956,2026-12-13T08:00:00+00:00,Laos,Lao League,Ezra,Luangprabang FC,home,1X,3,,,pending
+2026-12-13,1654599,2026-12-13T12:45:00+00:00,Oman,Professional League,Al-Nahda,Smail,home,1X,3,,,pending
+2026-12-13,1655346,2026-12-13T14:00:00+00:00,Lesotho,Premier League,Lijabatho,Machokha,home,1X,3,,,pending
+2026-12-13,1610681,2026-12-13T11:00:00+00:00,Cambodia,C-League,Svay Rieng,Kompong Dewa,home,1X,2,,,pending
+2026-12-13,1552257,2026-12-13T16:00:00+00:00,Netherlands,Eredivisie,Twente,Sparta Rotterdam,home,1X,2,,,pending
+2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Cordoba,Castellón,home,1X,2,1.53,,pending
+2026-12-13,1548578,2026-12-13T14:00:00+00:00,Croatia,HNL,HNK Hajduk Split,HNK Rijeka,home,1X,2,1.25,,pending
+2026-12-13,1654478,2026-12-12T22:00:00+00:00,Argentina,Liga Profesional Argentina,Rosario Central,River Plate,home,1X,2,,,pending
+2026-12-13,1639401,2026-12-13T08:00:00+00:00,Chinese-Taipei,Taiwan Football Premier League,Hang Yuen,Kaohsiung,home,1X,2,,,pending
+2026-12-13,1631040,2026-12-13T15:00:00+00:00,Ghana,Division One League,Koforidua,Home Stars,home,1X,2,,,pending
+2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Real Avilés,Mérida AD,home,1X,2,1.33,,pending
+2026-12-13,1607355,2026-12-13T10:00:00+00:00,Hong-Kong,Premier League,Eastern,Kitchee,away,X2,3,,,pending
+2026-12-13,1649303,2026-12-13T13:30:00+00:00,Libya,Premier League,Al Watan,Al Ahli Tripoli,away,X2,3,,,pending
+2026-12-13,1581582,2026-12-13T14:00:00+00:00,Armenia,Premier League,Gandzasar,FC Noah,away,X2,3,,,pending
