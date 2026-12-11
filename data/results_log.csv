@@ -98,7 +98,7 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-05,1650021,2026-12-05T21:00:00+00:00,Antigua-And-Barbuda,Premier Division,Grenades,Pigotts Bullets,home,1X,2,,2-2,won
 2026-12-05,1649300,2026-12-05T16:00:00+00:00,Libya,Premier League,Military Union SC,Al Sadaqa,home,1X,2,,3-3,won
 2026-12-05,1555093,2026-12-05T17:00:00+00:00,Switzerland,Challenge League,Stade Lausanne-Ouchy,FC Winterthur,home,1X,2,1.35,0-2,lost
-2026-12-05,1634143,2026-12-05T17:00:00+00:00,Botswana,Premier League,Galaxy,TAFIC,home,1X,2,,,pending
+2026-12-05,1634143,2026-12-05T17:00:00+00:00,Botswana,Premier League,Galaxy,TAFIC,home,1X,2,,1-0,won
 2026-12-05,1552244,2026-12-05T19:00:00+00:00,Netherlands,Eredivisie,AZ Alkmaar,PSV Eindhoven,away,X2,3,1.44,1-2,void (red card)
 2026-12-05,1494827,2026-12-05T17:00:00+00:00,Norway,Eliteserien,Valerenga,Rosenborg,away,X2,3,1.25,3-3,won
 2026-12-06,1635118,2026-12-06T14:00:00+00:00,Bosnia,Premijer Liga,Borac Banja Luka,Siroki Brijeg,home,1,3,1.2,1-0,won
@@ -112,23 +112,36 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-06,1647140,2026-12-06T00:30:00+00:00,Aruba,Division di Honor,Sporting,RCA,home,1X,2,,1-1,won
 2026-12-06,1648826,2026-12-06T14:00:00+00:00,Malta,Premier League,Marsaxlokk,Valletta FC,home,1X,2,1.55,0-2,void (red card)
 2026-12-06,1648814,2026-12-06T16:30:00+00:00,Malta,Premier League,Mosta,Zabbar St. Patrick,away,X2,3,1.3,1-3,won
-2026-12-07,1646643,2026-12-07T13:00:00+00:00,India,I-League,Nagaland United,Chanmari,home,1X,2,,,pending
-2026-12-07,1585397,2026-12-08T19:00:00+00:00,England,National League,Boreham Wood,Sutton Utd,home,1,3,1.3,,pending
-2026-12-07,1563316,2026-12-08T19:45:00+00:00,England,Championship,West Brom,Cardiff,home,1X,2,1.2,,pending
-2026-12-07,1650025,2026-12-07T23:00:00+00:00,Antigua-And-Barbuda,Premier Division,Potters Tigers,All Saints United,home,1X,2,,,pending
-2026-12-07,1605141,2026-12-08T10:00:00+00:00,Armenia,First League,Banants II,Olympia Yerevan,away,X2,3,,,pending
-2026-12-07,1639377,2026-12-09T07:00:00+00:00,Chinese-Taipei,Taiwan Football Premier League,Hang Yuen,Taipower,home,1X,3,,,pending
-2026-12-07,1605231,2026-12-09T10:00:00+00:00,Armenia,First League,Sardarapat 2,Araks Ararat,home,1X,2,,,pending
-2026-12-07,1649282,2026-12-09T13:30:00+00:00,Libya,Premier League,Assabah SC,Al Ahli Tripoli,away,X2,3,,,pending
-2026-12-07,1627280,2026-12-09T14:00:00+00:00,Angola,Girabola,Sagrada Esperança,Petro de Luanda,away,X2,3,,,pending
-2026-12-07,1651704,2026-12-10T14:20:00+00:00,Kuwait,Division 1,Yarmouk,Ittihad Al-Shorta,home,1X,2,,,pending
-2026-12-07,1642215,2026-12-10T14:00:00+00:00,India,Indian Super League,Chennaiyin,Churchill Brothers,home,1X,2,,,pending
+2026-12-07,1646643,2026-12-07T13:00:00+00:00,India,I-League,Nagaland United,Chanmari,home,1X,2,,2-3,lost
+2026-12-07,1585397,2026-12-08T19:00:00+00:00,England,National League,Boreham Wood,Sutton Utd,home,1,3,1.3,2-2,lost
+2026-12-07,1563316,2026-12-08T19:45:00+00:00,England,Championship,West Brom,Cardiff,home,1X,2,1.2,1-1,won
+2026-12-07,1650025,2026-12-07T23:00:00+00:00,Antigua-And-Barbuda,Premier Division,Potters Tigers,All Saints United,home,1X,2,,2-0,won
+2026-12-07,1605141,2026-12-08T10:00:00+00:00,Armenia,First League,Banants II,Olympia Yerevan,away,X2,3,,,void
+2026-12-07,1639377,2026-12-09T07:00:00+00:00,Chinese-Taipei,Taiwan Football Premier League,Hang Yuen,Taipower,home,1X,3,,2-1,won
+2026-12-07,1605231,2026-12-09T10:00:00+00:00,Armenia,First League,Sardarapat 2,Araks Ararat,home,1X,2,,,void
+2026-12-07,1649282,2026-12-09T13:30:00+00:00,Libya,Premier League,Assabah SC,Al Ahli Tripoli,away,X2,3,,1-2,won
+2026-12-07,1627280,2026-12-09T14:00:00+00:00,Angola,Girabola,Sagrada Esperança,Petro de Luanda,away,X2,3,,1-3,won
+2026-12-07,1651704,2026-12-10T14:20:00+00:00,Kuwait,Division 1,Yarmouk,Ittihad Al-Shorta,home,1X,2,,1-2,lost
+2026-12-07,1642215,2026-12-10T14:00:00+00:00,India,Indian Super League,Chennaiyin,Churchill Brothers,home,1X,2,,4-0,won
 2026-12-07,1558302,2026-12-11T19:30:00+00:00,Poland,I Liga,Arka Gdynia,Odra Opole,home,1X,3,1.2,,pending
 2026-12-07,1654379,2026-12-11T14:00:00+00:00,Algeria,Ligue 2,GC Mascara,ASM Oran,home,1X,2,,,pending
 2026-12-07,1604024,2026-12-11T12:35:00+00:00,Saudi-Arabia,Division 1,Al Ula,Al Jeel,home,1X,2,,,pending
-2026-12-07,1628070,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al-Jolan SC,Karbala,home,1X,2,,,pending
+2026-12-07,1628070,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al-Jolan SC,Karbala,home,1X,2,,2-3,lost
 2026-12-07,1628075,2026-12-11T16:00:00+00:00,Iraq,Iraqi League,Al Zawra'a,Newroz,home,1X,2,,,pending
 2026-12-07,1649308,2026-12-11T16:00:00+00:00,Libya,Premier League,Al Hilal,Al Sadaqa,home,1X,2,,,pending
 2026-12-07,1567982,2026-12-11T19:30:00+00:00,Austria,2. Liga,Voitsberg,FC BW Linz,away,X2,3,1.2,,pending
 2026-12-07,1555233,2026-12-11T13:00:00+00:00,Israel,Liga Leumit,Kafr Qasim,Hapoel Kfar Shalem,away,X2,3,,,pending
 2026-12-07,1644305,2026-12-11T12:40:00+00:00,United-Arab-Emirates,Division 1,Al Jazira Al Hamra,Dibba Al Hisn,away,X2,3,,,pending
+2026-12-11,1561988,2026-12-12T18:30:00+00:00,Austria,Bundesliga,Rapid Vienna,Ried,home,1,3,1.25,,pending
+2026-12-11,1640142,2026-12-12T11:30:00+00:00,Bangladesh,Premier League,Bashundhara Kings,Rahmatgonj MFS,home,1X,2,,,pending
+2026-12-11,1557830,2026-12-12T15:00:00+00:00,Scotland,League Two,Clyde,Elgin City,home,1X,2,1.25,,pending
+2026-12-11,1600849,2026-12-12T16:00:00+00:00,Tanzania,Ligi kuu Bara,Azam,Dodoma Jiji,home,1X,2,,,pending
+2026-12-11,1585861,2026-12-12T16:00:00+00:00,Turkey,1. Lig,Bodrum FK,Iğdır FK,home,1X,2,1.4,,pending
+2026-12-11,1650744,2026-12-12T08:30:00+00:00,Indonesia,Liga Nusantara,Batavia,Persitara,home,1X,2,,,pending
+2026-12-11,1637745,2026-12-12T12:00:00+00:00,Indonesia,Liga 2,Dejan,Deltras,home,1X,2,,,pending
+2026-12-11,1574811,2026-12-12T13:45:00+00:00,France,Ligue 3,Versailles,Concarneau,home,1X,2,1.22,,pending
+2026-12-11,1565327,2026-12-12T15:00:00+00:00,Romania,Liga I,Corvinul Hunedoara,FC Botosani,home,1X,2,1.2,,pending
+2026-12-11,1563902,2026-12-12T12:30:00+00:00,England,League Two,Chesterfield,Grimsby,home,1X,2,1.25,,pending
+2026-12-11,1555448,2026-12-12T17:00:00+00:00,Switzerland,Super League,FC Zurich,Grasshoppers,home,1X,2,1.25,,pending
+2026-12-11,1555857,2026-12-12T06:00:00+00:00,Japan,J3 League,Osaka,Sagamihara,away,X2,3,1.53,,pending
+2026-12-11,1555851,2026-12-12T05:00:00+00:00,Japan,J3 League,Kitakyushu,Fukushima United,away,X2,3,1.44,,pending
