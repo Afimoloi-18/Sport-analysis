@@ -137,14 +137,14 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-11,1557830,2026-12-12T15:00:00+00:00,Scotland,League Two,Clyde,Elgin City,home,1X,2,1.25,,pending
 2026-12-11,1600849,2026-12-12T16:00:00+00:00,Tanzania,Ligi kuu Bara,Azam,Dodoma Jiji,home,1X,2,,,pending
 2026-12-11,1585861,2026-12-12T16:00:00+00:00,Turkey,1. Lig,Bodrum FK,Iğdır FK,home,1X,2,1.4,,pending
-2026-12-11,1650744,2026-12-12T08:30:00+00:00,Indonesia,Liga Nusantara,Batavia,Persitara,home,1X,2,,,pending
+2026-12-11,1650744,2026-12-12T08:30:00+00:00,Indonesia,Liga Nusantara,Batavia,Persitara,home,1X,2,,2-0,won
 2026-12-11,1637745,2026-12-12T12:00:00+00:00,Indonesia,Liga 2,Dejan,Deltras,home,1X,2,,,pending
 2026-12-11,1574811,2026-12-12T13:45:00+00:00,France,Ligue 3,Versailles,Concarneau,home,1X,2,1.22,,pending
 2026-12-11,1565327,2026-12-12T15:00:00+00:00,Romania,Liga I,Corvinul Hunedoara,FC Botosani,home,1X,2,1.2,,pending
 2026-12-11,1563902,2026-12-12T12:30:00+00:00,England,League Two,Chesterfield,Grimsby,home,1X,2,1.25,,pending
 2026-12-11,1555448,2026-12-12T17:00:00+00:00,Switzerland,Super League,FC Zurich,Grasshoppers,home,1X,2,1.25,,pending
-2026-12-11,1555857,2026-12-12T06:00:00+00:00,Japan,J3 League,Osaka,Sagamihara,away,X2,3,1.53,,pending
-2026-12-11,1555851,2026-12-12T05:00:00+00:00,Japan,J3 League,Kitakyushu,Fukushima United,away,X2,3,1.44,,pending
+2026-12-11,1555857,2026-12-12T06:00:00+00:00,Japan,J3 League,Osaka,Sagamihara,away,X2,3,1.53,1-1,won
+2026-12-11,1555851,2026-12-12T05:00:00+00:00,Japan,J3 League,Kitakyushu,Fukushima United,away,X2,3,1.44,2-2,won
 2026-12-13,1556730,2026-12-13T15:00:00+00:00,Scotland,Premiership,Celtic,Hibernian,home,1,3,,,pending
 2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Rapid,Uta Arad,home,1,3,1.73,,pending
 2026-12-13,1654465,2026-12-13T01:00:00+00:00,Honduras,Liga Nacional,CD Olimpia,Real Espana,home,1X,3,,,pending
@@ -162,6 +162,10 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-13,1607355,2026-12-13T10:00:00+00:00,Hong-Kong,Premier League,Eastern,Kitchee,away,X2,3,,,pending
 2026-12-13,1649303,2026-12-13T13:30:00+00:00,Libya,Premier League,Al Watan,Al Ahli Tripoli,away,X2,3,,,pending
 2026-12-13,1581582,2026-12-13T14:00:00+00:00,Armenia,Premier League,Gandzasar,FC Noah,away,X2,3,,,pending
+2026-12-12,1576264,2026-12-12T12:00:00+00:00,Germany,2. Bundesliga,Hertha BSC,SV Darmstadt 98,home,1,2,1.33,,pending
+2026-12-12,1555447,2026-12-12T19:30:00+00:00,Switzerland,Super League,BSC Young Boys,Lausanne,home,1,2,1.36,,pending
+2026-12-12,1557091,2026-12-12T15:00:00+00:00,Scotland,League One,Alloa Athletic,Ross County,away,2,3,1.3,,pending
+2026-12-12,1650496,2026-12-12T14:00:00+00:00,Wales,Welsh Cup,Haverfordwest County AFC,The New Saints,away,2,3,1.2,,pending
 2026-12-12,1601297,2026-12-12T14:00:00+00:00,Italy,Serie A Women,Roma W,Inter Milano W,home,1X,3,1.3,,pending
 2026-12-12,1651539,2026-12-12T13:30:00+00:00,South-Africa,League Cup,Orlando Pirates,Kaizer Chiefs,home,1X,3,1.22,,pending
 2026-12-12,1619367,2026-12-12T15:20:00+00:00,Saudi-Arabia,Premier League Women,Al Ittihad W,Al Hilal W,home,1X,2,,,pending

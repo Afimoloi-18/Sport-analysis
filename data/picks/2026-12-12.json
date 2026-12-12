@@ -187,6 +187,772 @@
   },
   {
    "fixture": {
+    "id": 1576264,
+    "date": "2026-12-12T12:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 79,
+    "league": "2. Bundesliga",
+    "country": "Germany",
+    "home_id": 159,
+    "away_id": 181,
+    "home": "Hertha BSC",
+    "away": "SV Darmstadt 98",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "1",
+    "backed": "home",
+    "reason": "Mismatch upgrade: 1.64 points per game stronger",
+    "home": {
+     "gate": {
+      "pass": true,
+      "goals": 16,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "DWWWW",
+      "w": 4,
+      "d": 1,
+      "l": 0
+     },
+     "r1": true,
+     "r2": false,
+     "r3": true,
+     "score": 2,
+     "ppg": 2.71,
+     "conceded5": 4
+    },
+    "away": {
+     "gate": {
+      "pass": false,
+      "goals": 5,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "WLWLD",
+      "w": 2,
+      "d": 1,
+      "l": 2
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 1.07,
+     "conceded5": 6
+    },
+    "common": {
+     "home_pass": true,
+     "away_pass": false,
+     "home_better": 2,
+     "away_better": 0,
+     "rows": [
+      {
+       "opponent": "Arminia Bielefeld",
+       "home": {
+        "name": "Arminia Bielefeld",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-10-24"
+       },
+       "away": {
+        "name": "Arminia Bielefeld",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-09-11"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Energie Cottbus",
+       "home": {
+        "name": "Energie Cottbus",
+        "res": "W",
+        "score": "4-0",
+        "date": "2026-11-22"
+       },
+       "away": {
+        "name": "Energie Cottbus",
+        "res": "W",
+        "score": "3-1",
+        "date": "2026-10-10"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Karlsruher SC",
+       "home": {
+        "name": "Karlsruher SC",
+        "res": "W",
+        "score": "4-0",
+        "date": "2026-11-28"
+       },
+       "away": {
+        "name": "Karlsruher SC",
+        "res": "L",
+        "score": "0-4",
+        "date": "2026-10-18"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "VfL Wolfsburg",
+       "home": {
+        "name": "VfL Wolfsburg",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-11-07"
+       },
+       "away": {
+        "name": "VfL Wolfsburg",
+        "res": "L",
+        "score": "1-5",
+        "date": "2026-09-18"
+       },
+       "edge": "home"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": false,
+     "away_pass": false,
+     "meetings": [
+      {
+       "date": "2026-02-01",
+       "home": "Hertha BSC",
+       "away": "SV Darmstadt 98",
+       "score": "2-2"
+      },
+      {
+       "date": "2025-08-24",
+       "home": "SV Darmstadt 98",
+       "away": "Hertha BSC",
+       "score": "0-0"
+      }
+     ],
+     "home_wins": 0,
+     "away_wins": 0
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": 1.64
+   },
+   "day_index": 0,
+   "odds": 1.33,
+   "bookmaker": "William Hill"
+  },
+  {
+   "fixture": {
+    "id": 1555447,
+    "date": "2026-12-12T19:30:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 207,
+    "league": "Super League",
+    "country": "Switzerland",
+    "home_id": 565,
+    "away_id": 1014,
+    "home": "BSC Young Boys",
+    "away": "Lausanne",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "1",
+    "backed": "home",
+    "reason": "Mismatch upgrade: 1.69 points per game stronger",
+    "home": {
+     "gate": {
+      "pass": true,
+      "goals": 11,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WWWWL",
+      "w": 4,
+      "d": 0,
+      "l": 1
+     },
+     "r1": true,
+     "r2": false,
+     "r3": true,
+     "score": 2,
+     "ppg": 2.31,
+     "conceded5": 9
+    },
+    "away": {
+     "gate": {
+      "pass": false,
+      "goals": 9,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "DDDDL",
+      "w": 0,
+      "d": 4,
+      "l": 1
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 0.62,
+     "conceded5": 10
+    },
+    "common": {
+     "home_pass": true,
+     "away_pass": false,
+     "home_better": 7,
+     "away_better": 0,
+     "rows": [
+      {
+       "opponent": "FC Lugano",
+       "home": {
+        "name": "FC Lugano",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-09-12"
+       },
+       "away": {
+        "name": "FC Lugano",
+        "res": "L",
+        "score": "0-4",
+        "date": "2026-09-20"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "FC ST. Gallen",
+       "home": {
+        "name": "FC ST. Gallen",
+        "res": "W",
+        "score": "2-0",
+        "date": "2026-10-24"
+       },
+       "away": {
+        "name": "FC ST. Gallen",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-10-11"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "FC Sion",
+       "home": {
+        "name": "FC Sion",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-11-29"
+       },
+       "away": {
+        "name": "FC Sion",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-12-06"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "FC Thun",
+       "home": {
+        "name": "FC Thun",
+        "res": "W",
+        "score": "3-2",
+        "date": "2026-11-21"
+       },
+       "away": {
+        "name": "FC Thun",
+        "res": "L",
+        "score": "4-5",
+        "date": "2026-11-01"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "FC Vaduz",
+       "home": {
+        "name": "FC Vaduz",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-12-05"
+       },
+       "away": {
+        "name": "FC Vaduz",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-11-22"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Grasshoppers",
+       "home": {
+        "name": "Grasshoppers",
+        "res": "W",
+        "score": "2-0",
+        "date": "2026-10-11"
+       },
+       "away": {
+        "name": "Grasshoppers",
+        "res": "D",
+        "score": "1-1",
+        "date": "2026-11-07"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Servette FC",
+       "home": {
+        "name": "Servette FC",
+        "res": "W",
+        "score": "3-2",
+        "date": "2026-09-19"
+       },
+       "away": {
+        "name": "Servette FC",
+        "res": "D",
+        "score": "0-0",
+        "date": "2026-11-28"
+       },
+       "edge": "home"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": false,
+     "away_pass": false,
+     "meetings": [
+      {
+       "date": "2026-08-08",
+       "home": "Lausanne",
+       "away": "BSC Young Boys",
+       "score": "2-2"
+      },
+      {
+       "date": "2026-03-15",
+       "home": "Lausanne",
+       "away": "BSC Young Boys",
+       "score": "0-2"
+      },
+      {
+       "date": "2026-01-17",
+       "home": "BSC Young Boys",
+       "away": "Lausanne",
+       "score": "1-3"
+      }
+     ],
+     "home_wins": 1,
+     "away_wins": 1
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": 1.69
+   },
+   "day_index": 0,
+   "odds": 1.36,
+   "bookmaker": "William Hill"
+  },
+  {
+   "fixture": {
+    "id": 1557091,
+    "date": "2026-12-12T15:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 183,
+    "league": "League One",
+    "country": "Scotland",
+    "home_id": 1391,
+    "away_id": 902,
+    "home": "Alloa Athletic",
+    "away": "Ross County",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "2",
+    "backed": "away",
+    "reason": "Mismatch upgrade: 2.00 points per game stronger",
+    "home": {
+     "gate": {
+      "pass": false,
+      "goals": 6,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "LDLLL",
+      "w": 0,
+      "d": 1,
+      "l": 4
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 0.76,
+     "conceded5": 13
+    },
+    "away": {
+     "gate": {
+      "pass": true,
+      "goals": 15,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WWWWW",
+      "w": 5,
+      "d": 0,
+      "l": 0
+     },
+     "r1": true,
+     "r2": true,
+     "r3": true,
+     "score": 3,
+     "ppg": 2.76,
+     "conceded5": 4
+    },
+    "common": {
+     "home_pass": false,
+     "away_pass": true,
+     "home_better": 0,
+     "away_better": 7,
+     "rows": [
+      {
+       "opponent": "Airdrie United",
+       "home": {
+        "name": "Airdrie United",
+        "res": "L",
+        "score": "2-3",
+        "date": "2026-11-07"
+       },
+       "away": {
+        "name": "Airdrie United",
+        "res": "W",
+        "score": "4-0",
+        "date": "2026-10-24"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Cove Rangers",
+       "home": {
+        "name": "Cove Rangers",
+        "res": "L",
+        "score": "1-3",
+        "date": "2026-12-05"
+       },
+       "away": {
+        "name": "Cove Rangers",
+        "res": "W",
+        "score": "5-1",
+        "date": "2026-11-21"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "East Fife",
+       "home": {
+        "name": "East Fife",
+        "res": "W",
+        "score": "3-0",
+        "date": "2026-10-17"
+       },
+       "away": {
+        "name": "East Fife",
+        "res": "W",
+        "score": "2-0",
+        "date": "2026-12-05"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "East Kilbride",
+       "home": {
+        "name": "East Kilbride",
+        "res": "L",
+        "score": "1-4",
+        "date": "2026-11-14"
+       },
+       "away": {
+        "name": "East Kilbride",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-10-31"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Hamilton Academical",
+       "home": {
+        "name": "Hamilton Academical",
+        "res": "L",
+        "score": "0-3",
+        "date": "2026-10-10"
+       },
+       "away": {
+        "name": "Hamilton Academical",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-11-14"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Montrose",
+       "home": {
+        "name": "Montrose",
+        "res": "D",
+        "score": "1-1",
+        "date": "2026-11-21"
+       },
+       "away": {
+        "name": "Montrose",
+        "res": "W",
+        "score": "5-0",
+        "date": "2026-10-10"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Peterhead",
+       "home": {
+        "name": "Peterhead",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-10-31"
+       },
+       "away": {
+        "name": "Peterhead",
+        "res": "W",
+        "score": "4-1",
+        "date": "2026-11-07"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Queen of the South",
+       "home": {
+        "name": "Queen of the South",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-10-24"
+       },
+       "away": {
+        "name": "Queen of the South",
+        "res": "W",
+        "score": "7-1",
+        "date": "2026-10-17"
+       },
+       "edge": "away"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": false,
+     "away_pass": true,
+     "meetings": [
+      {
+       "date": "2026-10-03",
+       "home": "Ross County",
+       "away": "Alloa Athletic",
+       "score": "4-1"
+      }
+     ],
+     "home_wins": 0,
+     "away_wins": 1
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": -2.0
+   },
+   "day_index": 0,
+   "odds": 1.3,
+   "bookmaker": "William Hill"
+  },
+  {
+   "fixture": {
+    "id": 1650496,
+    "date": "2026-12-12T14:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 112,
+    "league": "Welsh Cup",
+    "country": "Wales",
+    "home_id": 2194,
+    "away_id": 354,
+    "home": "Haverfordwest County AFC",
+    "away": "The New Saints",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "2",
+    "backed": "away",
+    "reason": "Mismatch upgrade: 1.79 points per game stronger",
+    "home": {
+     "gate": {
+      "pass": false,
+      "goals": 4,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "WLLLW",
+      "w": 2,
+      "d": 0,
+      "l": 3
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 1.0,
+     "conceded5": 8
+    },
+    "away": {
+     "gate": {
+      "pass": true,
+      "goals": 12,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WWWWD",
+      "w": 4,
+      "d": 1,
+      "l": 0
+     },
+     "r1": true,
+     "r2": true,
+     "r3": true,
+     "score": 3,
+     "ppg": 2.79,
+     "conceded5": 2
+    },
+    "common": {
+     "home_pass": false,
+     "away_pass": true,
+     "home_better": 0,
+     "away_better": 3,
+     "rows": [
+      {
+       "opponent": "Ammanford AFC",
+       "home": {
+        "name": "Ammanford AFC",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-10-30"
+       },
+       "away": {
+        "name": "Ammanford AFC",
+        "res": "W",
+        "score": "9-0",
+        "date": "2026-10-23"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Flint Town United",
+       "home": {
+        "name": "Flint Town United",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-10-03"
+       },
+       "away": {
+        "name": "Flint Town United",
+        "res": "W",
+        "score": "4-0",
+        "date": "2026-11-27"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "GAP Connah S Quay FC",
+       "home": {
+        "name": "GAP Connah S Quay FC",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-11-27"
+       },
+       "away": {
+        "name": "GAP Connah S Quay FC",
+        "res": "D",
+        "score": "0-0",
+        "date": "2026-10-31"
+       },
+       "edge": "away"
+      },
+      {
+       "opponent": "Penybont",
+       "home": {
+        "name": "Penybont",
+        "res": "L",
+        "score": "0-2",
+        "date": "2026-11-20"
+       },
+       "away": {
+        "name": "Penybont",
+        "res": "W",
+        "score": "4-2",
+        "date": "2026-12-05"
+       },
+       "edge": "away"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": false,
+     "away_pass": true,
+     "meetings": [
+      {
+       "date": "2026-08-07",
+       "home": "The New Saints",
+       "away": "Haverfordwest County AFC",
+       "score": "2-0"
+      },
+      {
+       "date": "2025-11-01",
+       "home": "Haverfordwest County AFC",
+       "away": "The New Saints",
+       "score": "2-3"
+      },
+      {
+       "date": "2025-09-06",
+       "home": "The New Saints",
+       "away": "Haverfordwest County AFC",
+       "score": "5-0"
+      }
+     ],
+     "home_wins": 0,
+     "away_wins": 3
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": -1.79
+   },
+   "day_index": 0,
+   "odds": 1.2,
+   "bookmaker": "William Hill"
+  },
+  {
+   "fixture": {
     "id": 1601297,
     "date": "2026-12-12T14:00:00+00:00",
     "status": "NS",
@@ -1398,178 +2164,6 @@
    "day_index": 0,
    "odds": 1.4,
    "bookmaker": "William Hill"
-  },
-  {
-   "fixture": {
-    "id": 1650744,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 1253,
-    "league": "Liga Nusantara",
-    "country": "Indonesia",
-    "home_id": 28708,
-    "away_id": 28718,
-    "home": "Batavia",
-    "away": "Persitara",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "1X",
-    "backed": "home",
-    "reason": "",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 12,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLLLW",
-      "w": 1,
-      "d": 0,
-      "l": 4
-     },
-     "r1": true,
-     "r2": true,
-     "r3": false,
-     "score": 2,
-     "ppg": 1.0,
-     "conceded5": 7
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 3,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLLLL",
-      "w": 0,
-      "d": 0,
-      "l": 5
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.0,
-     "conceded5": 35
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Nusantara United",
-       "home": {
-        "name": "Nusantara United",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-11-13"
-       },
-       "away": {
-        "name": "Nusantara United",
-        "res": "L",
-        "score": "1-6",
-        "date": "2026-12-04"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Pekanbaru",
-       "home": {
-        "name": "Pekanbaru",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-11-30"
-       },
-       "away": {
-        "name": "Pekanbaru",
-        "res": "L",
-        "score": "0-5",
-        "date": "2026-11-13"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Persekat",
-       "home": {
-        "name": "Persekat",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-12-08"
-       },
-       "away": {
-        "name": "Persekat",
-        "res": "L",
-        "score": "2-8",
-        "date": "2026-11-29"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Persikota Tangerang",
-       "home": {
-        "name": "Persikota Tangerang",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-12-04"
-       },
-       "away": {
-        "name": "Persikota Tangerang",
-        "res": "L",
-        "score": "0-7",
-        "date": "2026-11-25"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Pesik",
-       "home": {
-        "name": "Pesik",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-25"
-       },
-       "away": {
-        "name": "Pesik",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-11-17"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": true,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-11-21",
-       "home": "Persitara",
-       "away": "Batavia",
-       "score": "0-11"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 6,
-     "away_games": 6
-    },
-    "ppg_gap": 1.0
-   },
-   "day_index": 0,
-   "odds": null,
-   "bookmaker": null
   },
   {
    "fixture": {
@@ -2916,7 +3510,7 @@
     "ppg_gap": 0.62
    },
    "day_index": 0,
-   "odds": 1.3,
+   "odds": 1.25,
    "bookmaker": "William Hill"
   },
   {
@@ -3143,1399 +3737,8 @@
  "cuts": [
   {
    "fixture": {
-    "id": 1650027,
-    "date": "2026-12-12T00:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 1048,
-    "league": "Premier Division",
-    "country": "Antigua-And-Barbuda",
-    "home_id": 22794,
-    "away_id": 22793,
-    "home": "Green City",
-    "away": "Garden Stars",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (9 goals in last 5); Away: 0/3 rules",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DWDDD",
-      "w": 1,
-      "d": 4,
-      "l": 0
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.4,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 10,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWWLW",
-      "w": 3,
-      "d": 0,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 2.0,
-     "conceded5": 8
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 2,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "All Saints United",
-       "home": {
-        "name": "All Saints United",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-11-29"
-       },
-       "away": {
-        "name": "All Saints United",
-        "res": "W",
-        "score": "4-2",
-        "date": "2026-10-17"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Aston Villa",
-       "home": {
-        "name": "Aston Villa",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-04-26"
-       },
-       "away": {
-        "name": "Aston Villa",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-30"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Freemansville",
-       "home": {
-        "name": "Freemansville",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-30"
-       },
-       "away": {
-        "name": "Freemansville",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-12-06"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Hoppers",
-       "home": {
-        "name": "Hoppers",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Hoppers",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-11-07"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Ottos Rangers",
-       "home": {
-        "name": "Ottos Rangers",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-03-22"
-       },
-       "away": {
-        "name": "Ottos Rangers",
-        "res": "W",
-        "score": "5-0",
-        "date": "2026-04-12"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Pigotts Bullets",
-       "home": {
-        "name": "Pigotts Bullets",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "Pigotts Bullets",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-11"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-01-25",
-       "home": "Garden Stars",
-       "away": "Green City",
-       "score": "0-0"
-      },
-      {
-       "date": "2025-10-26",
-       "home": "Garden Stars",
-       "away": "Green City",
-       "score": "3-2"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.6
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1647143,
-    "date": "2026-12-12T00:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 421,
-    "league": "Division di Honor",
-    "country": "Aruba",
-    "home_id": 8239,
-    "away_id": 8243,
-    "home": "La Fama",
-    "away": "Caiquetio",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 0/3 rules; Away: 0/3 rules",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 15,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWLWL",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.29,
-     "conceded5": 11
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 12,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DDWWD",
-      "w": 2,
-      "d": 3,
-      "l": 0
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.5,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 2,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "Bubali",
-       "home": {
-        "name": "Bubali",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Bubali",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-03"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Estrella",
-       "home": {
-        "name": "Estrella",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Estrella",
-        "res": "W",
-        "score": "5-3",
-        "date": "2026-11-08"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Nacional",
-       "home": {
-        "name": "Nacional",
-        "res": "W",
-        "score": "6-1",
-        "date": "2026-11-17"
-       },
-       "away": {
-        "name": "Nacional",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-11-21"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "RCA",
-       "home": {
-        "name": "RCA",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "RCA",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-28"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "River Plate",
-       "home": {
-        "name": "River Plate",
-        "res": "W",
-        "score": "6-0",
-        "date": "2026-12-01"
-       },
-       "away": {
-        "name": "River Plate",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-12-07"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Sporting",
-       "home": {
-        "name": "Sporting",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-05-31"
-       },
-       "away": {
-        "name": "Sporting",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-26"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.21
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1556183,
-    "date": "2026-12-12T07:00:00+00:00",
-    "status": "NS",
-    "season": 2027,
-    "league_id": 98,
-    "league": "J1 League",
-    "country": "Japan",
-    "home_id": 293,
-    "away_id": 306,
-    "home": "Gamba Osaka",
-    "away": "Tokyo Verdy",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (4 goals in last 5); Away: gate fail (3 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 4,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DWLLD",
-      "w": 1,
-      "d": 2,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.94,
-     "conceded5": 5
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 3,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLLDW",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.0,
-     "conceded5": 5
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "Avispa Fukuoka",
-       "home": {
-        "name": "Avispa Fukuoka",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-21"
-       },
-       "away": {
-        "name": "Avispa Fukuoka",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Kyoto Sanga",
-       "home": {
-        "name": "Kyoto Sanga",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Kyoto Sanga",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-12-05"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Machida Zelvia",
-       "home": {
-        "name": "Machida Zelvia",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-01"
-       },
-       "away": {
-        "name": "Machida Zelvia",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-11-29"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Shimizu S-pulse",
-       "home": {
-        "name": "Shimizu S-pulse",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-17"
-       },
-       "away": {
-        "name": "Shimizu S-pulse",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-07"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Yokohama F. Marinos",
-       "home": {
-        "name": "Yokohama F. Marinos",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Yokohama F. Marinos",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-21"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-06-06",
-       "home": "Tokyo Verdy",
-       "away": "Gamba Osaka",
-       "score": "2-4"
-      },
-      {
-       "date": "2026-05-30",
-       "home": "Gamba Osaka",
-       "away": "Tokyo Verdy",
-       "score": "1-1"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.06
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1607351,
-    "date": "2026-12-12T07:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 380,
-    "league": "Premier League",
-    "country": "Hong-Kong",
-    "home_id": 6401,
-    "away_id": 4467,
-    "home": "North District",
-    "away": "Eastern District",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (9 goals in last 5); Away: gate fail (8 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WLWWW",
-      "w": 4,
-      "d": 0,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.44,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 8,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLWDL",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.25,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 4,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "BC Rangers",
-       "home": {
-        "name": "BC Rangers",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-18"
-       },
-       "away": {
-        "name": "BC Rangers",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-08-30"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Eastern",
-       "home": {
-        "name": "Eastern",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-10-09"
-       },
-       "away": {
-        "name": "Eastern",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-17"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Kitchee",
-       "home": {
-        "name": "Kitchee",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-08-29"
-       },
-       "away": {
-        "name": "Kitchee",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-09-06"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Kowloon City",
-       "home": {
-        "name": "Kowloon City",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-08"
-       },
-       "away": {
-        "name": "Kowloon City",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-11-29"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Shatin",
-       "home": {
-        "name": "Shatin",
-        "res": "W",
-        "score": "5-0",
-        "date": "2026-09-06"
-       },
-       "away": {
-        "name": "Shatin",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-31"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Southern District",
-       "home": {
-        "name": "Southern District",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Southern District",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-10-11"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Warriors",
-       "home": {
-        "name": "Warriors",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-20"
-       },
-       "away": {
-        "name": "Warriors",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-09-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Wofoo Tai Po",
-       "home": {
-        "name": "Wofoo Tai Po",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-08-23"
-       },
-       "away": {
-        "name": "Wofoo Tai Po",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-08"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-03-01",
-       "home": "North District",
-       "away": "Eastern District",
-       "score": "2-2"
-      },
-      {
-       "date": "2026-01-24",
-       "home": "Eastern District",
-       "away": "North District",
-       "score": "0-2"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 1.19
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1607352,
-    "date": "2026-12-12T07:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 380,
-    "league": "Premier League",
-    "country": "Hong-Kong",
-    "home_id": 4457,
-    "away_id": 4207,
-    "home": "Wofoo Tai Po",
-    "away": "Warriors",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 0/3 rules; Away: gate fail (9 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 10,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWWDL",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.62,
-     "conceded5": 8
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWLWW",
-      "w": 4,
-      "d": 0,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.62,
-     "conceded5": 7
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 3,
-     "rows": [
-      {
-       "opponent": "BC Rangers",
-       "home": {
-        "name": "BC Rangers",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-09-05"
-       },
-       "away": {
-        "name": "BC Rangers",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Eastern District",
-       "home": {
-        "name": "Eastern District",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-08"
-       },
-       "away": {
-        "name": "Eastern District",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-09-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Hong Kong FC",
-       "home": {
-        "name": "Hong Kong FC",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-09-12"
-       },
-       "away": {
-        "name": "Hong Kong FC",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-09-06"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Kitchee",
-       "home": {
-        "name": "Kitchee",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "Kitchee",
-        "res": "L",
-        "score": "1-5",
-        "date": "2026-10-19"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Kowloon City",
-       "home": {
-        "name": "Kowloon City",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Kowloon City",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-08-23"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "North District",
-       "home": {
-        "name": "North District",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-08-23"
-       },
-       "away": {
-        "name": "North District",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-20"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Southern District",
-       "home": {
-        "name": "Southern District",
-        "res": "W",
-        "score": "4-2",
-        "date": "2026-10-19"
-       },
-       "away": {
-        "name": "Southern District",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-07"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-05-17",
-       "home": "Warriors",
-       "away": "Wofoo Tai Po",
-       "score": "2-3"
-      },
-      {
-       "date": "2026-01-17",
-       "home": "Wofoo Tai Po",
-       "away": "Warriors",
-       "score": "3-5"
-      },
-      {
-       "date": "2025-08-30",
-       "home": "Warriors",
-       "away": "Wofoo Tai Po",
-       "score": "2-2"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.0
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1635041,
-    "date": "2026-12-12T08:00:00+00:00",
-    "status": "NS",
-    "season": 2027,
-    "league_id": 637,
-    "league": "V.League 2",
-    "country": "Vietnam",
-    "home_id": 9162,
-    "away_id": 28215,
-    "home": "B\u00f3ng \u0111\u00e1 Hu\u1ebf",
-    "away": "Lam Dong",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (3 goals in last 5); Away: gate fail (5 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 3,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLDLW",
-      "w": 1,
-      "d": 1,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.55,
-     "conceded5": 15
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWLLD",
-      "w": 1,
-      "d": 1,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.64,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "Binh Dinh",
-       "home": {
-        "name": "Binh Dinh",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "Binh Dinh",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-10-23"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Binh Duong",
-       "home": {
-        "name": "Binh Duong",
-        "res": "L",
-        "score": "0-5",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "Binh Duong",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-10-10"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Hung Yen",
-       "home": {
-        "name": "Hung Yen",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-10-28"
-       },
-       "away": {
-        "name": "Hung Yen",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-12-05"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Long An",
-       "home": {
-        "name": "Long An",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-27"
-       },
-       "away": {
-        "name": "Long An",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-12-01"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Pho Hien",
-       "home": {
-        "name": "Pho Hien",
-        "res": "L",
-        "score": "0-5",
-        "date": "2026-12-01"
-       },
-       "away": {
-        "name": "Pho Hien",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-27"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Sanna Khanh Hoa",
-       "home": {
-        "name": "Sanna Khanh Hoa",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-01"
-       },
-       "away": {
-        "name": "Sanna Khanh Hoa",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-07"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "V\u0103n Hi\u1ebfn",
-       "home": {
-        "name": "V\u0103n Hi\u1ebfn",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-06"
-       },
-       "away": {
-        "name": "V\u0103n Hi\u1ebfn",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-10-17"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Xuan Thien Phu Tho",
-       "home": {
-        "name": "Xuan Thien Phu Tho",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Xuan Thien Phu Tho",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-11-27"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.09
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1641954,
-    "date": "2026-12-12T08:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 647,
-    "league": "Lao League",
-    "country": "Laos",
-    "home_id": 28451,
-    "away_id": 9425,
-    "home": "Oudomxay Entremets",
-    "away": "Master 7",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (2 goals in last 5); Away: gate fail (5 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 2,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLLLL",
-      "w": 0,
-      "d": 0,
-      "l": 5
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.0,
-     "conceded5": 12
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WDLDL",
-      "w": 1,
-      "d": 2,
-      "l": 2
-     },
-     "r1": true,
-     "r2": false,
-     "r3": false,
-     "score": 1,
-     "ppg": 0.75,
-     "conceded5": 11
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 4,
-     "rows": [
-      {
-       "opponent": "Champasak United",
-       "home": {
-        "name": "Champasak United",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "Champasak United",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-10-10"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Ezra",
-       "home": {
-        "name": "Ezra",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "Ezra",
-        "res": "L",
-        "score": "0-7",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Lao Army",
-       "home": {
-        "name": "Lao Army",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Lao Army",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-15"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Lao Toyota",
-       "home": {
-        "name": "Lao Toyota",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Lao Toyota",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-29"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Luangprabang FC",
-       "home": {
-        "name": "Luangprabang FC",
-        "res": "L",
-        "score": "0-8",
-        "date": "2026-10-17"
-       },
-       "away": {
-        "name": "Luangprabang FC",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-12-06"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Savannakhet",
-       "home": {
-        "name": "Savannakhet",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Savannakhet",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-01"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Viengchanh",
-       "home": {
-        "name": "Viengchanh",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-11-15"
-       },
-       "away": {
-        "name": "Viengchanh",
-        "res": "L",
-        "score": "1-6",
-        "date": "2026-11-22"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 8,
-     "away_games": 10
-    },
-    "ppg_gap": -0.75
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
     "id": 1650747,
-    "date": "2026-12-12T08:00:00+00:00",
+    "date": "2026-12-12T08:30:00+00:00",
     "status": "NS",
     "season": 2026,
     "league_id": 1253,
@@ -4715,2102 +3918,6 @@
      "away_games": 7
     },
     "ppg_gap": 0.29
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1622871,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 274,
-    "league": "Liga 1",
-    "country": "Indonesia",
-    "home_id": 2444,
-    "away_id": 24993,
-    "home": "Persepam Madura Utd",
-    "away": "Isenmulang Kalteng",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (8 goals in last 5); Away: gate fail (8 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 8,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WDDLW",
-      "w": 2,
-      "d": 2,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": false,
-     "score": 1,
-     "ppg": 1.85,
-     "conceded5": 4
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 8,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WLWDW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 1.15,
-     "conceded5": 6
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Java United",
-       "home": {
-        "name": "Java United",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Java United",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-20"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Persebaya Surabaya",
-       "home": {
-        "name": "Persebaya Surabaya",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-10-26"
-       },
-       "away": {
-        "name": "Persebaya Surabaya",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-09"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Persib Bandung",
-       "home": {
-        "name": "Persib Bandung",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-22"
-       },
-       "away": {
-        "name": "Persib Bandung",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-11-01"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Persik Kediri",
-       "home": {
-        "name": "Persik Kediri",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-10-09"
-       },
-       "away": {
-        "name": "Persik Kediri",
-        "res": "L",
-        "score": "2-4",
-        "date": "2026-12-04"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.7
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1637743,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 275,
-    "league": "Liga 2",
-    "country": "Indonesia",
-    "home_id": 4236,
-    "away_id": 2456,
-    "home": "PSPS",
-    "away": "Semen Padang",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (8 goals in last 5); Away: gate fail (6 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 8,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWDWD",
-      "w": 2,
-      "d": 2,
-      "l": 1
-     },
-     "r1": false,
-     "r2": true,
-     "r3": false,
-     "score": 1,
-     "ppg": 2.17,
-     "conceded5": 5
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 6,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WDLDW",
-      "w": 2,
-      "d": 2,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.58,
-     "conceded5": 5
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Bekasi City",
-       "home": {
-        "name": "Bekasi City",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Bekasi City",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-30"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "PSGC Ciamis",
-       "home": {
-        "name": "PSGC Ciamis",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "PSGC Ciamis",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-09-26"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "PSMS Medan",
-       "home": {
-        "name": "PSMS Medan",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "PSMS Medan",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-17"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Persikad Depok FC",
-       "home": {
-        "name": "Persikad Depok FC",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Persikad Depok FC",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-12-06"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Persiku Kudus",
-       "home": {
-        "name": "Persiku Kudus",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-10-18"
-       },
-       "away": {
-        "name": "Persiku Kudus",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Sumsel United",
-       "home": {
-        "name": "Sumsel United",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-09-26"
-       },
-       "away": {
-        "name": "Sumsel United",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-30"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": true,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-10-04",
-       "home": "Semen Padang",
-       "away": "PSPS",
-       "score": "0-1"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.59
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1637744,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 275,
-    "league": "Liga 2",
-    "country": "Indonesia",
-    "home_id": 2440,
-    "away_id": 2450,
-    "home": "Persipura Jayapura",
-    "away": "Persela Lamongan",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (6 goals in last 5); Away: 1/3 rules",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 6,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DWLWL",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.5,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 13,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "DWWLW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 2.0,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "Dejan",
-       "home": {
-        "name": "Dejan",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-10-02"
-       },
-       "away": {
-        "name": "Dejan",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-25"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Deltras",
-       "home": {
-        "name": "Deltras",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Deltras",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-11-21"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "PSBS Biak Numfor",
-       "home": {
-        "name": "PSBS Biak Numfor",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-11-29"
-       },
-       "away": {
-        "name": "PSBS Biak Numfor",
-        "res": "W",
-        "score": "6-0",
-        "date": "2026-09-27"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "RANS Nusantara",
-       "home": {
-        "name": "RANS Nusantara",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "RANS Nusantara",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-28"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-10-31",
-       "home": "Persela Lamongan",
-       "away": "Persipura Jayapura",
-       "score": "3-1"
-      },
-      {
-       "date": "2026-04-11",
-       "home": "Persipura Jayapura",
-       "away": "Persela Lamongan",
-       "score": "0-0"
-      },
-      {
-       "date": "2025-12-27",
-       "home": "Persipura Jayapura",
-       "away": "Persela Lamongan",
-       "score": "2-0"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.5
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1640140,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2027,
-    "league_id": 398,
-    "league": "Premier League",
-    "country": "Bangladesh",
-    "home_id": 5011,
-    "away_id": 20780,
-    "home": "Arambagh",
-    "away": "Fortis",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (3 goals in last 5); Away: 1/3 rules",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 3,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LDLDL",
-      "w": 0,
-      "d": 2,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.57,
-     "conceded5": 15
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 20,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WLWDW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 2.0,
-     "conceded5": 6
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 4,
-     "rows": [
-      {
-       "opponent": "Abahani",
-       "home": {
-        "name": "Abahani",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-05-23"
-       },
-       "away": {
-        "name": "Abahani",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-04-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Bashundhara Kings",
-       "home": {
-        "name": "Bashundhara Kings",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-09-19"
-       },
-       "away": {
-        "name": "Bashundhara Kings",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-27"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Brothers Union",
-       "home": {
-        "name": "Brothers Union",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Brothers Union",
-        "res": "W",
-        "score": "6-0",
-        "date": "2026-10-09"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "City Club",
-       "home": {
-        "name": "City Club",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "City Club",
-        "res": "D",
-        "score": "3-3",
-        "date": "2026-10-03"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Dhaka Wanderers",
-       "home": {
-        "name": "Dhaka Wanderers",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-27"
-       },
-       "away": {
-        "name": "Dhaka Wanderers",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-12-05"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Rahmatgonj MFS",
-       "home": {
-        "name": "Rahmatgonj MFS",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-03"
-       },
-       "away": {
-        "name": "Rahmatgonj MFS",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-05-01"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-04-17",
-       "home": "Fortis",
-       "away": "Arambagh",
-       "score": "0-0"
-      },
-      {
-       "date": "2025-11-28",
-       "home": "Arambagh",
-       "away": "Fortis",
-       "score": "0-1"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.43
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1640141,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2027,
-    "league_id": 398,
-    "league": "Premier League",
-    "country": "Bangladesh",
-    "home_id": 25416,
-    "away_id": 5009,
-    "home": "Fakirerpool",
-    "away": "Abahani",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (4 goals in last 5); Away: 1/3 rules",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 4,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DLLLW",
-      "w": 1,
-      "d": 1,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.8,
-     "conceded5": 13
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLLWW",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": true,
-     "r3": false,
-     "score": 1,
-     "ppg": 1.17,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 0,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Bangladesh Police",
-       "home": {
-        "name": "Bangladesh Police",
-        "res": "L",
-        "score": "0-8",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Bangladesh Police",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-11-27"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Bashundhara Kings",
-       "home": {
-        "name": "Bashundhara Kings",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-05-23"
-       },
-       "away": {
-        "name": "Bashundhara Kings",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-12-05"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Dhaka Wanderers",
-       "home": {
-        "name": "Dhaka Wanderers",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-09-18"
-       },
-       "away": {
-        "name": "Dhaka Wanderers",
-        "res": "W",
-        "score": "5-1",
-        "date": "2026-10-03"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "PWD Sports Club",
-       "home": {
-        "name": "PWD Sports Club",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "PWD Sports Club",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-09-18"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": true,
-     "meetings": [
-      {
-       "date": "2026-05-01",
-       "home": "Abahani",
-       "away": "Fakirerpool",
-       "score": "2-0"
-      },
-      {
-       "date": "2025-12-13",
-       "home": "Fakirerpool",
-       "away": "Abahani",
-       "score": "0-5"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 2
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.37
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1650745,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 1253,
-    "league": "Liga Nusantara",
-    "country": "Indonesia",
-    "home_id": 15800,
-    "away_id": 15814,
-    "home": "Persegres Gresik United",
-    "away": "Persibo",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 1/3 rules; Away: gate fail (4 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 10,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWD",
-      "w": 4,
-      "d": 1,
-      "l": 0
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 2.14,
-     "conceded5": 5
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 4,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWWLD",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.14,
-     "conceded5": 4
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 4,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Persiba Bantul",
-       "home": {
-        "name": "Persiba Bantul",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-13"
-       },
-       "away": {
-        "name": "Persiba Bantul",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-12-04"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Persibangga Purbalingga",
-       "home": {
-        "name": "Persibangga Purbalingga",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-26"
-       },
-       "away": {
-        "name": "Persibangga Purbalingga",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-18"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Persika Karanganyar",
-       "home": {
-        "name": "Persika Karanganyar",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-17"
-       },
-       "away": {
-        "name": "Persika Karanganyar",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-12-08"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Persipa Pati",
-       "home": {
-        "name": "Persipa Pati",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-11-30"
-       },
-       "away": {
-        "name": "Persipa Pati",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-13"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Pesinga Ngawi",
-       "home": {
-        "name": "Pesinga Ngawi",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-12-08"
-       },
-       "away": {
-        "name": "Pesinga Ngawi",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-30"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Putra Sang Fajar",
-       "home": {
-        "name": "Putra Sang Fajar",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-12-04"
-       },
-       "away": {
-        "name": "Putra Sang Fajar",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-26"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-11-22",
-       "home": "Persibo",
-       "away": "Persegres Gresik United",
-       "score": "1-1"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 7,
-     "away_games": 7
-    },
-    "ppg_gap": 1.0
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1650746,
-    "date": "2026-12-12T08:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 1253,
-    "league": "Liga Nusantara",
-    "country": "Indonesia",
-    "home_id": 28715,
-    "away_id": 15809,
-    "home": "Persika Karanganyar",
-    "away": "Persiba Bantul",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (7 goals in last 5); Away: gate fail (9 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 7,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WLDWW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": false,
-     "r2": true,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.0,
-     "conceded5": 4
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLWLL",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.14,
-     "conceded5": 7
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 3,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "Persegres Gresik United",
-       "home": {
-        "name": "Persegres Gresik United",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-17"
-       },
-       "away": {
-        "name": "Persegres Gresik United",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-13"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Persibangga Purbalingga",
-       "home": {
-        "name": "Persibangga Purbalingga",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-12-04"
-       },
-       "away": {
-        "name": "Persibangga Purbalingga",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-30"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Persibo",
-       "home": {
-        "name": "Persibo",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-12-08"
-       },
-       "away": {
-        "name": "Persibo",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-12-04"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Persipa Pati",
-       "home": {
-        "name": "Persipa Pati",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-26"
-       },
-       "away": {
-        "name": "Persipa Pati",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-17"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Pesinga Ngawi",
-       "home": {
-        "name": "Pesinga Ngawi",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-13"
-       },
-       "away": {
-        "name": "Pesinga Ngawi",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-26"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Putra Sang Fajar",
-       "home": {
-        "name": "Putra Sang Fajar",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-30"
-       },
-       "away": {
-        "name": "Putra Sang Fajar",
-        "res": "W",
-        "score": "5-2",
-        "date": "2026-12-08"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": true,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-11-21",
-       "home": "Persiba Bantul",
-       "away": "Persika Karanganyar",
-       "score": "0-1"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 7,
-     "away_games": 7
-    },
-    "ppg_gap": 0.86
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1593718,
-    "date": "2026-12-12T08:40:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 188,
-    "league": "A-League",
-    "country": "Australia",
-    "home_id": 944,
-    "away_id": 946,
-    "home": "Melbourne Victory",
-    "away": "Newcastle Jets",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (7 goals in last 5); Away: gate fail (5 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 7,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DDDDD",
-      "w": 0,
-      "d": 5,
-      "l": 0
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.83,
-     "conceded5": 7
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLDDD",
-      "w": 0,
-      "d": 3,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.5,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 0,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Adelaide United",
-       "home": {
-        "name": "Adelaide United",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-08"
-       },
-       "away": {
-        "name": "Adelaide United",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-04-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Central Coast Mariners",
-       "home": {
-        "name": "Central Coast Mariners",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-01"
-       },
-       "away": {
-        "name": "Central Coast Mariners",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-17"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Sydney",
-       "home": {
-        "name": "Sydney",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Sydney",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-05-16"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Wellington Phoenix",
-       "home": {
-        "name": "Wellington Phoenix",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-18"
-       },
-       "away": {
-        "name": "Wellington Phoenix",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-10-31"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-04-17",
-       "home": "Melbourne Victory",
-       "away": "Newcastle Jets",
-       "score": "2-2"
-      },
-      {
-       "date": "2025-10-24",
-       "home": "Newcastle Jets",
-       "away": "Melbourne Victory",
-       "score": "5-2"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.33
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1601174,
-    "date": "2026-12-12T08:45:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 278,
-    "league": "Super League",
-    "country": "Malaysia",
-    "home_id": 2504,
-    "away_id": 2523,
-    "home": "Penang",
-    "away": "Johor Darul Takzim FC",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "X2",
-    "backed": "away",
-    "reason": "Odds too low (@1.01, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 6,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWLLW",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.88,
-     "conceded5": 9
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 19,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWW",
-      "w": 5,
-      "d": 0,
-      "l": 0
-     },
-     "r1": true,
-     "r2": true,
-     "r3": true,
-     "score": 3,
-     "ppg": 3.0,
-     "conceded5": 0
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 4,
-     "rows": [
-      {
-       "opponent": "DPMM FC Brunei",
-       "home": {
-        "name": "DPMM FC Brunei",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-08-23"
-       },
-       "away": {
-        "name": "DPMM FC Brunei",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-09-04"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Imigresen",
-       "home": {
-        "name": "Imigresen",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Imigresen",
-        "res": "W",
-        "score": "7-0",
-        "date": "2026-08-29"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Kelantan Red Warrior FC",
-       "home": {
-        "name": "Kelantan Red Warrior FC",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-09-12"
-       },
-       "away": {
-        "name": "Kelantan Red Warrior FC",
-        "res": "W",
-        "score": "9-0",
-        "date": "2026-08-26"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Kuala Lumpur FA",
-       "home": {
-        "name": "Kuala Lumpur FA",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Kuala Lumpur FA",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-12-06"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Melaka",
-       "home": {
-        "name": "Melaka",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-01"
-       },
-       "away": {
-        "name": "Melaka",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-04-28"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Terengganu",
-       "home": {
-        "name": "Terengganu",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-09-05"
-       },
-       "away": {
-        "name": "Terengganu",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-10-18"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": true,
-     "meetings": [
-      {
-       "date": "2026-02-27",
-       "home": "Penang",
-       "away": "Johor Darul Takzim FC",
-       "score": "0-4"
-      },
-      {
-       "date": "2025-09-11",
-       "home": "Johor Darul Takzim FC",
-       "away": "Penang",
-       "score": "6-0"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 2
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -2.12,
-    "verdict_was": "X2"
-   },
-   "day_index": 0,
-   "odds": 1.01,
-   "bookmaker": "Betfair"
-  },
-  {
-   "fixture": {
-    "id": 1602589,
-    "date": "2026-12-12T09:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 284,
-    "league": "Liga II",
-    "country": "Romania",
-    "home_id": 2590,
-    "away_id": 6891,
-    "home": "ASA Targu Mures",
-    "away": "Pope\u0219ti-Leordeni",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Away 2/3 (downgraded to cut)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 7,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WWLLL",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.06,
-     "conceded5": 10
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 13,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWLW",
-      "w": 4,
-      "d": 0,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.25,
-     "conceded5": 7
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 5,
-     "rows": [
-      {
-       "opponent": "CS Afumati",
-       "home": {
-        "name": "CS Afumati",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-09-12"
-       },
-       "away": {
-        "name": "CS Afumati",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-17"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "CS Dinamo Bucure\u0219ti",
-       "home": {
-        "name": "CS Dinamo Bucure\u0219ti",
-        "res": "W",
-        "score": "4-3",
-        "date": "2026-09-22"
-       },
-       "away": {
-        "name": "CS Dinamo Bucure\u0219ti",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Chindia Targoviste",
-       "home": {
-        "name": "Chindia Targoviste",
-        "res": "L",
-        "score": "2-4",
-        "date": "2026-10-20"
-       },
-       "away": {
-        "name": "Chindia Targoviste",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-11-05"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Concordia",
-       "home": {
-        "name": "Concordia",
-        "res": "L",
-        "score": "0-5",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "Concordia",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-12-04"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Metalul Buz\u0103u",
-       "home": {
-        "name": "Metalul Buz\u0103u",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Metalul Buz\u0103u",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-31"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Unirea Slobozia",
-       "home": {
-        "name": "Unirea Slobozia",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Unirea Slobozia",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-28"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Viitorul \u015eelimb\u0103r",
-       "home": {
-        "name": "Viitorul \u015eelimb\u0103r",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-25"
-       },
-       "away": {
-        "name": "Viitorul \u015eelimb\u0103r",
-        "res": "W",
-        "score": "5-0",
-        "date": "2026-11-21"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.19
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1602591,
-    "date": "2026-12-12T09:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 284,
-    "league": "Liga II",
-    "country": "Romania",
-    "home_id": 2604,
-    "away_id": 22824,
-    "home": "Metaloglobus",
-    "away": "Gloria Bistri\u0163a",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (8 goals in last 5); Away: gate fail (5 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 8,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DLLWW",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.38,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LDLWL",
-      "w": 1,
-      "d": 1,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.38,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 3,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Bihor Oradea",
-       "home": {
-        "name": "Bihor Oradea",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Bihor Oradea",
-        "res": "L",
-        "score": "1-5",
-        "date": "2026-11-20"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "CSA Steaua Bucure\u015fti",
-       "home": {
-        "name": "CSA Steaua Bucure\u015fti",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-10-17"
-       },
-       "away": {
-        "name": "CSA Steaua Bucure\u015fti",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-09-19"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "CSM Ramnicu Valcea",
-       "home": {
-        "name": "CSM Ramnicu Valcea",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-26"
-       },
-       "away": {
-        "name": "CSM Ramnicu Valcea",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-10"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "CSM Re\u015fi\u0163a",
-       "home": {
-        "name": "CSM Re\u015fi\u0163a",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "CSM Re\u015fi\u0163a",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-01"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Cetatea Suceava",
-       "home": {
-        "name": "Cetatea Suceava",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-30"
-       },
-       "away": {
-        "name": "Cetatea Suceava",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-07"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Dumbr\u0103vi\u0163a",
-       "home": {
-        "name": "Dumbr\u0103vi\u0163a",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "Dumbr\u0103vi\u0163a",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Bacau",
-       "home": {
-        "name": "FC Bacau",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "FC Bacau",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-10-18"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Pope\u0219ti-Leordeni",
-       "home": {
-        "name": "Pope\u0219ti-Leordeni",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Pope\u0219ti-Leordeni",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-09-12"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.0
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1602594,
-    "date": "2026-12-12T09:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 284,
-    "league": "Liga II",
-    "country": "Romania",
-    "home_id": 6927,
-    "away_id": 22000,
-    "home": "Viitorul \u015eelimb\u0103r",
-    "away": "FC Bacau",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (0 goals in last 5); Away: 0/3 rules",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 0,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLLLL",
-      "w": 0,
-      "d": 0,
-      "l": 5
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.56,
-     "conceded5": 14
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 13,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWWDL",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.56,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 0,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Chindia Targoviste",
-       "home": {
-        "name": "Chindia Targoviste",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-09-13"
-       },
-       "away": {
-        "name": "Chindia Targoviste",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-12-06"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-05-09",
-       "home": "Viitorul \u015eelimb\u0103r",
-       "away": "FC Bacau",
-       "score": "4-1"
-      },
-      {
-       "date": "2025-11-01",
-       "home": "FC Bacau",
-       "away": "Viitorul \u015eelimb\u0103r",
-       "score": "1-1"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.0
    },
    "day_index": 0
   },
@@ -7174,514 +4281,6 @@
   },
   {
    "fixture": {
-    "id": 1632135,
-    "date": "2026-12-12T09:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 190,
-    "league": "A-League Women",
-    "country": "Australia",
-    "home_id": 1969,
-    "away_id": 1971,
-    "home": "Perth Glory FC W",
-    "away": "Melbourne City W",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Away 2/3 (downgraded to cut)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 3,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DWLWD",
-      "w": 2,
-      "d": 2,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.83,
-     "conceded5": 1
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "LDWWW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": false,
-     "r2": true,
-     "r3": true,
-     "score": 2,
-     "ppg": 1.75,
-     "conceded5": 4
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Adelaide United W",
-       "home": {
-        "name": "Adelaide United W",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Adelaide United W",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-03-18"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Brisbane Roar FC W",
-       "home": {
-        "name": "Brisbane Roar FC W",
-        "res": "L",
-        "score": "2-5",
-        "date": "2026-03-27"
-       },
-       "away": {
-        "name": "Brisbane Roar FC W",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-21"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Melbourne Victory W",
-       "home": {
-        "name": "Melbourne Victory W",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Melbourne Victory W",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-05-09"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Newcastle Jets FC W",
-       "home": {
-        "name": "Newcastle Jets FC W",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-17"
-       },
-       "away": {
-        "name": "Newcastle Jets FC W",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-14"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Wellington Phoenix W",
-       "home": {
-        "name": "Wellington Phoenix W",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-11-01"
-       },
-       "away": {
-        "name": "Wellington Phoenix W",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-17"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": true,
-     "meetings": [
-      {
-       "date": "2026-01-24",
-       "home": "Perth Glory FC W",
-       "away": "Melbourne City W",
-       "score": "0-2"
-      },
-      {
-       "date": "2025-12-28",
-       "home": "Melbourne City W",
-       "away": "Perth Glory FC W",
-       "score": "3-1"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 2
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.08
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1634877,
-    "date": "2026-12-12T09:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 588,
-    "league": "National League",
-    "country": "Myanmar",
-    "home_id": 8017,
-    "away_id": 12528,
-    "home": "Yadanarbon",
-    "away": "Sagaing United",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 0/3 rules; Away: gate fail (9 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWLLW",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.44,
-     "conceded5": 9
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLWWL",
-      "w": 3,
-      "d": 0,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.44,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 2,
-     "away_better": 2,
-     "rows": [
-      {
-       "opponent": "Ayeyawady United",
-       "home": {
-        "name": "Ayeyawady United",
-        "res": "W",
-        "score": "5-1",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Ayeyawady United",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-03-17"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Dagon",
-       "home": {
-        "name": "Dagon",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Dagon",
-        "res": "L",
-        "score": "2-4",
-        "date": "2026-10-18"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "GFA",
-       "home": {
-        "name": "GFA",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-08-28"
-       },
-       "away": {
-        "name": "GFA",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-09"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Hantharwady United",
-       "home": {
-        "name": "Hantharwady United",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-18"
-       },
-       "away": {
-        "name": "Hantharwady United",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-12-05"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "I.S.P.E",
-       "home": {
-        "name": "I.S.P.E",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-30"
-       },
-       "away": {
-        "name": "I.S.P.E",
-        "res": "W",
-        "score": "4-2",
-        "date": "2026-09-07"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Myawady",
-       "home": {
-        "name": "Myawady",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Myawady",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-21"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Shan United",
-       "home": {
-        "name": "Shan United",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Shan United",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-11-28"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Thitsar Arman",
-       "home": {
-        "name": "Thitsar Arman",
-        "res": "W",
-        "score": "4-2",
-        "date": "2026-11-30"
-       },
-       "away": {
-        "name": "Thitsar Arman",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-01"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Yangon Royals",
-       "home": {
-        "name": "Yangon Royals",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-09-04"
-       },
-       "away": {
-        "name": "Yangon Royals",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-10-24"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-01-13",
-       "home": "Sagaing United",
-       "away": "Yadanarbon",
-       "score": "2-1"
-      },
-      {
-       "date": "2025-08-22",
-       "home": "Yadanarbon",
-       "away": "Sagaing United",
-       "score": "3-2"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.0
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1602586,
-    "date": "2026-12-12T09:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 284,
-    "league": "Liga II",
-    "country": "Romania",
-    "home_id": 2586,
-    "away_id": 7469,
-    "home": "Chindia Targoviste",
-    "away": "Dumbr\u0103vi\u0163a",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "1X",
-    "backed": "home",
-    "reason": "Odds too low (@1.03, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 15,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWW",
-      "w": 5,
-      "d": 0,
-      "l": 0
-     },
-     "r1": false,
-     "r2": true,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.44,
-     "conceded5": 2
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DDWLD",
-      "w": 1,
-      "d": 3,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.56,
-     "conceded5": 5
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 0,
-     "away_better": 0,
-     "rows": []
-    },
-    "h2h": {
-     "home_pass": true,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2025-09-02",
-       "home": "Chindia Targoviste",
-       "away": "Dumbr\u0103vi\u0163a",
-       "score": "2-0"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 1.88,
-    "verdict_was": "1X"
-   },
-   "day_index": 0,
-   "odds": 1.03,
-   "bookmaker": "William Hill"
-  },
-  {
-   "fixture": {
     "id": 1634878,
     "date": "2026-12-12T09:30:00+00:00",
     "status": "NS",
@@ -7893,323 +4492,6 @@
   },
   {
    "fixture": {
-    "id": 1591428,
-    "date": "2026-12-12T10:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 205,
-    "league": "2. Lig",
-    "country": "Turkey",
-    "home_id": 3594,
-    "away_id": 6511,
-    "home": "Kastamonuspor",
-    "away": "G\u00fczide Gebzespor",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (5 goals in last 5); Away: 1/3 rules",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLLDL",
-      "w": 0,
-      "d": 1,
-      "l": 4
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.53,
-     "conceded5": 17
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 14,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WWLWL",
-      "w": 3,
-      "d": 0,
-      "l": 2
-     },
-     "r1": true,
-     "r2": false,
-     "r3": false,
-     "score": 1,
-     "ppg": 2.2,
-     "conceded5": 8
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 5,
-     "rows": [
-      {
-       "opponent": "Adana Demirspor",
-       "home": {
-        "name": "Adana Demirspor",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-18"
-       },
-       "away": {
-        "name": "Adana Demirspor",
-        "res": "W",
-        "score": "7-2",
-        "date": "2026-11-29"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Alia\u011fa FA\u015e",
-       "home": {
-        "name": "Alia\u011fa FA\u015e",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Alia\u011fa FA\u015e",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-12-06"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Ankaraspor",
-       "home": {
-        "name": "Ankaraspor",
-        "res": "L",
-        "score": "1-5",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Ankaraspor",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-18"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Erbaaspor",
-       "home": {
-        "name": "Erbaaspor",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Erbaaspor",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-11"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Menemen FK",
-       "home": {
-        "name": "Menemen FK",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Menemen FK",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-17"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Mu\u015f Sport Kl\u00fcb\u00fc",
-       "home": {
-        "name": "Mu\u015f Sport Kl\u00fcb\u00fc",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Mu\u015f Sport Kl\u00fcb\u00fc",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-11-14"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Sebat Gen\u00e7likspor",
-       "home": {
-        "name": "Sebat Gen\u00e7likspor",
-        "res": "L",
-        "score": "0-6",
-        "date": "2026-11-08"
-       },
-       "away": {
-        "name": "Sebat Gen\u00e7likspor",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-11-22"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.67
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1602592,
-    "date": "2026-12-12T10:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 284,
-    "league": "Liga II",
-    "country": "Romania",
-    "home_id": 6875,
-    "away_id": 6229,
-    "home": "Metalul Buz\u0103u",
-    "away": "CSM Re\u015fi\u0163a",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: gate fail (6 goals in last 5); Away: gate fail (5 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 6,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DLWWL",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.75,
-     "conceded5": 7
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LDWDW",
-      "w": 2,
-      "d": 2,
-      "l": 1
-     },
-     "r1": true,
-     "r2": true,
-     "r3": false,
-     "score": 2,
-     "ppg": 1.81,
-     "conceded5": 4
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Dumbr\u0103vi\u0163a",
-       "home": {
-        "name": "Dumbr\u0103vi\u0163a",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Dumbr\u0103vi\u0163a",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-09-22"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "FC Bacau",
-       "home": {
-        "name": "FC Bacau",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "FC Bacau",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-09-15"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": true,
-     "meetings": [
-      {
-       "date": "2025-11-30",
-       "home": "CSM Re\u015fi\u0163a",
-       "away": "Metalul Buz\u0103u",
-       "score": "2-0"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.06
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
     "id": 1631043,
     "date": "2026-12-12T10:00:00+00:00",
     "status": "NS",
@@ -8391,329 +4673,6 @@
      "away_games": 10
     },
     "ppg_gap": -0.2
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1641953,
-    "date": "2026-12-12T10:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 647,
-    "league": "Lao League",
-    "country": "Laos",
-    "home_id": 14096,
-    "away_id": 26367,
-    "home": "Viengchanh",
-    "away": "Salavan United",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 1/3 rules; Away: 1/3 rules",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 13,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWW",
-      "w": 5,
-      "d": 0,
-      "l": 0
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 2.78,
-     "conceded5": 1
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 16,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWD",
-      "w": 4,
-      "d": 1,
-      "l": 0
-     },
-     "r1": false,
-     "r2": false,
-     "r3": true,
-     "score": 1,
-     "ppg": 2.75,
-     "conceded5": 4
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Champasak United",
-       "home": {
-        "name": "Champasak United",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-18"
-       },
-       "away": {
-        "name": "Champasak United",
-        "res": "W",
-        "score": "5-1",
-        "date": "2026-11-29"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Ezra",
-       "home": {
-        "name": "Ezra",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Ezra",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-01"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Lao Army",
-       "home": {
-        "name": "Lao Army",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Lao Army",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Lao Toyota",
-       "home": {
-        "name": "Lao Toyota",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "Lao Toyota",
-        "res": "W",
-        "score": "5-1",
-        "date": "2026-10-18"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Luangprabang FC",
-       "home": {
-        "name": "Luangprabang FC",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Luangprabang FC",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Master 7",
-       "home": {
-        "name": "Master 7",
-        "res": "W",
-        "score": "6-1",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Master 7",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-07"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Namtha United",
-       "home": {
-        "name": "Namtha United",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-10-25"
-       },
-       "away": {
-        "name": "Namtha United",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-11-15"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Savannakhet",
-       "home": {
-        "name": "Savannakhet",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Savannakhet",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-12-05"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-03-08",
-       "home": "Salavan United",
-       "away": "Viengchanh",
-       "score": "3-1"
-      },
-      {
-       "date": "2025-11-02",
-       "home": "Viengchanh",
-       "away": "Salavan United",
-       "score": "3-1"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.03
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1655913,
-    "date": "2026-12-12T10:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 369,
-    "league": "Super League",
-    "country": "Uzbekistan",
-    "home_id": 4225,
-    "away_id": 23309,
-    "home": "Surkhon",
-    "away": "Olimpik-Mobiuz",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Away 2/3 (downgraded to cut)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 1,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LLDLD",
-      "w": 0,
-      "d": 2,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.03,
-     "conceded5": 7
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 12,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WDWWL",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": null,
-     "conceded5": 5
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Lokomotiv",
-       "home": {
-        "name": "Lokomotiv",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-11-29"
-       },
-       "away": {
-        "name": "Lokomotiv",
-        "res": "D",
-        "score": "1-1",
-        "date": "2025-11-05"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": null
    },
    "day_index": 0
   },
@@ -18393,169 +14352,6 @@
   },
   {
    "fixture": {
-    "id": 1576264,
-    "date": "2026-12-12T12:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 79,
-    "league": "2. Bundesliga",
-    "country": "Germany",
-    "home_id": 159,
-    "away_id": 181,
-    "home": "Hertha BSC",
-    "away": "SV Darmstadt 98",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "1X",
-    "backed": "home",
-    "reason": "Odds too low (@1.08, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 16,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "DWWWW",
-      "w": 4,
-      "d": 1,
-      "l": 0
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.71,
-     "conceded5": 4
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 5,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLWLD",
-      "w": 2,
-      "d": 1,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.07,
-     "conceded5": 6
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 2,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Arminia Bielefeld",
-       "home": {
-        "name": "Arminia Bielefeld",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Arminia Bielefeld",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-09-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Energie Cottbus",
-       "home": {
-        "name": "Energie Cottbus",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "Energie Cottbus",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-10-10"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Karlsruher SC",
-       "home": {
-        "name": "Karlsruher SC",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-11-28"
-       },
-       "away": {
-        "name": "Karlsruher SC",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-10-18"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "VfL Wolfsburg",
-       "home": {
-        "name": "VfL Wolfsburg",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "VfL Wolfsburg",
-        "res": "L",
-        "score": "1-5",
-        "date": "2026-09-18"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-02-01",
-       "home": "Hertha BSC",
-       "away": "SV Darmstadt 98",
-       "score": "2-2"
-      },
-      {
-       "date": "2025-08-24",
-       "home": "SV Darmstadt 98",
-       "away": "Hertha BSC",
-       "score": "0-0"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 1.64,
-    "verdict_was": "1X"
-   },
-   "day_index": 0,
-   "odds": 1.08,
-   "bookmaker": "William Hill"
-  },
-  {
-   "fixture": {
     "id": 1650444,
     "date": "2026-12-12T12:15:00+00:00",
     "status": "NS",
@@ -22781,9 +18577,9 @@
     "ag": null
    },
    "eval": {
-    "verdict": "1X",
+    "verdict": "1",
     "backed": "home",
-    "reason": "Odds too low (@1.04, minimum 1.20)",
+    "reason": "Odds too low (@1.18, minimum 1.20)",
     "home": {
      "gate": {
       "pass": true,
@@ -22953,10 +18749,10 @@
      "away_games": 10
     },
     "ppg_gap": 2.46,
-    "verdict_was": "1X"
+    "verdict_was": "1"
    },
    "day_index": 0,
-   "odds": 1.04,
+   "odds": 1.18,
    "bookmaker": "William Hill"
   },
   {
@@ -41727,175 +37523,6 @@
     "ppg_gap": 0.0
    },
    "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1650496,
-    "date": "2026-12-12T14:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 112,
-    "league": "Welsh Cup",
-    "country": "Wales",
-    "home_id": 2194,
-    "away_id": 354,
-    "home": "Haverfordwest County AFC",
-    "away": "The New Saints",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "X2",
-    "backed": "away",
-    "reason": "Odds too low (@1.04, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 4,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLLLW",
-      "w": 2,
-      "d": 0,
-      "l": 3
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.0,
-     "conceded5": 8
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 12,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWD",
-      "w": 4,
-      "d": 1,
-      "l": 0
-     },
-     "r1": true,
-     "r2": true,
-     "r3": true,
-     "score": 3,
-     "ppg": 2.79,
-     "conceded5": 2
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 3,
-     "rows": [
-      {
-       "opponent": "Ammanford AFC",
-       "home": {
-        "name": "Ammanford AFC",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-30"
-       },
-       "away": {
-        "name": "Ammanford AFC",
-        "res": "W",
-        "score": "9-0",
-        "date": "2026-10-23"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Flint Town United",
-       "home": {
-        "name": "Flint Town United",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-03"
-       },
-       "away": {
-        "name": "Flint Town United",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-11-27"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "GAP Connah S Quay FC",
-       "home": {
-        "name": "GAP Connah S Quay FC",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-27"
-       },
-       "away": {
-        "name": "GAP Connah S Quay FC",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-10-31"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Penybont",
-       "home": {
-        "name": "Penybont",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-11-20"
-       },
-       "away": {
-        "name": "Penybont",
-        "res": "W",
-        "score": "4-2",
-        "date": "2026-12-05"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": true,
-     "meetings": [
-      {
-       "date": "2026-08-07",
-       "home": "The New Saints",
-       "away": "Haverfordwest County AFC",
-       "score": "2-0"
-      },
-      {
-       "date": "2025-11-01",
-       "home": "Haverfordwest County AFC",
-       "away": "The New Saints",
-       "score": "2-3"
-      },
-      {
-       "date": "2025-09-06",
-       "home": "The New Saints",
-       "away": "Haverfordwest County AFC",
-       "score": "5-0"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 3
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -1.79,
-    "verdict_was": "X2"
-   },
-   "day_index": 0,
-   "odds": 1.04,
-   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -66314,227 +61941,6 @@
   },
   {
    "fixture": {
-    "id": 1557091,
-    "date": "2026-12-12T15:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 183,
-    "league": "League One",
-    "country": "Scotland",
-    "home_id": 1391,
-    "away_id": 902,
-    "home": "Alloa Athletic",
-    "away": "Ross County",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "X2",
-    "backed": "away",
-    "reason": "Odds too low (@1.07, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": false,
-      "goals": 6,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LDLLL",
-      "w": 0,
-      "d": 1,
-      "l": 4
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.76,
-     "conceded5": 13
-    },
-    "away": {
-     "gate": {
-      "pass": true,
-      "goals": 15,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWW",
-      "w": 5,
-      "d": 0,
-      "l": 0
-     },
-     "r1": true,
-     "r2": true,
-     "r3": true,
-     "score": 3,
-     "ppg": 2.76,
-     "conceded5": 4
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": true,
-     "home_better": 0,
-     "away_better": 7,
-     "rows": [
-      {
-       "opponent": "Airdrie United",
-       "home": {
-        "name": "Airdrie United",
-        "res": "L",
-        "score": "2-3",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "Airdrie United",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-10-24"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Cove Rangers",
-       "home": {
-        "name": "Cove Rangers",
-        "res": "L",
-        "score": "1-3",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "Cove Rangers",
-        "res": "W",
-        "score": "5-1",
-        "date": "2026-11-21"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "East Fife",
-       "home": {
-        "name": "East Fife",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-10-17"
-       },
-       "away": {
-        "name": "East Fife",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-12-05"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "East Kilbride",
-       "home": {
-        "name": "East Kilbride",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-11-14"
-       },
-       "away": {
-        "name": "East Kilbride",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-31"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Hamilton Academical",
-       "home": {
-        "name": "Hamilton Academical",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-10-10"
-       },
-       "away": {
-        "name": "Hamilton Academical",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-14"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Montrose",
-       "home": {
-        "name": "Montrose",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "Montrose",
-        "res": "W",
-        "score": "5-0",
-        "date": "2026-10-10"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Peterhead",
-       "home": {
-        "name": "Peterhead",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Peterhead",
-        "res": "W",
-        "score": "4-1",
-        "date": "2026-11-07"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Queen of the South",
-       "home": {
-        "name": "Queen of the South",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Queen of the South",
-        "res": "W",
-        "score": "7-1",
-        "date": "2026-10-17"
-       },
-       "edge": "away"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": true,
-     "meetings": [
-      {
-       "date": "2026-10-03",
-       "home": "Ross County",
-       "away": "Alloa Athletic",
-       "score": "4-1"
-      }
-     ],
-     "home_wins": 0,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -2.0,
-    "verdict_was": "X2"
-   },
-   "day_index": 0,
-   "odds": 1.07,
-   "bookmaker": "William Hill"
-  },
-  {
-   "fixture": {
     "id": 1564964,
     "date": "2026-12-12T15:00:00+00:00",
     "status": "NS",
@@ -66552,7 +61958,7 @@
    "eval": {
     "verdict": "X2",
     "backed": "away",
-    "reason": "Odds too low (@1.03, minimum 1.20)",
+    "reason": "Odds too low (@1.05, minimum 1.20)",
     "home": {
      "gate": {
       "pass": false,
@@ -66719,8 +62125,8 @@
     "verdict_was": "X2"
    },
    "day_index": 0,
-   "odds": 1.03,
-   "bookmaker": "Bet365"
+   "odds": 1.05,
+   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -78992,227 +74398,6 @@
   },
   {
    "fixture": {
-    "id": 1555446,
-    "date": "2026-12-12T17:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 207,
-    "league": "Super League",
-    "country": "Switzerland",
-    "home_id": 1011,
-    "away_id": 660,
-    "home": "FC ST. Gallen",
-    "away": "FC Vaduz",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "1X",
-    "backed": "home",
-    "reason": "Odds too low (@1.17, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 12,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WLDWW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": true,
-     "r2": true,
-     "r3": true,
-     "score": 3,
-     "ppg": 1.62,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 6,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LDDLD",
-      "w": 0,
-      "d": 3,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.75,
-     "conceded5": 11
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 3,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "BSC Young Boys",
-       "home": {
-        "name": "BSC Young Boys",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "BSC Young Boys",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-12-05"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Basel 1893",
-       "home": {
-        "name": "FC Basel 1893",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-09-20"
-       },
-       "away": {
-        "name": "FC Basel 1893",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-10-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Sion",
-       "home": {
-        "name": "FC Sion",
-        "res": "L",
-        "score": "0-3",
-        "date": "2026-09-12"
-       },
-       "away": {
-        "name": "FC Sion",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-11-07"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Thun",
-       "home": {
-        "name": "FC Thun",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-11-29"
-       },
-       "away": {
-        "name": "FC Thun",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-09-20"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Zurich",
-       "home": {
-        "name": "FC Zurich",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-22"
-       },
-       "away": {
-        "name": "FC Zurich",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-28"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Grasshoppers",
-       "home": {
-        "name": "Grasshoppers",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-12-06"
-       },
-       "away": {
-        "name": "Grasshoppers",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-31"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Lausanne",
-       "home": {
-        "name": "Lausanne",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "Lausanne",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-22"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Servette FC",
-       "home": {
-        "name": "Servette FC",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Servette FC",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-24"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": true,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-08-02",
-       "home": "FC Vaduz",
-       "away": "FC ST. Gallen",
-       "score": "2-3"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.87,
-    "verdict_was": "1X"
-   },
-   "day_index": 0,
-   "odds": 1.17,
-   "bookmaker": "William Hill"
-  },
-  {
-   "fixture": {
     "id": 1555575,
     "date": "2026-12-12T17:00:00+00:00",
     "status": "NS",
@@ -79228,9 +74413,9 @@
     "ag": null
    },
    "eval": {
-    "verdict": "1X",
+    "verdict": "1",
     "backed": "home",
-    "reason": "Odds too low (@1.02, minimum 1.20)",
+    "reason": "Odds too low (@1.11, minimum 1.20)",
     "home": {
      "gate": {
       "pass": true,
@@ -79438,10 +74623,231 @@
      "away_games": 10
     },
     "ppg_gap": 1.77,
+    "verdict_was": "1"
+   },
+   "day_index": 0,
+   "odds": 1.11,
+   "bookmaker": "William Hill"
+  },
+  {
+   "fixture": {
+    "id": 1555446,
+    "date": "2026-12-12T17:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 207,
+    "league": "Super League",
+    "country": "Switzerland",
+    "home_id": 1011,
+    "away_id": 660,
+    "home": "FC ST. Gallen",
+    "away": "FC Vaduz",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "1X",
+    "backed": "home",
+    "reason": "Odds too low (@1.12, minimum 1.20)",
+    "home": {
+     "gate": {
+      "pass": true,
+      "goals": 12,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WLDWW",
+      "w": 3,
+      "d": 1,
+      "l": 1
+     },
+     "r1": true,
+     "r2": true,
+     "r3": true,
+     "score": 3,
+     "ppg": 1.62,
+     "conceded5": 6
+    },
+    "away": {
+     "gate": {
+      "pass": false,
+      "goals": 6,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "LDDLD",
+      "w": 0,
+      "d": 3,
+      "l": 2
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 0.75,
+     "conceded5": 11
+    },
+    "common": {
+     "home_pass": true,
+     "away_pass": false,
+     "home_better": 3,
+     "away_better": 0,
+     "rows": [
+      {
+       "opponent": "BSC Young Boys",
+       "home": {
+        "name": "BSC Young Boys",
+        "res": "L",
+        "score": "0-2",
+        "date": "2026-10-24"
+       },
+       "away": {
+        "name": "BSC Young Boys",
+        "res": "L",
+        "score": "0-1",
+        "date": "2026-12-05"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "FC Basel 1893",
+       "home": {
+        "name": "FC Basel 1893",
+        "res": "W",
+        "score": "3-1",
+        "date": "2026-09-20"
+       },
+       "away": {
+        "name": "FC Basel 1893",
+        "res": "W",
+        "score": "3-0",
+        "date": "2026-10-11"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "FC Sion",
+       "home": {
+        "name": "FC Sion",
+        "res": "L",
+        "score": "0-3",
+        "date": "2026-09-12"
+       },
+       "away": {
+        "name": "FC Sion",
+        "res": "L",
+        "score": "0-4",
+        "date": "2026-11-07"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "FC Thun",
+       "home": {
+        "name": "FC Thun",
+        "res": "L",
+        "score": "0-2",
+        "date": "2026-11-29"
+       },
+       "away": {
+        "name": "FC Thun",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-09-20"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "FC Zurich",
+       "home": {
+        "name": "FC Zurich",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-11-22"
+       },
+       "away": {
+        "name": "FC Zurich",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-11-28"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Grasshoppers",
+       "home": {
+        "name": "Grasshoppers",
+        "res": "W",
+        "score": "3-1",
+        "date": "2026-12-06"
+       },
+       "away": {
+        "name": "Grasshoppers",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-10-31"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Lausanne",
+       "home": {
+        "name": "Lausanne",
+        "res": "W",
+        "score": "1-0",
+        "date": "2026-10-11"
+       },
+       "away": {
+        "name": "Lausanne",
+        "res": "D",
+        "score": "2-2",
+        "date": "2026-11-22"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Servette FC",
+       "home": {
+        "name": "Servette FC",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-10-31"
+       },
+       "away": {
+        "name": "Servette FC",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-10-24"
+       },
+       "edge": "home"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": true,
+     "away_pass": false,
+     "meetings": [
+      {
+       "date": "2026-08-02",
+       "home": "FC Vaduz",
+       "away": "FC ST. Gallen",
+       "score": "2-3"
+      }
+     ],
+     "home_wins": 1,
+     "away_wins": 0
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": 0.87,
     "verdict_was": "1X"
    },
    "day_index": 0,
-   "odds": 1.02,
+   "odds": 1.12,
    "bookmaker": "William Hill"
   },
   {
@@ -81523,7 +76929,7 @@
    "eval": {
     "verdict": "1X",
     "backed": "home",
-    "reason": "Odds too low (@1.11, minimum 1.20)",
+    "reason": "Odds too low (@1.12, minimum 1.20)",
     "home": {
      "gate": {
       "pass": true,
@@ -81680,7 +77086,7 @@
     "verdict_was": "1X"
    },
    "day_index": 0,
-   "odds": 1.11,
+   "odds": 1.12,
    "bookmaker": "William Hill"
   },
   {
@@ -83733,7 +79139,7 @@
    "eval": {
     "verdict": "1",
     "backed": "home",
-    "reason": "Odds too low (@1.07, minimum 1.20)",
+    "reason": "Odds too low (@1.06, minimum 1.20)",
     "home": {
      "gate": {
       "pass": true,
@@ -83912,8 +79318,8 @@
     "verdict_was": "1"
    },
    "day_index": 0,
-   "odds": 1.07,
-   "bookmaker": "Bet365"
+   "odds": 1.06,
+   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -85299,252 +80705,6 @@
   },
   {
    "fixture": {
-    "id": 1645293,
-    "date": "2026-12-12T19:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 568,
-    "league": "Eerste Divisie",
-    "country": "Suriname",
-    "home_id": 12220,
-    "away_id": 12219,
-    "home": "Voorwaarts",
-    "away": "Transvaal",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": null,
-    "backed": null,
-    "reason": "Home: 1/3 rules; Away: gate fail (4 goals in last 5)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "WLDWD",
-      "w": 2,
-      "d": 2,
-      "l": 1
-     },
-     "r1": false,
-     "r2": true,
-     "r3": false,
-     "score": 1,
-     "ppg": 1.44,
-     "conceded5": 6
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 4,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LDDLW",
-      "w": 1,
-      "d": 2,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.56,
-     "conceded5": 8
-    },
-    "common": {
-     "home_pass": false,
-     "away_pass": false,
-     "home_better": 1,
-     "away_better": 1,
-     "rows": [
-      {
-       "opponent": "Broki",
-       "home": {
-        "name": "Broki",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-14"
-       },
-       "away": {
-        "name": "Broki",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-11-08"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Coronie Boys",
-       "home": {
-        "name": "Coronie Boys",
-        "res": "W",
-        "score": "3-1",
-        "date": "2026-11-07"
-       },
-       "away": {
-        "name": "Coronie Boys",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-11-04"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "FC Inter Wanica",
-       "home": {
-        "name": "FC Inter Wanica",
-        "res": "W",
-        "score": "4-0",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "FC Inter Wanica",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-11"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Flora",
-       "home": {
-        "name": "Flora",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Flora",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-10-17"
-       },
-       "edge": "away"
-      },
-      {
-       "opponent": "Inter Moengotapoe",
-       "home": {
-        "name": "Inter Moengotapoe",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "Inter Moengotapoe",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-28"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Leo Victor",
-       "home": {
-        "name": "Leo Victor",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-10-18"
-       },
-       "away": {
-        "name": "Leo Victor",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-11-14"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Notch",
-       "home": {
-        "name": "Notch",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "Notch",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-21"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "PVV",
-       "home": {
-        "name": "PVV",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-21"
-       },
-       "away": {
-        "name": "PVV",
-        "res": "W",
-        "score": "3-0",
-        "date": "2026-10-24"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Robin Hood",
-       "home": {
-        "name": "Robin Hood",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-11-29"
-       },
-       "away": {
-        "name": "Robin Hood",
-        "res": "L",
-        "score": "1-4",
-        "date": "2026-12-06"
-       },
-       "edge": "level"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": true,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-03-21",
-       "home": "Transvaal",
-       "away": "Voorwaarts",
-       "score": "1-3"
-      },
-      {
-       "date": "2026-01-18",
-       "home": "Voorwaarts",
-       "away": "Transvaal",
-       "score": "2-1"
-      },
-      {
-       "date": "2025-11-16",
-       "home": "Transvaal",
-       "away": "Voorwaarts",
-       "score": "2-4"
-      }
-     ],
-     "home_wins": 3,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": -0.12
-   },
-   "day_index": 0
-  },
-  {
-   "fixture": {
     "id": 1651877,
     "date": "2026-12-12T19:00:00+00:00",
     "status": "NS",
@@ -86924,223 +82084,6 @@
     "ppg_gap": 0.14
    },
    "day_index": 0
-  },
-  {
-   "fixture": {
-    "id": 1555447,
-    "date": "2026-12-12T19:30:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 207,
-    "league": "Super League",
-    "country": "Switzerland",
-    "home_id": 565,
-    "away_id": 1014,
-    "home": "BSC Young Boys",
-    "away": "Lausanne",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "1X",
-    "backed": "home",
-    "reason": "Odds too low (@1.11, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WWWWL",
-      "w": 4,
-      "d": 0,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.31,
-     "conceded5": 9
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "DDDDL",
-      "w": 0,
-      "d": 4,
-      "l": 1
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 0.62,
-     "conceded5": 10
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 7,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "FC Lugano",
-       "home": {
-        "name": "FC Lugano",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-09-12"
-       },
-       "away": {
-        "name": "FC Lugano",
-        "res": "L",
-        "score": "0-4",
-        "date": "2026-09-20"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "FC ST. Gallen",
-       "home": {
-        "name": "FC ST. Gallen",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-24"
-       },
-       "away": {
-        "name": "FC ST. Gallen",
-        "res": "L",
-        "score": "0-1",
-        "date": "2026-10-11"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "FC Sion",
-       "home": {
-        "name": "FC Sion",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-11-29"
-       },
-       "away": {
-        "name": "FC Sion",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-12-06"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "FC Thun",
-       "home": {
-        "name": "FC Thun",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-11-21"
-       },
-       "away": {
-        "name": "FC Thun",
-        "res": "L",
-        "score": "4-5",
-        "date": "2026-11-01"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "FC Vaduz",
-       "home": {
-        "name": "FC Vaduz",
-        "res": "W",
-        "score": "1-0",
-        "date": "2026-12-05"
-       },
-       "away": {
-        "name": "FC Vaduz",
-        "res": "D",
-        "score": "2-2",
-        "date": "2026-11-22"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Grasshoppers",
-       "home": {
-        "name": "Grasshoppers",
-        "res": "W",
-        "score": "2-0",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "Grasshoppers",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-11-07"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Servette FC",
-       "home": {
-        "name": "Servette FC",
-        "res": "W",
-        "score": "3-2",
-        "date": "2026-09-19"
-       },
-       "away": {
-        "name": "Servette FC",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-11-28"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [
-      {
-       "date": "2026-08-08",
-       "home": "Lausanne",
-       "away": "BSC Young Boys",
-       "score": "2-2"
-      },
-      {
-       "date": "2026-03-15",
-       "home": "Lausanne",
-       "away": "BSC Young Boys",
-       "score": "0-2"
-      },
-      {
-       "date": "2026-01-17",
-       "home": "BSC Young Boys",
-       "away": "Lausanne",
-       "score": "1-3"
-      }
-     ],
-     "home_wins": 1,
-     "away_wins": 1
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 1.69,
-    "verdict_was": "1X"
-   },
-   "day_index": 0,
-   "odds": 1.11,
-   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -89127,172 +84070,6 @@
   },
   {
    "fixture": {
-    "id": 1570484,
-    "date": "2026-12-12T20:00:00+00:00",
-    "status": "NS",
-    "season": 2026,
-    "league_id": 140,
-    "league": "La Liga",
-    "country": "Spain",
-    "home_id": 543,
-    "away_id": 4665,
-    "home": "Real Betis",
-    "away": "Racing Santander",
-    "hg": null,
-    "ag": null
-   },
-   "eval": {
-    "verdict": "1X",
-    "backed": "home",
-    "reason": "Odds too low (@1.14, minimum 1.20)",
-    "home": {
-     "gate": {
-      "pass": true,
-      "goals": 11,
-      "games": 5
-     },
-     "form": {
-      "pass": true,
-      "string": "WLDWW",
-      "w": 3,
-      "d": 1,
-      "l": 1
-     },
-     "r1": true,
-     "r2": false,
-     "r3": true,
-     "score": 2,
-     "ppg": 2.0,
-     "conceded5": 8
-    },
-    "away": {
-     "gate": {
-      "pass": false,
-      "goals": 9,
-      "games": 5
-     },
-     "form": {
-      "pass": false,
-      "string": "LWWWL",
-      "w": 3,
-      "d": 0,
-      "l": 2
-     },
-     "r1": false,
-     "r2": false,
-     "r3": false,
-     "score": 0,
-     "ppg": 1.33,
-     "conceded5": 9
-    },
-    "common": {
-     "home_pass": true,
-     "away_pass": false,
-     "home_better": 3,
-     "away_better": 0,
-     "rows": [
-      {
-       "opponent": "Barcelona",
-       "home": {
-        "name": "Barcelona",
-        "res": "L",
-        "score": "2-5",
-        "date": "2026-10-17"
-       },
-       "away": {
-        "name": "Barcelona",
-        "res": "L",
-        "score": "2-7",
-        "date": "2026-09-16"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Celta Vigo",
-       "home": {
-        "name": "Celta Vigo",
-        "res": "D",
-        "score": "0-0",
-        "date": "2026-10-25"
-       },
-       "away": {
-        "name": "Celta Vigo",
-        "res": "L",
-        "score": "0-5",
-        "date": "2026-09-19"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Deportivo La Coruna",
-       "home": {
-        "name": "Deportivo La Coruna",
-        "res": "D",
-        "score": "1-1",
-        "date": "2026-09-20"
-       },
-       "away": {
-        "name": "Deportivo La Coruna",
-        "res": "L",
-        "score": "1-2",
-        "date": "2026-12-05"
-       },
-       "edge": "home"
-      },
-      {
-       "opponent": "Malaga",
-       "home": {
-        "name": "Malaga",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-10-31"
-       },
-       "away": {
-        "name": "Malaga",
-        "res": "W",
-        "score": "2-1",
-        "date": "2026-11-07"
-       },
-       "edge": "level"
-      },
-      {
-       "opponent": "Osasuna",
-       "home": {
-        "name": "Osasuna",
-        "res": "W",
-        "score": "5-2",
-        "date": "2026-10-11"
-       },
-       "away": {
-        "name": "Osasuna",
-        "res": "L",
-        "score": "0-2",
-        "date": "2026-10-18"
-       },
-       "edge": "home"
-      }
-     ]
-    },
-    "h2h": {
-     "home_pass": false,
-     "away_pass": false,
-     "meetings": [],
-     "home_wins": 0,
-     "away_wins": 0
-    },
-    "history": {
-     "home_games": 10,
-     "away_games": 10
-    },
-    "ppg_gap": 0.67,
-    "verdict_was": "1X"
-   },
-   "day_index": 0,
-   "odds": 1.14,
-   "bookmaker": "William Hill"
-  },
-  {
-   "fixture": {
     "id": 1580961,
     "date": "2026-12-12T20:00:00+00:00",
     "status": "NS",
@@ -89308,9 +84085,9 @@
     "ag": null
    },
    "eval": {
-    "verdict": "X2",
+    "verdict": "2",
     "backed": "away",
-    "reason": "Odds too low (@1.00, minimum 1.20)",
+    "reason": "Odds too low (@1.04, minimum 1.20)",
     "home": {
      "gate": {
       "pass": true,
@@ -89550,11 +84327,177 @@
      "away_games": 10
     },
     "ppg_gap": -1.5,
-    "verdict_was": "X2"
+    "verdict_was": "2"
    },
    "day_index": 0,
-   "odds": 1.0,
-   "bookmaker": "Bet365"
+   "odds": 1.04,
+   "bookmaker": "William Hill"
+  },
+  {
+   "fixture": {
+    "id": 1570484,
+    "date": "2026-12-12T20:00:00+00:00",
+    "status": "NS",
+    "season": 2026,
+    "league_id": 140,
+    "league": "La Liga",
+    "country": "Spain",
+    "home_id": 543,
+    "away_id": 4665,
+    "home": "Real Betis",
+    "away": "Racing Santander",
+    "hg": null,
+    "ag": null
+   },
+   "eval": {
+    "verdict": "1X",
+    "backed": "home",
+    "reason": "Odds too low (@1.14, minimum 1.20)",
+    "home": {
+     "gate": {
+      "pass": true,
+      "goals": 11,
+      "games": 5
+     },
+     "form": {
+      "pass": true,
+      "string": "WLDWW",
+      "w": 3,
+      "d": 1,
+      "l": 1
+     },
+     "r1": true,
+     "r2": false,
+     "r3": true,
+     "score": 2,
+     "ppg": 2.0,
+     "conceded5": 8
+    },
+    "away": {
+     "gate": {
+      "pass": false,
+      "goals": 9,
+      "games": 5
+     },
+     "form": {
+      "pass": false,
+      "string": "LWWWL",
+      "w": 3,
+      "d": 0,
+      "l": 2
+     },
+     "r1": false,
+     "r2": false,
+     "r3": false,
+     "score": 0,
+     "ppg": 1.33,
+     "conceded5": 9
+    },
+    "common": {
+     "home_pass": true,
+     "away_pass": false,
+     "home_better": 3,
+     "away_better": 0,
+     "rows": [
+      {
+       "opponent": "Barcelona",
+       "home": {
+        "name": "Barcelona",
+        "res": "L",
+        "score": "2-5",
+        "date": "2026-10-17"
+       },
+       "away": {
+        "name": "Barcelona",
+        "res": "L",
+        "score": "2-7",
+        "date": "2026-09-16"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Celta Vigo",
+       "home": {
+        "name": "Celta Vigo",
+        "res": "D",
+        "score": "0-0",
+        "date": "2026-10-25"
+       },
+       "away": {
+        "name": "Celta Vigo",
+        "res": "L",
+        "score": "0-5",
+        "date": "2026-09-19"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Deportivo La Coruna",
+       "home": {
+        "name": "Deportivo La Coruna",
+        "res": "D",
+        "score": "1-1",
+        "date": "2026-09-20"
+       },
+       "away": {
+        "name": "Deportivo La Coruna",
+        "res": "L",
+        "score": "1-2",
+        "date": "2026-12-05"
+       },
+       "edge": "home"
+      },
+      {
+       "opponent": "Malaga",
+       "home": {
+        "name": "Malaga",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-10-31"
+       },
+       "away": {
+        "name": "Malaga",
+        "res": "W",
+        "score": "2-1",
+        "date": "2026-11-07"
+       },
+       "edge": "level"
+      },
+      {
+       "opponent": "Osasuna",
+       "home": {
+        "name": "Osasuna",
+        "res": "W",
+        "score": "5-2",
+        "date": "2026-10-11"
+       },
+       "away": {
+        "name": "Osasuna",
+        "res": "L",
+        "score": "0-2",
+        "date": "2026-10-18"
+       },
+       "edge": "home"
+      }
+     ]
+    },
+    "h2h": {
+     "home_pass": false,
+     "away_pass": false,
+     "meetings": [],
+     "home_wins": 0,
+     "away_wins": 0
+    },
+    "history": {
+     "home_games": 10,
+     "away_games": 10
+    },
+    "ppg_gap": 0.67,
+    "verdict_was": "1X"
+   },
+   "day_index": 0,
+   "odds": 1.14,
+   "bookmaker": "William Hill"
   },
   {
    "fixture": {
@@ -90168,9 +85111,8 @@
  ],
  "notes": [],
  "log": [
-  "League list refreshed: 1254 competitions",
-  "2026-12-12: 857 fixtures, 817 not started, 489 in pro leagues and cups",
-  "22 picks dropped for odds under 1.2",
-  "API calls used: 528, provider says 6964 left today"
+  "2026-12-12: 859 fixtures, 781 not started, 461 in pro leagues and cups",
+  "16 picks dropped for odds under 1.2",
+  "API calls used: 498, provider says 6708 left today"
  ]
 }
