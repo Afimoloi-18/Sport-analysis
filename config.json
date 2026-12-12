@@ -17,16 +17,6 @@
     "away_max_conceded5": 5
   },
   "exclude_league_name_patterns": [
-    "wom[ae]n",
-    "femen",
-    "f[ée]minin",
-    "frauen",
-    "damallsvenskan",
-    "toppserien",
-    "nwsl",
-    "\\bwsl\\b",
-    "liga f\\b",
-    "\\(w\\)",
     "\\bu-?1[5-9]\\b",
     "\\bu-?2[0-3]\\b",
     "under[ -]?\\d\\d",
@@ -91,17 +81,15 @@
     "1\\. liga (classic|promotion)"
   ],
   "exclude_team_name_patterns": [
-    "\\sW$",
     "\\sU-?1[5-9]$",
     "\\sU-?2[0-3]$",
-    "\\sYouth$",
-    "\\sWomen$",
-    "\\sFem\\.?$"
+    "\\sYouth$"
   ],
   "exclude_league_ids": [],
   "include_only_league_ids": [],
   "min_picks": 12,
   "top_up_days": 1,
   "min_odds": 1.2,
-  "monday_span_days": 5
+  "monday_span_days": 5,
+  "include_cups": true
 }

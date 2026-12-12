@@ -142,5 +142,5 @@ footer{{margin-top:32px;color:var(--muted);font-size:12px}}
 <div class="tablewrap"><table><thead><tr><th>Date</th><th>Match</th><th>Bet</th><th>Score</th><th>Result</th></tr></thead><tbody>{recent_rows}</tbody></table></div>
 <details><summary>Matches cut today ({len(cuts)})</summary>
 <div class="tablewrap"><table><thead><tr><th>KO</th><th>Match</th><th>Why cut</th></tr></thead><tbody>{cut_rows}</tbody></table></div></details>
-<footer>Rules: men's pro league games only · gate 10+ goals in last 5 · common opponents · H2H 2 of last 3, or won the only meeting (this + last season) · form 3W and at most 1L in last 5 · home 3/3 with 12+ goals and 1.0+ points-per-game edge = 1, other home 3/3 or 2/3 = 1X, away 3/3 with 5 or fewer conceded in last 5 = X2. Data: API-Football.</footer>
+<footer>Rules: pro league and cup games (men and women, no friendlies), judged on league form · gate 10+ goals in last 5 · common opponents · H2H 2 of last 3, or won the only meeting (this + last season) · form 3W and at most 1L in last 5 · home 3/3 with 12+ goals and 1.0+ points-per-game edge = 1, other home 3/3 or 2/3 = 1X, away 3/3 with 5 or fewer conceded in last 5 = X2. Data: API-Football.</footer>
 </main></body></html>"""

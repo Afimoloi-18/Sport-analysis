@@ -67,16 +67,26 @@ class Filter:
         self.tp = [re.compile(p, re.I) for p in cfg["exclude_team_name_patterns"]]
         self.ex_ids = set(cfg.get("exclude_league_ids") or [])
         self.only = set(cfg.get("include_only_league_ids") or [])
+        self.cups = bool(cfg.get("include_cups"))
 
-    def league_ok(self, league_id, name):
+    def league_ok(self, league_id, name, allow_cup=False):
         if league_id in self.ex_ids:
             return False
         if self.only and league_id not in self.only:
             return False
         info = self.league_types.get(str(league_id))
-        if not info or info.get("type") != "League":
+        if not info:
+            return False
+        if info.get("type") != "League" and not (allow_cup and info.get("type") == "Cup"):
             return False
         return not any(p.search(name or info.get("name", "")) for p in self.lp)
+
+    def is_cup(self, league_id):
+        return (self.league_types.get(str(league_id)) or {}).get("type") == "Cup"
+
+    def fixture_ok(self, f):
+        """Matches we may bet on: leagues, plus cups when enabled (never friendlies)."""
+        return self.league_ok(f["league_id"], f["league"], allow_cup=self.cups) and self.teams_ok(f["home"], f["away"])
 
     def teams_ok(self, home, away):
         return not any(p.search(home) or p.search(away) for p in self.tp)
@@ -111,6 +121,10 @@ def fetch_league_seasons(api, league_id, season):
         resp = api.get("/fixtures", league=league_id, season=s)
         games += [norm(x) for x in resp]
     return games
+
+
+def fetch_team_season(api, team_id, season):
+    return [norm(x) for x in api.get("/fixtures", team=team_id, season=season)]
 
 
 def fetch_team_previous(api, team_id, season):

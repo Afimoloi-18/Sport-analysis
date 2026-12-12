@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 from engine import ledger, notify, odds, report, rules
 from engine.api import Api, ApiError, BudgetExceeded, PlanError
-from engine.data import Filter, fetch_league_seasons, fetch_team_previous, finished, load_league_types, norm
+from engine.data import Filter, fetch_league_seasons, fetch_team_previous, fetch_team_season, finished, load_league_types, norm
 
 
 def main():
@@ -39,7 +39,7 @@ def main():
             league_types = load_league_types(api, log)
             filt = Filter(cfg, league_types)
 
-            league_games, extras, skipped = {}, {}, 0
+            league_games, extras, cup_hist, skipped = {}, {}, {}, 0
             d0 = date.fromisoformat(day)
             batch = d0.weekday() == 0 and cfg.get("monday_span_days", 5) > 1  # Monday: whole working week
             if batch:
@@ -54,15 +54,18 @@ def main():
                     log(f"Only {len(picks)} picks, topping up with {d}")
                 fixtures = [norm(x) for x in api.get("/fixtures", date=d, timezone=tz)]
                 upcoming = [f for f in fixtures if f["status"] == "NS"]
-                eligible = [f for f in upcoming if filt.game_ok(f)]
+                eligible = [f for f in upcoming if filt.fixture_ok(f)]
                 excluded += len(upcoming) - len(eligible)
-                log(f"{d}: {len(fixtures)} fixtures, {len(upcoming)} not started, {len(eligible)} in men's pro leagues")
+                log(f"{d}: {len(fixtures)} fixtures, {len(upcoming)} not started, {len(eligible)} in pro leagues and cups")
 
                 groups = {}
                 for f in eligible:
                     groups.setdefault((f["league_id"], f["season"]), []).append(f)
                 for (lid, season), fx in sorted(groups.items(), key=lambda kv: -len(kv[1])):
                     if lid in league_games:
+                        continue
+                    if filt.is_cup(lid):
+                        league_games[lid] = []  # cup: judged on each team's own league games (below)
                         continue
                     if api.left() < 2:
                         skipped += len(fx)
@@ -80,8 +83,19 @@ def main():
                 ready = [f for f in eligible if f["league_id"] in league_games]
                 for f in ready:
                     pool = league_games[f["league_id"]]
+                    cup = filt.is_cup(f["league_id"])
                     for tid in (f["home_id"], f["away_id"]):
-                        if tid in extras or api.left() < 1:
+                        if cup and tid not in cup_hist and api.left() >= 2:
+                            try:  # this + last season of the team's LEAGUE games, whatever league it plays in
+                                gs = fetch_team_season(api, tid, f["season"]) + fetch_team_previous(api, tid, f["season"])
+                                cup_hist[tid] = [g for g in finished(gs) if filt.game_ok(g)]
+                            except PlanError:
+                                raise
+                            except ApiError as ex:
+                                log(f"Team {tid} history failed: {ex}")
+                                cup_hist[tid] = []
+                            continue
+                        if cup or tid in extras or api.left() < 1:
                             continue
                         if len(rules.last_games(pool, tid, f["date"], cfg["rules"]["common_last_n"])) < cfg["rules"]["common_last_n"]:
                             try:
@@ -96,7 +110,7 @@ def main():
                 for f in ready:
                     merged = {g["id"]: g for g in league_games[f["league_id"]]}
                     for tid in (f["home_id"], f["away_id"]):
-                        for g in extras.get(tid, []):
+                        for g in extras.get(tid, []) + cup_hist.get(tid, []):
                             merged[g["id"]] = g
                     ev = rules.evaluate(f, list(merged.values()), cfg["rules"])
                     checked += 1
@@ -144,7 +158,7 @@ def main():
     with open(f"data/picks/{day}.json", "w") as fh:
         json.dump({"day": day, "picks": picks, "cuts": cuts, "notes": notes, "log": lines}, fh, indent=1, default=str)
 
-    summary = [f"{len(picks)} picks", f"{checked} matches checked", f"{excluded} excluded (women, youth, amateur, cups)"]
+    summary = [f"{len(picks)} picks", f"{checked} matches checked", f"{excluded} excluded (youth, amateur, friendlies)"]
     recent = sorted(rows, key=lambda r: r["kickoff"], reverse=True)[:30]
     html = report.render(day, tz, picks, cuts, st, recent, notes, summary)
     os.makedirs("docs/archive", exist_ok=True)
