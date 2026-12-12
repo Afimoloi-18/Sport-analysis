@@ -45,6 +45,12 @@ def ppg(games, team_id, season, before):
     return round(sum({"W": 3, "D": 1, "L": 0}[outcome(g, team_id)[0]] for g in gs) / len(gs), 2)
 
 
+def season_games_ok(games, h, a, season, before, cfg):
+    need = cfg.get("mismatch_min_games", 5)
+    n = lambda t: sum(1 for g in games if g["season"] == season and g["date"] < before and t in (g["home_id"], g["away_id"]))
+    return n(h) >= need and n(a) >= need
+
+
 def conceded(games, team_id):
     return sum(outcome(g, team_id)[2] for g in games)
 
@@ -165,6 +171,14 @@ def evaluate(fixture, games, cfg):
     else:
         reason = _cut_reason(H, A)
 
+    # mismatch: a much stronger side is bet to win outright instead of double chance
+    mm = cfg.get("mismatch_ppg_gap")
+    if mm and verdict in ("1X", "X2") and gap is not None and season_games_ok(games, h, a, fixture["season"], before, cfg):
+        edge = gap if backed == "home" else -gap
+        if edge >= mm:
+            verdict = "1" if backed == "home" else "2"
+            reason = f"Mismatch upgrade: {edge:.2f} points per game stronger"
+
     return {
         "verdict": verdict,
         "backed": backed,
@@ -192,7 +206,7 @@ def _cut_reason(H, A):
 
 
 def rank_key(item):
-    order = {"1": 0, "1X": 1, "X2": 2}
+    order = {"1": 0, "2": 1, "1X": 2, "X2": 3}
     ev = item["eval"]
     backed = ev[ev["backed"]]
     return (order[ev["verdict"]], -backed["score"], -backed["gate"]["goals"], item["fixture"]["date"])

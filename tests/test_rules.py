@@ -64,6 +64,13 @@ class Rules(unittest.TestCase):
         self.assertTrue(ev["home"]["r2"])
         self.assertEqual(len(ev["h2h"]["meetings"]), 1)
 
+    def test_mismatch_upgrades_double_chance(self):
+        cfg = dict(CFG, straight_win_min_ppg_gap=5, mismatch_ppg_gap=1.0, mismatch_min_games=5)
+        ev = rules.evaluate(FIX, strong_home(), cfg)  # 3/3 home, gap 1.33 -> would be 1X, mismatch -> 1
+        self.assertEqual(ev["verdict"], "1")
+        fx = dict(FIX, home_id=2, away_id=1, home="T2", away="T1")
+        self.assertEqual(rules.evaluate(fx, strong_home(), cfg)["verdict"], "2")
+
     def test_gate_fail_cuts(self):
         games = [x for x in strong_home()]
         for x in games:  # team 1 home goals -> 1 each, so 1+2+1+1+2 = 7 in last 5

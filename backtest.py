@@ -100,7 +100,7 @@ def analyse(M):
     o = {"n": len(M)}
     picks = [m for m in M if m["ev"]["verdict"]]
     o["picks"] = {"all": rate([hit(m["ev"]["verdict"], m["r"]) for m in picks])}
-    for v in ("1", "1X", "X2"):
+    for v in ("1", "2", "1X", "X2"):
         o["picks"][v] = rate([hit(v, m["r"]) for m in picks if m["ev"]["verdict"] == v])
 
     # baselines: what you'd get betting blindly

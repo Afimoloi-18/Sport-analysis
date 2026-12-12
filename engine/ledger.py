@@ -49,6 +49,8 @@ def won(verdict, hg, ag):
         return hg >= ag
     if verdict == "X2":
         return ag >= hg
+    if verdict == "2":
+        return ag > hg
     return False
 
 

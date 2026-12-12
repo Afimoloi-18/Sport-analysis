@@ -14,7 +14,9 @@
     "form_max_losses": 1,
     "straight_win_min_goals": 12,
     "straight_win_min_ppg_gap": 1.0,
-    "away_max_conceded5": 5
+    "away_max_conceded5": 5,
+    "mismatch_ppg_gap": 1.5,
+    "mismatch_min_games": 5
   },
   "exclude_league_name_patterns": [
     "\\bu-?1[5-9]\\b",

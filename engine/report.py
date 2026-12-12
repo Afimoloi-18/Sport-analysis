@@ -3,7 +3,7 @@ from datetime import datetime
 from html import escape as e
 from zoneinfo import ZoneInfo
 
-VERDICT_LABEL = {"1": "Home win", "1X": "Home or draw", "X2": "Away or draw"}
+VERDICT_LABEL = {"1": "Home win", "2": "Away win", "1X": "Home or draw", "X2": "Away or draw"}
 
 
 def _local(iso, tz):
@@ -109,7 +109,7 @@ header h1{{margin:0;font-size:26px;letter-spacing:-.01em}}header p{{margin:4px 0
 h2{{font-size:17px;margin:28px 0 10px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}}
 .top{{display:flex;align-items:center;gap:8px;flex-wrap:wrap}}.rank{{font-weight:700;color:var(--muted)}}
-.badge{{font-weight:800;border-radius:6px;padding:1px 8px;color:#fff;font-size:14px}}.v1{{background:var(--v1)}}.v1X{{background:var(--v1x)}}.vX2{{background:var(--vx2)}}
+.badge{{font-weight:800;border-radius:6px;padding:1px 8px;color:#fff;font-size:14px}}.v1{{background:var(--v1)}}.v2{{background:var(--v1)}}.v1X{{background:var(--v1x)}}.vX2{{background:var(--vx2)}}
 @media (prefers-color-scheme:dark){{.badge{{color:#111}}}}
 .meta{{color:var(--muted);font-size:13px}}.odds{{font-weight:700;font-size:14px}}
 .card h3{{margin:8px 0 2px;font-size:18px}}.vs{{color:var(--muted);font-weight:400}}.backed{{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}}
