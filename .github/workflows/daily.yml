@@ -43,6 +43,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           RUN_DATE: ${{ github.event.inputs.run_date }}
           BACKTEST_DAYS: ${{ github.event.inputs.backtest_days }}
+          BACKTEST_FEATURES: ${{ github.event.inputs.mode == 'backtest' && '1' || '' }}
         run: |
           case "${{ github.event.inputs.mode }}" in
             backtest) python backtest.py ;;

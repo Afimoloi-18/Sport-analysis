@@ -72,6 +72,8 @@ def main():
 
     out = analyse(matches)
     out["variants"] = variants(matches, R)
+    if os.environ.get("BACKTEST_FEATURES"):
+        dump_side_features(matches, R)
     out["v2_compare"] = v2_compare(matches, R)
     out["v2_markets"] = v2_markets(matches, R)
     out["calibration"] = calibration(matches, cfg)
@@ -403,6 +405,38 @@ def v2_markets(M, R):
             g["team over 0.5"].append(gf >= 1)
             g["team over 1.5"].append(gf >= 2)
     return {k: {mk: rate(v) for mk, v in g.items()} for k, g in sorted(groups.items())}
+
+
+
+def dump_side_features(M, R):
+    """Every side of every match with every old (v1) and new (v2) check, plus the result.
+    Used offline to find which checks actually predict outcomes."""
+    rows = []
+    for m in M:
+        f, G = m["f"], m["games"]
+        e1 = rules.evaluate(f, G, R)
+        e2 = rules.evaluate_v2(f, G, R)
+        for side in ("home", "away"):
+            opp = "away" if side == "home" else "home"
+            s1, s2, o2 = e1[side], e2[side], e2[opp]
+            ck = {c[0]: c[1] for c in s2["checks"]}
+            gap = e2.get("ppg_gap")
+            gf, ga = (f["hg"], f["ag"]) if side == "home" else (f["ag"], f["hg"])
+            tr = s2.get("table") or {}
+            rows.append({
+                "day": m["day"], "fid": f["id"], "side": side, "league": f["league_id"],
+                "v1_gate": s1["gate"]["pass"], "v1_goals5": s1["gate"]["goals"], "v1_r1": s1["r1"], "v1_r2": s1["r2"],
+                "v1_r3": s1["r3"], "v1_score": s1["score"], "conc5": s1.get("conceded5"),
+                "v1_verdict": e1["verdict"] if e1["backed"] == side else None,
+                "avg": s2["gate"]["goals"], "form3": ck.get("Form"), "table": ck.get("Table"), "higher": ck.get("Higher"),
+                "h2h": ck.get("H2H"), "common": ck.get("Common opp."), "v2_fails": s2["fails"], "v2_avail": s2["available"],
+                "v2_verdict": e2["verdict"] if e2["backed"] == side else None,
+                "pos": tr.get("pos"), "n": tr.get("n"), "edge": (gap if side == "home" else -gap) if gap is not None else None,
+                "opp_avg": o2["gate"]["goals"], "opp_form3": {c[0]: c[1] for c in o2["checks"]}.get("Form"),
+                "gf": gf, "ga": ga,
+            })
+    with open("data/side_features.json", "w") as fh:
+        json.dump(rows, fh)
 
 
 if __name__ == "__main__":
