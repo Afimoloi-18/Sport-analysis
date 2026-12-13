@@ -45,8 +45,9 @@ def expected_goals(fixture, games, cfg=None):
     pool = [g for g in games if g["date"] < before and g["season"] in seasons]
     league = [g for g in pool if g["league_id"] == fixture["league_id"]] or pool
     home_avg, away_avg = league_averages(league)
-    ah, dh, nh = strengths(pool, fixture["home_id"], home_avg, away_avg, cfg.get("poisson_last_n", 20))
-    aa, da, na = strengths(pool, fixture["away_id"], home_avg, away_avg, cfg.get("poisson_last_n", 20))
+    k, n = cfg.get("poisson_shrink", 4.0), cfg.get("poisson_last_n", 20)
+    ah, dh, nh = strengths(pool, fixture["home_id"], home_avg, away_avg, n, k)
+    aa, da, na = strengths(pool, fixture["away_id"], home_avg, away_avg, n, k)
     lam_h = home_avg * ah * da
     lam_a = away_avg * aa * dh
     return {"home": round(lam_h, 3), "away": round(lam_a, 3), "games": (nh, na)}

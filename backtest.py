@@ -70,6 +70,7 @@ def main():
     out = analyse(matches)
     out["variants"] = variants(matches, R)
     out["calibration"] = calibration(matches, cfg)
+    out["shrink_test"] = shrink_test(matches, cfg)
     for m in matches:
         m.pop("games", None)
     out["red_void"] = voided
@@ -318,6 +319,32 @@ def calibration(M, cfg):
                                 "actual": round(100 * sum(o for _, o in sel) / len(sel), 1)})
         out[k] = {"n": len(xs), "base_rate": round(100 * base, 1), "brier": round(brier, 4),
                   "brier_no_model": round(brier0, 4), "skill_pct": round(100 * (1 - brier / brier0), 1), "buckets": buckets}
+    return out
+
+
+
+def shrink_test(M, cfg):
+    """Team-to-score calibration at different pulls towards the league average."""
+    out = {}
+    for k in (4, 8, 12, 20):
+        rc = dict(cfg.get("rules", {}), poisson_shrink=k)
+        xs = []
+        for m in M:
+            pr = poisson.predict(m["f"], m["games"], rc)
+            if min(pr["xg"]["games"]) < 5:
+                continue
+            xs.append((pr["p"]["home_scores"], m["f"]["hg"] > 0))
+            xs.append((pr["p"]["away_scores"], m["f"]["ag"] > 0))
+        base = sum(o for _, o in xs) / len(xs)
+        brier = sum((p - o) ** 2 for p, o in xs) / len(xs)
+        b0 = sum((base - o) ** 2 for _, o in xs) / len(xs)
+        bands = []
+        for lo in (60, 70, 80, 90):
+            sel = [(p, o) for p, o in xs if lo / 100 <= p < (lo + 10) / 100]
+            if sel:
+                bands.append({"band": f"{lo}-{lo + 10}%", "n": len(sel), "pred": round(100 * sum(p for p, _ in sel) / len(sel), 1),
+                              "act": round(100 * sum(o for _, o in sel) / len(sel), 1)})
+        out[str(k)] = {"skill_pct": round(100 * (1 - brier / b0), 2), "bands": bands}
     return out
 
 

@@ -6,7 +6,7 @@ from datetime import date, datetime, timedelta
 from html import escape
 from zoneinfo import ZoneInfo
 
-from engine import ledger, notify, odds, report, rules
+from engine import itss, ledger, notify, odds, report, rules
 from engine.api import Api, ApiError, BudgetExceeded, PlanError
 from engine.data import Filter, fetch_league_seasons, fetch_team_previous, fetch_team_season, finished, load_league_types, norm
 
@@ -27,6 +27,7 @@ def main():
         return 0
 
     picks, cuts, checked, excluded = [], [], 0, 0
+    evaluated, itss_q = [], None
     rows = ledger.read()
     key = os.environ.get("API_FOOTBALL_KEY")
 
@@ -36,6 +37,7 @@ def main():
         api = Api(key, cfg["max_api_calls"], cfg["min_seconds_between_calls"])
         try:
             rows = ledger.settle(api, rows, log)
+            itss.settle(api, log)
             league_types = load_league_types(api, log)
             filt = Filter(cfg, league_types)
 
@@ -112,7 +114,9 @@ def main():
                     for tid in (f["home_id"], f["away_id"]):
                         for g in extras.get(tid, []) + cup_hist.get(tid, []):
                             merged[g["id"]] = g
-                    ev = rules.evaluate(f, list(merged.values()), cfg["rules"])
+                    pool = list(merged.values())
+                    ev = rules.evaluate(f, pool, cfg["rules"])
+                    evaluated.append((f, pool, ev))
                     checked += 1
                     item = {"fixture": f, "eval": ev, "day_index": i}
                     (day_picks if ev["verdict"] else cuts).append(item)
@@ -137,6 +141,9 @@ def main():
             picks = [p for p in picks if p not in low]
             if low:
                 log(f"{len(low)} picks dropped for odds under {min_odds}")
+
+            if cfg.get("itss_enabled", True):  # paper trading: probability versus price
+                itss_q = itss.run(api, evaluated, day, cfg, log)
 
             if skipped:
                 notes.append(f"{skipped} matches not checked: daily data allowance reached. Biggest leagues were checked first.")
@@ -168,6 +175,10 @@ def main():
     open("docs/.nojekyll", "w").close()
 
     notify.send(telegram_text(day, tz, picks, st, notes, checked), log)
+    if itss_q is not None:
+        with open("docs/itss.html", "w") as fh:
+            fh.write(itss.render(itss_q, tz))
+        notify.send(itss.telegram(itss_q, tz, page_url()), log)
     return 0
 
 
