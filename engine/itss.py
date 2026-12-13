@@ -108,7 +108,8 @@ def run(api, evaluated, day, cfg, log, reserve=60):
                     r[f"ev_{opt}"] = val
                     # trust guards: only likely outcomes, and never far from the market's own view
                     # (a big disagreement with the bookmaker is far more often model error than value)
-                    trusted = p >= cfg.get("itss_min_prob", 0.5) and p - 1 / o <= cfg.get("itss_max_gap", 0.12)
+                    trusted = (p >= cfg.get("itss_min_prob", 0.5) and p - 1 / o <= cfg.get("itss_max_gap", 0.12)
+                               and opt in cfg.get("itss_options", ["score", "dc", "win"]))
                     if trusted and (best_ev is None or val > best_ev):
                         best, best_ev = opt, val
             r["best"], r["best_ev"] = best, best_ev if best_ev is not None else ""

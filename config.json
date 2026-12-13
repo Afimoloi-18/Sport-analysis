@@ -99,5 +99,9 @@
   "itss_enabled": true,
   "itss_min_ev": 0.05,
   "itss_min_prob": 0.5,
-  "itss_max_gap": 0.12
+  "itss_max_gap": 0.06,
+  "itss_options": [
+    "score",
+    "dc"
+  ]
 }
