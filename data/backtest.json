@@ -16396,6 +16396,272 @@
    }
   }
  },
+ "v2_markets": {
+  "0 fail \u00b7 away \u00b7 avg 1.8-2.4": {
+   "win": {
+    "n": 65,
+    "won": 33,
+    "pct": 51
+   },
+   "double chance": {
+    "n": 65,
+    "won": 54,
+    "pct": 83
+   },
+   "team over 0.5": {
+    "n": 65,
+    "won": 54,
+    "pct": 83
+   },
+   "team over 1.5": {
+    "n": 65,
+    "won": 32,
+    "pct": 49
+   }
+  },
+  "0 fail \u00b7 away \u00b7 avg over 2.4": {
+   "win": {
+    "n": 78,
+    "won": 61,
+    "pct": 78
+   },
+   "double chance": {
+    "n": 78,
+    "won": 70,
+    "pct": 90
+   },
+   "team over 0.5": {
+    "n": 78,
+    "won": 74,
+    "pct": 95
+   },
+   "team over 1.5": {
+    "n": 78,
+    "won": 59,
+    "pct": 76
+   }
+  },
+  "0 fail \u00b7 away \u00b7 avg under 1.8": {
+   "win": {
+    "n": 23,
+    "won": 11,
+    "pct": 48
+   },
+   "double chance": {
+    "n": 23,
+    "won": 16,
+    "pct": 70
+   },
+   "team over 0.5": {
+    "n": 23,
+    "won": 20,
+    "pct": 87
+   },
+   "team over 1.5": {
+    "n": 23,
+    "won": 15,
+    "pct": 65
+   }
+  },
+  "0 fail \u00b7 home \u00b7 avg 1.8-2.4": {
+   "win": {
+    "n": 49,
+    "won": 39,
+    "pct": 80
+   },
+   "double chance": {
+    "n": 49,
+    "won": 46,
+    "pct": 94
+   },
+   "team over 0.5": {
+    "n": 49,
+    "won": 46,
+    "pct": 94
+   },
+   "team over 1.5": {
+    "n": 49,
+    "won": 38,
+    "pct": 78
+   }
+  },
+  "0 fail \u00b7 home \u00b7 avg over 2.4": {
+   "win": {
+    "n": 56,
+    "won": 49,
+    "pct": 88
+   },
+   "double chance": {
+    "n": 56,
+    "won": 54,
+    "pct": 96
+   },
+   "team over 0.5": {
+    "n": 56,
+    "won": 55,
+    "pct": 98
+   },
+   "team over 1.5": {
+    "n": 56,
+    "won": 46,
+    "pct": 82
+   }
+  },
+  "0 fail \u00b7 home \u00b7 avg under 1.8": {
+   "win": {
+    "n": 34,
+    "won": 23,
+    "pct": 68
+   },
+   "double chance": {
+    "n": 34,
+    "won": 29,
+    "pct": 85
+   },
+   "team over 0.5": {
+    "n": 34,
+    "won": 29,
+    "pct": 85
+   },
+   "team over 1.5": {
+    "n": 34,
+    "won": 20,
+    "pct": 59
+   }
+  },
+  "1 fail \u00b7 away \u00b7 avg 1.8-2.4": {
+   "win": {
+    "n": 164,
+    "won": 80,
+    "pct": 49
+   },
+   "double chance": {
+    "n": 164,
+    "won": 119,
+    "pct": 73
+   },
+   "team over 0.5": {
+    "n": 164,
+    "won": 129,
+    "pct": 79
+   },
+   "team over 1.5": {
+    "n": 164,
+    "won": 80,
+    "pct": 49
+   }
+  },
+  "1 fail \u00b7 away \u00b7 avg over 2.4": {
+   "win": {
+    "n": 62,
+    "won": 37,
+    "pct": 60
+   },
+   "double chance": {
+    "n": 62,
+    "won": 49,
+    "pct": 79
+   },
+   "team over 0.5": {
+    "n": 62,
+    "won": 53,
+    "pct": 85
+   },
+   "team over 1.5": {
+    "n": 62,
+    "won": 35,
+    "pct": 56
+   }
+  },
+  "1 fail \u00b7 away \u00b7 avg under 1.8": {
+   "win": {
+    "n": 131,
+    "won": 64,
+    "pct": 49
+   },
+   "double chance": {
+    "n": 131,
+    "won": 98,
+    "pct": 75
+   },
+   "team over 0.5": {
+    "n": 131,
+    "won": 105,
+    "pct": 80
+   },
+   "team over 1.5": {
+    "n": 131,
+    "won": 60,
+    "pct": 46
+   }
+  },
+  "1 fail \u00b7 home \u00b7 avg 1.8-2.4": {
+   "win": {
+    "n": 168,
+    "won": 103,
+    "pct": 61
+   },
+   "double chance": {
+    "n": 168,
+    "won": 136,
+    "pct": 81
+   },
+   "team over 0.5": {
+    "n": 168,
+    "won": 141,
+    "pct": 84
+   },
+   "team over 1.5": {
+    "n": 168,
+    "won": 98,
+    "pct": 58
+   }
+  },
+  "1 fail \u00b7 home \u00b7 avg over 2.4": {
+   "win": {
+    "n": 82,
+    "won": 64,
+    "pct": 78
+   },
+   "double chance": {
+    "n": 82,
+    "won": 76,
+    "pct": 93
+   },
+   "team over 0.5": {
+    "n": 82,
+    "won": 77,
+    "pct": 94
+   },
+   "team over 1.5": {
+    "n": 82,
+    "won": 58,
+    "pct": 71
+   }
+  },
+  "1 fail \u00b7 home \u00b7 avg under 1.8": {
+   "win": {
+    "n": 109,
+    "won": 65,
+    "pct": 60
+   },
+   "double chance": {
+    "n": 109,
+    "won": 90,
+    "pct": 83
+   },
+   "team over 0.5": {
+    "n": 109,
+    "won": 89,
+    "pct": 82
+   },
+   "team over 1.5": {
+    "n": 109,
+    "won": 54,
+    "pct": 50
+   }
+  }
+ },
  "calibration": {
   "home_scores": {
    "n": 4780,
