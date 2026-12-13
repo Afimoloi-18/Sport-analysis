@@ -174,7 +174,8 @@ def main():
             fh.write(html)
     open("docs/.nojekyll", "w").close()
 
-    notify.send(telegram_text(day, tz, picks, st, notes, checked), log)
+    if not os.environ.get("ITSS_ONLY"):
+        notify.send(telegram_text(day, tz, picks, st, notes, checked), log)
     if itss_q is not None:
         with open("docs/itss.html", "w") as fh:
             fh.write(itss.render(itss_q, tz))

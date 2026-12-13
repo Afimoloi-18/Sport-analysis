@@ -75,8 +75,15 @@ def markets(lam_h, lam_a):
 
 
 def predict(fixture, games, cfg=None):
-    xg = expected_goals(fixture, games, cfg)
-    return {"xg": xg, "p": {k: round(v, 4) for k, v in markets(xg["home"], xg["away"]).items()}}
+    """Result markets use the light pull (calibrated for 1/X/2); team-to-score uses the strong pull
+    (calibrated for scoring). One pull cannot serve both: the strong one inflates underdog wins."""
+    cfg = cfg or {}
+    xg = expected_goals(fixture, games, dict(cfg, poisson_shrink=cfg.get("poisson_shrink", 4.0)))
+    xs = expected_goals(fixture, games, dict(cfg, poisson_shrink=cfg.get("poisson_shrink_score", 20.0)))
+    p = markets(xg["home"], xg["away"])
+    ps = markets(xs["home"], xs["away"])
+    p["home_scores"], p["away_scores"] = ps["home_scores"], ps["away_scores"]
+    return {"xg": xs, "xg_result": xg, "p": {k: round(v, 4) for k, v in p.items()}}
 
 
 def outcome(market, hg, ag):

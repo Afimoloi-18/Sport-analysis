@@ -48,6 +48,7 @@ jobs:
             backtest) python backtest.py ;;
             settle) python settle.py ;;
             probe) python probe.py ;;
+            itss) ITSS_ONLY=1 python run.py ;;
             *) python run.py ;;
           esac
       - name: Save results and publish page
