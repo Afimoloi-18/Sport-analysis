@@ -69,6 +69,7 @@ def main():
 
     out = analyse(matches)
     out["variants"] = variants(matches, R)
+    out["v2_compare"] = v2_compare(matches, R)
     out["calibration"] = calibration(matches, cfg)
     out["shrink_test"] = shrink_test(matches, cfg)
     for m in matches:
@@ -345,6 +346,34 @@ def shrink_test(M, cfg):
                 bands.append({"band": f"{lo}-{lo + 10}%", "n": len(sel), "pred": round(100 * sum(p for p, _ in sel) / len(sel), 1),
                               "act": round(100 * sum(o for _, o in sel) / len(sel), 1)})
         out[str(k)] = {"skill_pct": round(100 * (1 - brier / b0), 2), "bands": bands}
+    return out
+
+
+
+def v2_compare(M, R):
+    """Current rules vs ruleset v2 on exactly the same matches."""
+    out = {}
+    for name, fn in (("current", lambda m: rules.evaluate(m["f"], m["games"], R)),
+                     ("v2", lambda m: rules.evaluate_v2(m["f"], m["games"], R))):
+        picks = []
+        for m in M:
+            ev = fn(m)
+            if ev["verdict"]:
+                picks.append((m["f"]["id"], m["day"], ev["verdict"], hit(ev["verdict"], m["r"]), ev.get("ppg_gap")))
+        by = {}
+        for v in ("1", "2", "1X", "X2"):
+            by[v] = rate([p[3] for p in picks if p[2] == v])
+        days = sorted({m["day"] for m in M})
+        out[name] = {"all": rate([p[3] for p in picks]), "by": by,
+                     "per_day": round(len(picks) / max(len(days), 1), 1), "ids": {p[0] for p in picks},
+                     "hits": {p[0]: p[3] for p in picks}}
+    a, b2 = out["current"], out["v2"]
+    only_v2 = [b2["hits"][i] for i in b2["ids"] - a["ids"]]
+    only_cur = [a["hits"][i] for i in a["ids"] - b2["ids"]]
+    both = [b2["hits"][i] for i in a["ids"] & b2["ids"]]
+    for k in ("current", "v2"):
+        out[k].pop("ids"); out[k].pop("hits")
+    out["overlap"] = {"both": rate(both), "only_v2": rate(only_v2), "only_current": rate(only_cur)}
     return out
 
 

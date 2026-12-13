@@ -210,3 +210,122 @@ def rank_key(item):
     ev = item["eval"]
     backed = ev[ev["backed"]]
     return (order[ev["verdict"]], -backed["score"], -backed["gate"]["goals"], item["fixture"]["date"])
+
+
+# ---------------------------------------------------------------------------------------------
+# Ruleset v2 (Dec 2026): up to 6 checks per side, at most ONE may fail.
+#   goals   avg >= 1.6 goals/game in this season's league games (last 5 if < 5 played this season)
+#   form    unbeaten in last 3 league games
+#   table   in the top third of its league table
+#   higher  higher in the table than the opponent; cup tie across leagues: plays in the bigger league
+#   h2h     2 of last 3 meetings won (single meeting must be won) - only if they have met
+#   common  better vs >= 1 shared opponent, worse vs none - only if they share opponents
+# ---------------------------------------------------------------------------------------------
+import math
+
+
+def league_table(games, league_id, season, before):
+    """{team_id: {"pos", "n", "pts"}} built from finished league games before kick-off."""
+    t = {}
+    for g in games:
+        if g["league_id"] != league_id or g["season"] != season or g["date"] >= before:
+            continue
+        for tid, gf, ga in ((g["home_id"], g["hg"], g["ag"]), (g["away_id"], g["ag"], g["hg"])):
+            r = t.setdefault(tid, {"pts": 0, "gd": 0, "gf": 0, "p": 0})
+            r["p"] += 1
+            r["gf"] += gf
+            r["gd"] += gf - ga
+            r["pts"] += 3 if gf > ga else 1 if gf == ga else 0
+    order = sorted(t, key=lambda k: (-t[k]["pts"], -t[k]["gd"], -t[k]["gf"]))
+    return {tid: {"pos": i + 1, "n": len(order), "pts": t[tid]["pts"]} for i, tid in enumerate(order)}
+
+
+def _season_goal_avg(games, tid, season, before, min_season=5):
+    mine = [g for g in games if tid in (g["home_id"], g["away_id"]) and g["date"] < before]
+    cur = [g for g in mine if g["season"] == season]
+    use = cur if len(cur) >= min_season else sorted(mine, key=lambda g: g["date"], reverse=True)[:5]
+    if len(use) < 3:
+        return None, len(use)
+    return round(sum(outcome(g, tid)[1] for g in use) / len(use), 2), len(use)
+
+
+def evaluate_v2(fixture, games, cfg, tables=None, team_league=None):
+    """tables: {team_id: {"pos","n","pts"}} (computed from games when omitted).
+    team_league: {team_id: league_id} for cup ties (bigger league = lower league id, a heuristic)."""
+    h, a, before, season = fixture["home_id"], fixture["away_id"], fixture["date"], fixture["season"]
+    if tables is None:
+        tables = league_table(games, fixture["league_id"], season, before)
+    h10 = last_games(games, h, before, cfg["common_last_n"])
+    a10 = last_games(games, a, before, cfg["common_last_n"])
+    co = common_opponents(h10, h, a10, a, cfg.get("common_need_better", 1))
+    hh = head_to_head(games, h, a, {season, season - 1}, before, cfg)
+    min_avg = cfg.get("v2_min_goal_avg", 1.6)
+    third = cfg.get("v2_table_fraction", 1 / 3)
+    tl = team_league or {}
+
+    side = {}
+    for key, tid, oid in (("home", h, a), ("away", a, h)):
+        checks = []
+        avg, n = _season_goal_avg(games, tid, season, before)
+        checks.append(("Goals", None if avg is None else avg >= min_avg, f" {avg}/game" if avg is not None else " no data"))
+        g3 = last_games(games, tid, before, 3)
+        res3 = "".join(outcome(g, tid)[0] for g in g3)
+        checks.append(("Form", None if len(g3) < 3 else "L" not in res3, f" {res3}"))
+        tr = tables.get(tid)
+        checks.append(("Table", None if not tr else tr["pos"] <= math.ceil(tr["n"] * third),
+                       f' {tr["pos"]}/{tr["n"]}' if tr else " no table"))
+        lt, lo = tl.get(tid), tl.get(oid)
+        if lt and lo and lt != lo:
+            checks.append(("Bigger league", lt < lo, ""))
+        else:
+            to = tables.get(oid)
+            checks.append(("Higher", None if not (tr and to) else tr["pos"] < to["pos"],
+                           f' {tr["pos"]} v {to["pos"]}' if tr and to else ""))
+        met = len(hh["meetings"])
+        checks.append(("H2H", None if met == 0 else hh[f"{key}_pass"], f' {hh[f"{key}_wins"]} of {met}' if met else " never met"))
+        shared = len(co["rows"])
+        better = co["home_better"] if key == "home" else co["away_better"]
+        worse = co["away_better"] if key == "home" else co["home_better"]
+        checks.append(("Common opp.", None if shared == 0 else co[f"{key}_pass"], f" +{better}/-{worse}" if shared else " none"))
+        avail = [c for c in checks if c[1] is not None]
+        fails = sum(1 for c in avail if not c[1])
+        g5 = last_games(games, tid, before, 5)
+        side[key] = {"checks": checks, "available": len(avail), "fails": fails, "score": len(avail) - fails,
+                     "eligible": fails <= cfg.get("v2_max_fails", 1) and len(avail) >= cfg.get("v2_min_checks", 4),
+                     "gate": {"pass": bool(avg and avg >= min_avg), "goals": avg or 0, "games": n},
+                     "form": form(g5, tid, cfg), "r1": bool(co[f"{key}_pass"]), "r2": bool(hh[f"{key}_pass"]),
+                     "r3": "L" not in res3 and len(g3) == 3, "table": tr}
+
+    H, A = side["home"], side["away"]
+    hp, ap = ppg(games, h, season, before), ppg(games, a, season, before)
+    gap = round(hp - ap, 2) if hp is not None and ap is not None else None
+    H["ppg"], A["ppg"] = hp, ap
+
+    verdict, backed, reason = None, None, ""
+    if H["eligible"] and A["eligible"]:
+        reason = "Conflict: both sides pass"
+    elif H["eligible"]:
+        straight = H["fails"] == 0 and gap is not None and gap >= cfg.get("straight_win_min_ppg_gap", 1.0)
+        backed, verdict = "home", "1" if straight else "1X"
+    elif A["eligible"] and A["fails"] == 0:
+        backed, verdict = "away", "X2"
+    else:
+        best = min((H, A), key=lambda s: (not s["eligible"], s["fails"]))
+        who = "Away" if best is A else "Home"
+        failed = ", ".join(c[0] for c in best["checks"] if c[1] is False)
+        reason = "Away has 1 failure (away needs a clean sheet of checks)" if A["eligible"] else \
+            f'{who}: {best["fails"]} failures ({failed})' + (f' / only {best["available"]} checks' if best["available"] < cfg.get("v2_min_checks", 4) else "")
+
+    mm = cfg.get("mismatch_ppg_gap")
+    if mm and verdict in ("1X", "X2") and gap is not None and season_games_ok(games, h, a, season, before, cfg):
+        edge = gap if backed == "home" else -gap
+        if edge >= mm:
+            verdict = "1" if backed == "home" else "2"
+            reason = f"Mismatch upgrade: {edge:.2f} points per game stronger"
+
+    return {"verdict": verdict, "backed": backed, "reason": reason, "home": H, "away": A, "common": co, "h2h": hh,
+            "history": {"home_games": len(h10), "away_games": len(a10)}, "ppg_gap": gap, "ruleset": "v2"}
+
+
+def evaluate_any(fixture, games, cfg, **kw):
+    return evaluate_v2(fixture, games, cfg, **kw) if cfg.get("ruleset") == "v2" else evaluate(fixture, games, cfg)
