@@ -171,6 +171,14 @@ def evaluate(fixture, games, cfg):
     else:
         reason = _cut_reason(H, A)
 
+    # strength layer (Dec 2026 peel test): backed team must be clearly stronger on points per game this season
+    min_edge = cfg.get("min_ppg_edge")
+    if verdict and min_edge is not None:
+        edge = None if gap is None else (gap if backed == "home" else -gap)
+        if edge is None or edge < min_edge:
+            reason = f"Not clearly stronger on points per game ({'no data' if edge is None else f'{edge:+.2f}'}, need +{min_edge})"
+            verdict, backed = None, None
+
     # mismatch: a much stronger side is bet to win outright instead of double chance
     mm = cfg.get("mismatch_ppg_gap")
     if mm and verdict in ("1X", "X2") and gap is not None and season_games_ok(games, h, a, fixture["season"], before, cfg):

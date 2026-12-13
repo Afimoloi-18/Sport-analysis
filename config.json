@@ -23,7 +23,8 @@
     "v2_avg_mid": 1.8,
     "v2_min_goal_avg": 1.6,
     "v2_max_fails": 1,
-    "v2_min_checks": 4
+    "v2_min_checks": 4,
+    "min_ppg_edge": 0.5
   },
   "exclude_league_name_patterns": [
     "\\bu-?1[5-9]\\b",

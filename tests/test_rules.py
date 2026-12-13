@@ -71,6 +71,12 @@ class Rules(unittest.TestCase):
         fx = dict(FIX, home_id=2, away_id=1, home="T2", away="T1")
         self.assertEqual(rules.evaluate(fx, strong_home(), cfg)["verdict"], "2")
 
+    def test_ppg_edge_layer(self):
+        self.assertEqual(rules.evaluate(FIX, strong_home(), dict(CFG, min_ppg_edge=0.5))["verdict"], "1")  # edge 1.33
+        ev = rules.evaluate(FIX, strong_home(), dict(CFG, min_ppg_edge=2.0))
+        self.assertIsNone(ev["verdict"])
+        self.assertIn("points per game", ev["reason"])
+
     def test_gate_fail_cuts(self):
         games = [x for x in strong_home()]
         for x in games:  # team 1 home goals -> 1 each, so 1+2+1+1+2 = 7 in last 5
