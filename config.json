@@ -94,6 +94,6 @@
   "min_odds": 1.2,
   "monday_span_days": 5,
   "include_cups": true,
-  "itss_enabled": true,
+  "itss_enabled": false,
   "itss_min_ev": 0.05
 }
