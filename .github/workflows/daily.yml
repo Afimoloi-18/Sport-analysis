@@ -47,6 +47,7 @@ jobs:
           case "${{ github.event.inputs.mode }}" in
             backtest) python backtest.py ;;
             settle) python settle.py ;;
+            probe) python probe.py ;;
             *) python run.py ;;
           esac
       - name: Save results and publish page

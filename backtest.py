@@ -11,7 +11,7 @@ from datetime import date, datetime, timedelta
 from html import escape as e
 from zoneinfo import ZoneInfo
 
-from engine import notify, rules
+from engine import notify, poisson, rules
 from engine.api import Api, ApiError, BudgetExceeded, PlanError
 from engine.data import Filter, fetch_league_seasons, fetch_red_cards, finished, load_league_types, norm
 
@@ -69,6 +69,7 @@ def main():
 
     out = analyse(matches)
     out["variants"] = variants(matches, R)
+    out["calibration"] = calibration(matches, cfg)
     for m in matches:
         m.pop("games", None)
     out["red_void"] = voided
@@ -201,6 +202,7 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}td,th{{text-align:lef
 <h2>How the picks did</h2><div class="box"><table>{picks}</table></div>
 <h2>Picks per day</h2><div class="box"><table><tr><th>Day</th><th>Picks</th></tr>{"".join(f"<tr><td>{e(d)}</td><td>{n}</td></tr>" for d, n in o["per_day"].items())}<tr><td><b>Average</b></td><td><b>{o["per_day_summary"]["avg"]}</b> · {o["per_day_summary"]["days_under_12"]} days under 12</td></tr></table></div>
 <h2>Loosening one rule at a time (extra picks it adds)</h2><div class="box"><table><tr><th>Change</th><th>All picks</th><th>Extra picks only</th></tr>{"".join(f'<tr><td>{e(k)}</td><td>{pct(v["picks"])}</td><td>{pct(v["extra"])}</td></tr>' for k, v in o.get("variants", {}).items())}</table></div>
+<h2>Poisson model calibration (predicted vs actual)</h2>{"".join(f'<div class="box" style="margin-bottom:10px"><table><tr><th colspan="3">{e(k)} · {v["n"]} matches · skill vs no model {v["skill_pct"]}%</th></tr><tr><th>Band</th><th>Predicted</th><th>Actual</th></tr>' + "".join(f'<tr><td>{bk["range"]} ({bk["n"]})</td><td>{bk["predicted"]}%</td><td>{bk["actual"]}%</td></tr>' for bk in v["buckets"]) + '</table></div>' for k, v in o.get("calibration", {}).items())}
 <h2>Blind-bet baseline (every match)</h2><div class="box"><table>{rows(o['base'])}</table></div>
 <h2>What each rule is worth (sides that passed the goals gate)</h2><div class="box"><table><tr><th>Rule</th><th>Side won</th><th>Side didn't lose</th></tr>{sides}</table></div>
 <h2>Matches we cut: would they have landed?</h2><div class="box"><table><tr><th>Group</th><th>Bet</th><th>Hit rate</th></tr>{cuts}</table></div>
@@ -284,6 +286,38 @@ def variants(M, R):
             if m["f"]["id"] not in base:
                 extra.append(h)
         out[name] = {"picks": rate(picks), "extra": rate(extra)}
+    return out
+
+
+
+CAL_MARKETS = ["home_scores", "away_scores", "1X", "X2", "1", "2", "X"]
+
+
+def calibration(M, cfg):
+    """Does the Poisson model's 75% mean 75%? Bucket predictions, compare with what happened."""
+    rows = {k: [] for k in CAL_MARKETS}
+    for m in M:
+        pr = poisson.predict(m["f"], m["games"], cfg.get("rules"))
+        if min(pr["xg"]["games"]) < 5:
+            continue
+        for k in CAL_MARKETS:
+            rows[k].append((pr["p"][k], poisson.outcome(k, m["f"]["hg"], m["f"]["ag"])))
+    out = {}
+    for k, xs in rows.items():
+        if not xs:
+            continue
+        base = sum(o for _, o in xs) / len(xs)
+        brier = sum((p - o) ** 2 for p, o in xs) / len(xs)
+        brier0 = sum((base - o) ** 2 for _, o in xs) / len(xs)
+        buckets = []
+        for lo in range(0, 100, 10):
+            sel = [(p, o) for p, o in xs if lo / 100 <= p < (lo + 10) / 100]
+            if len(sel) >= 15:
+                buckets.append({"range": f"{lo}-{lo + 10}%", "n": len(sel),
+                                "predicted": round(100 * sum(p for p, _ in sel) / len(sel), 1),
+                                "actual": round(100 * sum(o for _, o in sel) / len(sel), 1)})
+        out[k] = {"n": len(xs), "base_rate": round(100 * base, 1), "brier": round(brier, 4),
+                  "brier_no_model": round(brier0, 4), "skill_pct": round(100 * (1 - brier / brier0), 1), "buckets": buckets}
     return out
 
 
