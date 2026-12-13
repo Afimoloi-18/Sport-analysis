@@ -70,6 +70,7 @@ def main():
     out = analyse(matches)
     out["variants"] = variants(matches, R)
     out["v2_compare"] = v2_compare(matches, R)
+    out["v2_markets"] = v2_markets(matches, R)
     out["calibration"] = calibration(matches, cfg)
     out["shrink_test"] = shrink_test(matches, cfg)
     for m in matches:
@@ -375,6 +376,30 @@ def v2_compare(M, R):
         out[k].pop("ids"); out[k].pop("hits")
     out["overlap"] = {"both": rate(both), "only_v2": rate(only_v2), "only_current": rate(only_cur)}
     return out
+
+
+
+def v2_markets(M, R):
+    """For every side with 0 or 1 failed checks: how would each bet type have done?
+    Grouped by failures, venue and scoring average, so the data picks the bet type."""
+    groups = defaultdict(lambda: defaultdict(list))
+    for m in M:
+        ev = rules.evaluate_v2(m["f"], m["games"], R)
+        hg, ag = m["f"]["hg"], m["f"]["ag"]
+        for side in ("home", "away"):
+            S = ev[side]
+            if S["available"] < R.get("v2_min_checks", 4) or S["fails"] > 1:
+                continue
+            avg = S["gate"]["goals"] or 0
+            band = "under 1.8" if avg < 1.8 else "1.8-2.4" if avg <= 2.4 else "over 2.4"
+            gf, ga = (hg, ag) if side == "home" else (ag, hg)
+            key = f'{S["fails"]} fail · {side} · avg {band}'
+            g = groups[key]
+            g["win"].append(gf > ga)
+            g["double chance"].append(gf >= ga)
+            g["team over 0.5"].append(gf >= 1)
+            g["team over 1.5"].append(gf >= 2)
+    return {k: {mk: rate(v) for mk, v in g.items()} for k, g in sorted(groups.items())}
 
 
 if __name__ == "__main__":
