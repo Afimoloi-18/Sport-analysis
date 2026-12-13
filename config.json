@@ -18,7 +18,12 @@
     "mismatch_ppg_gap": 1.5,
     "mismatch_min_games": 5,
     "poisson_shrink": 4,
-    "poisson_shrink_score": 20
+    "poisson_shrink_score": 20,
+    "v2_avg_high": 2.4,
+    "v2_avg_mid": 1.8,
+    "v2_min_goal_avg": 1.6,
+    "v2_max_fails": 1,
+    "v2_min_checks": 4
   },
   "exclude_league_name_patterns": [
     "\\bu-?1[5-9]\\b",
@@ -103,5 +108,6 @@
   "itss_options": [
     "score",
     "dc"
-  ]
+  ],
+  "ruleset": "v2"
 }

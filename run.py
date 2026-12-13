@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 from engine import itss, ledger, notify, odds, report, rules
 from engine.api import Api, ApiError, BudgetExceeded, PlanError
-from engine.data import Filter, fetch_league_seasons, fetch_team_previous, fetch_team_season, finished, load_league_types, norm
+from engine.data import Filter, fetch_league_seasons, fetch_standings, fetch_team_previous, fetch_team_season, finished, load_league_types, norm
 
 
 def main():
@@ -27,7 +27,7 @@ def main():
         return 0
 
     picks, cuts, checked, excluded = [], [], 0, 0
-    evaluated, itss_q = [], None
+    evaluated, itss_q, standings_cache = [], None, {}
     rows = ledger.read()
     key = os.environ.get("API_FOOTBALL_KEY")
 
@@ -115,7 +115,11 @@ def main():
                         for g in extras.get(tid, []) + cup_hist.get(tid, []):
                             merged[g["id"]] = g
                     pool = list(merged.values())
-                    ev = rules.evaluate(f, pool, cfg["rules"])
+                    rc = dict(cfg["rules"], ruleset=cfg.get("ruleset", "v1"))
+                    kw = {}
+                    if rc["ruleset"] == "v2" and filt.is_cup(f["league_id"]):
+                        kw = cup_tables(api, f, cup_hist, standings_cache, log)
+                    ev = rules.evaluate_any(f, pool, rc, **kw)
                     evaluated.append((f, pool, ev))
                     checked += 1
                     item = {"fixture": f, "eval": ev, "day_index": i}
@@ -181,6 +185,27 @@ def main():
             fh.write(itss.render(itss_q, tz))
         notify.send(itss.telegram(itss_q, tz, page_url()), log)
     return 0
+
+
+def cup_tables(api, f, cup_hist, cache, log):
+    """Cup tie: each team's own league table and league id (bigger league = lower id, a heuristic)."""
+    from collections import Counter
+    tables, team_league = {}, {}
+    for tid in (f["home_id"], f["away_id"]):
+        games = [g for g in cup_hist.get(tid, []) if g["season"] == f["season"]] or cup_hist.get(tid, [])
+        if not games:
+            continue
+        lid, season = Counter((g["league_id"], g["season"]) for g in games).most_common(1)[0][0]
+        team_league[tid] = lid
+        if (lid, season) not in cache and api.left() > 60:
+            try:
+                cache[(lid, season)] = fetch_standings(api, lid, season)
+            except ApiError as ex:
+                log(f"Standings {lid} failed: {ex}")
+                cache[(lid, season)] = {}
+        if tid in cache.get((lid, season), {}):
+            tables[tid] = cache[(lid, season)][tid]
+    return {"tables": tables, "team_league": team_league}
 
 
 def page_url():

@@ -1,7 +1,9 @@
 """Pre-match odds for a pick (1 call per pick). Prefers Betway, else the first bookmaker quoting the bet."""
 from .api import ApiError
 
-WANT = {"1": ("Match Winner", "Home"), "2": ("Match Winner", "Away"), "1X": ("Double Chance", "Home/Draw"), "X2": ("Double Chance", "Draw/Away")}
+WANT = {"1": ("Match Winner", "Home"), "2": ("Match Winner", "Away"),
+        "H0.5": ("Home Team Score a Goal", "Yes"), "A0.5": ("Away Team Score a Goal", "Yes"),
+        "H1.5": ("Total - Home", "Over 1.5"), "A1.5": ("Total - Away", "Over 1.5"), "1X": ("Double Chance", "Home/Draw"), "X2": ("Double Chance", "Draw/Away")}
 
 
 def pick_odds(api, fixture_id, verdict, prefer="betway"):

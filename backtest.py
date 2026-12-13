@@ -20,7 +20,10 @@ def res(hg, ag):
     return "H" if hg > ag else "A" if ag > hg else "D"
 
 
-def hit(bet, r):
+def hit(bet, r, score=None):
+    if bet in ("H0.5", "H1.5", "A0.5", "A1.5"):
+        hg, ag = score
+        return (hg if bet[0] == "H" else ag) > float(bet[1:])
     return {"1": r == "H", "1X": r in "HD", "X2": r in "AD", "2": r == "A"}[bet]
 
 
@@ -360,9 +363,9 @@ def v2_compare(M, R):
         for m in M:
             ev = fn(m)
             if ev["verdict"]:
-                picks.append((m["f"]["id"], m["day"], ev["verdict"], hit(ev["verdict"], m["r"]), ev.get("ppg_gap")))
+                picks.append((m["f"]["id"], m["day"], ev["verdict"], hit(ev["verdict"], m["r"], (m["f"]["hg"], m["f"]["ag"])), ev.get("ppg_gap")))
         by = {}
-        for v in ("1", "2", "1X", "X2"):
+        for v in ("1", "2", "1X", "X2", "H0.5", "A0.5"):
             by[v] = rate([p[3] for p in picks if p[2] == v])
         days = sorted({m["day"] for m in M})
         out[name] = {"all": rate([p[3] for p in picks]), "by": by,

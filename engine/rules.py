@@ -206,7 +206,7 @@ def _cut_reason(H, A):
 
 
 def rank_key(item):
-    order = {"1": 0, "2": 1, "1X": 2, "X2": 3}
+    order = {"1": 0, "2": 1, "H1.5": 2, "A1.5": 2, "1X": 3, "X2": 4, "H0.5": 5, "A0.5": 5}
     ev = item["eval"]
     backed = ev[ev["backed"]]
     return (order[ev["verdict"]], -backed["score"], -backed["gate"]["goals"], item["fixture"]["date"])
@@ -304,11 +304,12 @@ def evaluate_v2(fixture, games, cfg, tables=None, team_league=None):
     verdict, backed, reason = None, None, ""
     if H["eligible"] and A["eligible"]:
         reason = "Conflict: both sides pass"
-    elif H["eligible"]:
-        straight = H["fails"] == 0 and gap is not None and gap >= cfg.get("straight_win_min_ppg_gap", 1.0)
-        backed, verdict = "home", "1" if straight else "1X"
-    elif A["eligible"] and A["fails"] == 0:
-        backed, verdict = "away", "X2"
+    elif H["eligible"] or A["eligible"]:
+        backed = "home" if H["eligible"] else "away"
+        verdict = bet_type_v2(backed, side[backed]["fails"], side[backed]["gate"]["goals"] or 0, cfg)
+        if not verdict:
+            reason = "Away with 1 failure and under 2.4 goals a game (cut by the backtest)"
+            backed = None
     else:
         best = min((H, A), key=lambda s: (not s["eligible"], s["fails"]))
         who = "Away" if best is A else "Home"
@@ -329,3 +330,25 @@ def evaluate_v2(fixture, games, cfg, tables=None, team_league=None):
 
 def evaluate_any(fixture, games, cfg, **kw):
     return evaluate_v2(fixture, games, cfg, **kw) if cfg.get("ruleset") == "v2" else evaluate(fixture, games, cfg)
+
+
+def bet_type_v2(side, fails, avg, cfg):
+    """Bet type from the 28-day backtest (Dec 2026): failures x venue x scoring average.
+    H/A = home/away team; 0.5 / 1.5 = team total goals over."""
+    hi, mid = cfg.get("v2_avg_high", 2.4), cfg.get("v2_avg_mid", 1.8)
+    t = "H" if side == "home" else "A"
+    if fails == 0:
+        if side == "home":
+            return "1" if avg >= mid else "1X"
+        if avg > hi:
+            return "2"
+        return "X2" if avg >= mid else "A0.5"
+    # one failure
+    if side == "home":
+        return "H0.5" if avg >= mid else "1X"
+    return "A0.5" if avg > hi else None
+
+
+def over15_alternative(verdict, side_eval, cfg):
+    """Teams averaging over 2.4 with no failures: team over 1.5 is logged as an alternative bet."""
+    return side_eval["fails"] == 0 and (side_eval["gate"]["goals"] or 0) > cfg.get("v2_avg_high", 2.4)

@@ -123,6 +123,16 @@ def fetch_league_seasons(api, league_id, season):
     return games
 
 
+def fetch_standings(api, league_id, season):
+    """{team_id: {"pos","n","pts"}} from the official table (used for cup ties)."""
+    out = {}
+    for item in api.get("/standings", league=league_id, season=season):
+        for group in item.get("league", {}).get("standings", []):
+            for row in group:
+                out[row["team"]["id"]] = {"pos": row["rank"], "n": len(group), "pts": row["points"]}
+    return out
+
+
 def fetch_team_season(api, team_id, season):
     return [norm(x) for x in api.get("/fixtures", team=team_id, season=season)]
 

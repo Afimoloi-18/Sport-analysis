@@ -51,6 +51,9 @@ def won(verdict, hg, ag):
         return ag >= hg
     if verdict == "2":
         return ag > hg
+    if verdict in ("H0.5", "H1.5", "A0.5", "A1.5"):
+        goals = hg if verdict[0] == "H" else ag
+        return goals > float(verdict[1:])
     return False
 
 
