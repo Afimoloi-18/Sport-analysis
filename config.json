@@ -16,7 +16,8 @@
     "straight_win_min_ppg_gap": 1.0,
     "away_max_conceded5": 5,
     "mismatch_ppg_gap": 1.5,
-    "mismatch_min_games": 5
+    "mismatch_min_games": 5,
+    "poisson_shrink": 20
   },
   "exclude_league_name_patterns": [
     "\\bu-?1[5-9]\\b",
@@ -94,6 +95,6 @@
   "min_odds": 1.2,
   "monday_span_days": 5,
   "include_cups": true,
-  "itss_enabled": false,
+  "itss_enabled": true,
   "itss_min_ev": 0.05
 }
