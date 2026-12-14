@@ -127,8 +127,8 @@ date,fixture_id,kickoff,country,league,team,side,opponent,xg_for,xg_against,p_sc
 2026-12-13,1607742,2026-12-13T14:00:00+00:00,England,FA WSL,Liverpool W,away,Birmingham City W,1.606,1.394,0.7993,1.06,-0.1527,0.7414,1.18,-0.1251,0.5101,1.62,-0.1736,dc,-0.1251,no,,2-4,4,no,won,won,won,settled
 2026-12-13,1607746,2026-12-13T14:00:00+00:00,England,FA WSL,West Ham W,home,Aston Villa W,1.567,1.35,0.7913,1.15,-0.09,0.6762,1.32,-0.1074,0.4245,2.05,-0.1298,score,-0.09,no,,2-1,2,no,won,won,won,settled
 2026-12-13,1607746,2026-12-13T14:00:00+00:00,England,FA WSL,Aston Villa W,away,West Ham W,1.35,1.567,0.7408,1.27,-0.0592,0.5755,1.64,-0.0562,0.3238,3.1,0.0038,dc,-0.0562,no,,2-1,1,no,won,lost,lost,settled
-2026-12-13,1628078,2026-12-13T14:00:00+00:00,Iraq,Iraqi League,Erbil,home,Naft,1.045,0.944,0.6483,1.19,-0.2285,0.6852,1.2,-0.1778,0.3487,1.87,-0.3479,dc,-0.1778,no,,,,,,,,pending
-2026-12-13,1628078,2026-12-13T14:00:00+00:00,Iraq,Iraqi League,Naft,away,Erbil,0.944,1.045,0.6109,1.49,-0.0898,0.6513,1.74,0.1333,0.3148,3.9,0.2277,dc,0.1333,yes,,,,,,,,pending
+2026-12-13,1628078,2026-12-13T14:00:00+00:00,Iraq,Iraqi League,Erbil,home,Naft,1.045,0.944,0.6483,1.19,-0.2285,0.6852,1.2,-0.1778,0.3487,1.87,-0.3479,dc,-0.1778,no,,2-0,2,yes,won,won,won,settled
+2026-12-13,1628078,2026-12-13T14:00:00+00:00,Iraq,Iraqi League,Naft,away,Erbil,0.944,1.045,0.6109,1.49,-0.0898,0.6513,1.74,0.1333,0.3148,3.9,0.2277,dc,0.1333,yes,,2-0,0,yes,lost,lost,lost,settled
 2026-12-13,1628631,2026-12-13T14:00:00+00:00,Nigeria,NPFL,Doma United,home,Kwara United,1.653,0.68,0.8085,1.13,-0.0864,0.8583,1.1,-0.0559,0.6345,1.52,-0.0356,win,-0.0356,no,,1-1,1,no,won,won,lost,settled
 2026-12-13,1628631,2026-12-13T14:00:00+00:00,Nigeria,NPFL,Kwara United,away,Doma United,0.68,1.653,0.4934,1.85,-0.0872,0.3655,2.2,-0.1959,0.1417,6.22,-0.1186,,,no,,1-1,1,no,won,won,lost,settled
 2026-12-13,1635126,2026-12-13T14:00:00+00:00,Bosnia,Premijer Liga,Zeljeznicar Sarajevo,home,Radnik Bijeljina,1.363,1.215,0.7441,1.4,0.0417,0.6178,1.55,-0.0424,0.3616,3.03,0.0956,score,0.0417,no,,1-0,1,no,won,won,won,settled
@@ -203,201 +203,601 @@ date,fixture_id,kickoff,country,league,team,side,opponent,xg_for,xg_against,p_sc
 2026-12-13,1649642,2026-12-13T15:00:00+00:00,Jordan,League,Al Faisaly,away,Doqarah,1.426,0.895,0.7597,1.05,-0.2023,0.8451,1.07,-0.0957,0.5888,1.4,-0.1757,dc,-0.0957,no,,0-3,3,yes,won,won,won,settled
 2026-12-13,1654600,2026-12-13T15:10:00+00:00,Oman,Professional League,Al Seeb,home,Dhofar,1.555,0.721,0.7888,1.06,-0.1639,0.9051,1.08,-0.0225,0.6811,1.4,-0.0465,dc,-0.0225,no,,1-2,1,no,won,lost,lost,settled
 2026-12-13,1654600,2026-12-13T15:10:00+00:00,Oman,Professional League,Dhofar,away,Al Seeb,0.721,1.555,0.5137,1.82,-0.0651,0.3189,2.6,-0.1709,0.0949,6.87,-0.348,score,-0.0651,no,,1-2,2,no,won,won,won,settled
-2026-12-13,1570063,2026-12-13T15:15:00+00:00,Spain,Segunda División,Granada CF,home,Girona,1.342,1.268,0.7387,1.35,-0.0028,0.6067,1.54,-0.0657,0.3415,2.98,0.0177,score,-0.0028,no,,,,,,,,pending
-2026-12-13,1570063,2026-12-13T15:15:00+00:00,Spain,Segunda División,Girona,away,Granada CF,1.268,1.342,0.7186,1.27,-0.0874,0.6585,1.36,-0.1044,0.3933,2.35,-0.0757,score,-0.0874,no,,,,,,,,pending
-2026-12-13,1570485,2026-12-13T15:15:00+00:00,Spain,La Liga,Deportivo La Coruna,home,Athletic Club,1.469,1.353,0.7698,1.35,0.0392,0.6097,1.71,0.0426,0.3592,3.48,0.25,dc,0.0426,no,,,,,,,,pending
-2026-12-13,1570485,2026-12-13T15:15:00+00:00,Spain,La Liga,Athletic Club,away,Deportivo La Coruna,1.353,1.469,0.7415,1.19,-0.1176,0.6408,1.31,-0.1606,0.3903,2.14,-0.1648,score,-0.1176,no,,,,,,,,pending
-2026-12-13,1555101,2026-12-13T15:30:00+00:00,Switzerland,Challenge League,Yverdon Sport,home,Rapperswil,2.217,1.295,0.8911,1.02,-0.0911,0.8411,1.14,-0.0411,0.6717,1.53,0.0277,win,0.0277,no,,,,,,,,pending
-2026-12-13,1555101,2026-12-13T15:30:00+00:00,Switzerland,Challenge League,Rapperswil,away,Yverdon Sport,1.295,2.217,0.7261,1.33,-0.0343,0.3283,2.25,-0.2613,0.1589,4.75,-0.2452,score,-0.0343,no,,,,,,,,pending
-2026-12-13,1555443,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Lugano,home,FC Thun,2.955,1.432,0.9479,1.06,0.0048,0.9191,1.17,0.0753,0.8196,1.55,0.2704,dc,0.0753,yes,,,,,,,,pending
-2026-12-13,1555443,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Thun,away,FC Lugano,1.432,2.955,0.7612,1.25,-0.0485,0.1804,2.38,-0.5706,0.0809,4.75,-0.6157,score,-0.0485,no,,,,,,,,pending
-2026-12-13,1555445,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Sion,home,FC Basel 1893,2.274,1.25,0.8971,1.05,-0.058,0.8692,1.17,0.017,0.707,1.6,0.1312,win,0.1312,yes,,,,,,,,pending
-2026-12-13,1555445,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Basel 1893,away,FC Sion,1.25,2.274,0.7135,1.31,-0.0653,0.293,2.25,-0.3407,0.1308,4.54,-0.4062,score,-0.0653,no,,,,,,,,pending
-2026-12-13,1575565,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Casa Pia,home,Nacional,1.172,1.119,0.6903,1.25,-0.1371,0.6337,1.29,-0.1825,0.326,2.12,-0.3089,score,-0.1371,no,,,,,,,,pending
-2026-12-13,1575565,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Nacional,away,Casa Pia,1.119,1.172,0.6734,1.42,-0.0438,0.674,1.67,0.1256,0.3663,3.4,0.2454,dc,0.1256,yes,,,,,,,,pending
-2026-12-13,1575570,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Moreirense,home,Famalicao,1.266,1.409,0.718,1.37,-0.0163,0.5401,1.49,-0.1953,0.286,2.88,-0.1763,score,-0.0163,no,,,,,,,,pending
-2026-12-13,1575570,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Famalicao,away,Moreirense,1.409,1.266,0.7556,1.33,0.0049,0.714,1.38,-0.0147,0.4599,2.59,0.1911,score,0.0049,no,,,,,,,,pending
-2026-12-13,1584106,2026-12-13T15:30:00+00:00,Germany,3. Liga,FC Ingolstadt 04,home,Fortuna Köln,1.73,1.189,0.8227,1.13,-0.0703,0.7857,1.31,0.0293,0.5453,2.09,0.1397,win,0.1397,yes,,,,,,,,pending
-2026-12-13,1584106,2026-12-13T15:30:00+00:00,Germany,3. Liga,Fortuna Köln,away,FC Ingolstadt 04,1.189,1.73,0.6955,1.26,-0.1237,0.4547,1.65,-0.2497,0.2143,3.0,-0.3571,score,-0.1237,no,,,,,,,,pending
-2026-12-13,1619784,2026-12-13T15:30:00+00:00,Gibraltar,Premier Division,St Joseph S Fc,home,Lincoln Red Imps FC,1.535,1.387,0.7845,,,0.6725,1.5,0.0088,0.3746,2.43,-0.0897,dc,0.0088,no,,,,,,,,pending
-2026-12-13,1619784,2026-12-13T15:30:00+00:00,Gibraltar,Premier Division,Lincoln Red Imps FC,away,St Joseph S Fc,1.387,1.535,0.7502,,,0.6254,1.4,-0.1244,0.3275,2.19,-0.2828,dc,-0.1244,no,,,,,,,,pending
-2026-12-13,1629768,2026-12-13T15:30:00+00:00,Malta,Challenge League,Melita,home,Vittoriosa Stars,1.329,1.226,0.7353,1.07,-0.2132,0.6934,1.12,-0.2234,0.4032,1.55,-0.375,score,-0.2132,no,,,,,,,,pending
-2026-12-13,1629768,2026-12-13T15:30:00+00:00,Malta,Challenge League,Vittoriosa Stars,away,Melita,1.226,1.329,0.7065,1.51,0.0668,0.5968,2.17,0.2951,0.3066,5.0,0.533,score,0.0668,yes,,,,,,,,pending
-2026-12-13,1643081,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Al-Dhafra,home,Al Nasr,1.131,1.744,0.6773,1.35,-0.0856,0.3745,2.33,-0.1274,0.1636,4.9,-0.1984,score,-0.0856,no,,,,,,,,pending
-2026-12-13,1643081,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Al Nasr,away,Al-Dhafra,1.744,1.131,0.8252,1.02,-0.1583,0.8364,1.16,-0.0298,0.6255,1.51,-0.0555,dc,-0.0298,no,,,,,,,,pending
-2026-12-13,1643082,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Dubai United,home,Al-Jazira,1.396,1.932,0.7524,1.54,0.1587,0.4022,2.83,0.1382,0.2081,6.6,0.3735,score,0.1587,yes,,,,,,,,pending
-2026-12-13,1643082,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Al-Jazira,away,Dubai United,1.932,1.396,0.8551,1.01,-0.1363,0.7919,1.08,-0.1447,0.5978,1.34,-0.1989,score,-0.1363,no,,,,,,,,pending
-2026-12-13,1648548,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,ASFB,home,Sporting Cascades,1.16,1.171,0.6865,1.34,-0.0801,0.5919,1.33,-0.2128,0.3313,2.5,-0.1718,score,-0.0801,no,,,,,,,,pending
-2026-12-13,1648548,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Sporting Cascades,away,ASFB,1.171,1.16,0.6899,1.41,-0.0272,0.6687,1.43,-0.0438,0.4081,2.83,0.1549,score,-0.0272,no,,,,,,,,pending
-2026-12-13,1648552,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Réal du Faso,home,Douanes,0.987,0.799,0.6273,1.42,-0.1092,0.7297,1.36,-0.0076,0.3951,2.63,0.0391,dc,-0.0076,no,,,,,,,,pending
-2026-12-13,1648552,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Douanes,away,Réal du Faso,0.799,0.987,0.5502,1.44,-0.2077,0.6049,1.4,-0.1531,0.2703,2.77,-0.2513,dc,-0.1531,no,,,,,,,,pending
+2026-12-13,1570063,2026-12-13T15:15:00+00:00,Spain,Segunda División,Granada CF,home,Girona,1.342,1.268,0.7387,1.35,-0.0028,0.6067,1.54,-0.0657,0.3415,2.98,0.0177,score,-0.0028,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1570063,2026-12-13T15:15:00+00:00,Spain,Segunda División,Girona,away,Granada CF,1.268,1.342,0.7186,1.27,-0.0874,0.6585,1.36,-0.1044,0.3933,2.35,-0.0757,score,-0.0874,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1570485,2026-12-13T15:15:00+00:00,Spain,La Liga,Deportivo La Coruna,home,Athletic Club,1.469,1.353,0.7698,1.35,0.0392,0.6097,1.71,0.0426,0.3592,3.48,0.25,dc,0.0426,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1570485,2026-12-13T15:15:00+00:00,Spain,La Liga,Athletic Club,away,Deportivo La Coruna,1.353,1.469,0.7415,1.19,-0.1176,0.6408,1.31,-0.1606,0.3903,2.14,-0.1648,score,-0.1176,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1555101,2026-12-13T15:30:00+00:00,Switzerland,Challenge League,Yverdon Sport,home,Rapperswil,2.217,1.295,0.8911,1.02,-0.0911,0.8411,1.14,-0.0411,0.6717,1.53,0.0277,win,0.0277,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1555101,2026-12-13T15:30:00+00:00,Switzerland,Challenge League,Rapperswil,away,Yverdon Sport,1.295,2.217,0.7261,1.33,-0.0343,0.3283,2.25,-0.2613,0.1589,4.75,-0.2452,score,-0.0343,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1555443,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Lugano,home,FC Thun,2.955,1.432,0.9479,1.06,0.0048,0.9191,1.17,0.0753,0.8196,1.55,0.2704,dc,0.0753,yes,,2-1,2,no,won,won,won,settled
+2026-12-13,1555443,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Thun,away,FC Lugano,1.432,2.955,0.7612,1.25,-0.0485,0.1804,2.38,-0.5706,0.0809,4.75,-0.6157,score,-0.0485,no,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1555445,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Sion,home,FC Basel 1893,2.274,1.25,0.8971,1.05,-0.058,0.8692,1.17,0.017,0.707,1.6,0.1312,win,0.1312,yes,,3-2,3,no,won,won,won,settled
+2026-12-13,1555445,2026-12-13T15:30:00+00:00,Switzerland,Super League,FC Basel 1893,away,FC Sion,1.25,2.274,0.7135,1.31,-0.0653,0.293,2.25,-0.3407,0.1308,4.54,-0.4062,score,-0.0653,no,,3-2,2,no,won,lost,lost,settled
+2026-12-13,1575565,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Casa Pia,home,Nacional,1.172,1.119,0.6903,1.25,-0.1371,0.6337,1.29,-0.1825,0.326,2.12,-0.3089,score,-0.1371,no,,0-1,0,no,lost,lost,lost,settled
+2026-12-13,1575565,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Nacional,away,Casa Pia,1.119,1.172,0.6734,1.42,-0.0438,0.674,1.67,0.1256,0.3663,3.4,0.2454,dc,0.1256,yes,,0-1,1,no,won,won,won,settled
+2026-12-13,1575570,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Moreirense,home,Famalicao,1.266,1.409,0.718,1.37,-0.0163,0.5401,1.49,-0.1953,0.286,2.88,-0.1763,score,-0.0163,no,,2-2,2,no,won,won,lost,settled
+2026-12-13,1575570,2026-12-13T15:30:00+00:00,Portugal,Primeira Liga,Famalicao,away,Moreirense,1.409,1.266,0.7556,1.33,0.0049,0.714,1.38,-0.0147,0.4599,2.59,0.1911,score,0.0049,no,,2-2,2,no,won,won,lost,settled
+2026-12-13,1584106,2026-12-13T15:30:00+00:00,Germany,3. Liga,FC Ingolstadt 04,home,Fortuna Köln,1.73,1.189,0.8227,1.13,-0.0703,0.7857,1.31,0.0293,0.5453,2.09,0.1397,win,0.1397,yes,,2-0,2,no,won,won,won,settled
+2026-12-13,1584106,2026-12-13T15:30:00+00:00,Germany,3. Liga,Fortuna Köln,away,FC Ingolstadt 04,1.189,1.73,0.6955,1.26,-0.1237,0.4547,1.65,-0.2497,0.2143,3.0,-0.3571,score,-0.1237,no,,2-0,0,no,lost,lost,lost,settled
+2026-12-13,1619784,2026-12-13T15:30:00+00:00,Gibraltar,Premier Division,St Joseph S Fc,home,Lincoln Red Imps FC,1.535,1.387,0.7845,,,0.6725,1.5,0.0088,0.3746,2.43,-0.0897,dc,0.0088,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1619784,2026-12-13T15:30:00+00:00,Gibraltar,Premier Division,Lincoln Red Imps FC,away,St Joseph S Fc,1.387,1.535,0.7502,,,0.6254,1.4,-0.1244,0.3275,2.19,-0.2828,dc,-0.1244,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1629768,2026-12-13T15:30:00+00:00,Malta,Challenge League,Melita,home,Vittoriosa Stars,1.329,1.226,0.7353,1.07,-0.2132,0.6934,1.12,-0.2234,0.4032,1.55,-0.375,score,-0.2132,no,,2-1,2,no,won,won,won,settled
+2026-12-13,1629768,2026-12-13T15:30:00+00:00,Malta,Challenge League,Vittoriosa Stars,away,Melita,1.226,1.329,0.7065,1.51,0.0668,0.5968,2.17,0.2951,0.3066,5.0,0.533,score,0.0668,yes,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1643081,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Al-Dhafra,home,Al Nasr,1.131,1.744,0.6773,1.35,-0.0856,0.3745,2.33,-0.1274,0.1636,4.9,-0.1984,score,-0.0856,no,,1-0,1,no,won,won,won,settled
+2026-12-13,1643081,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Al Nasr,away,Al-Dhafra,1.744,1.131,0.8252,1.02,-0.1583,0.8364,1.16,-0.0298,0.6255,1.51,-0.0555,dc,-0.0298,no,,1-0,0,no,lost,lost,lost,settled
+2026-12-13,1643082,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Dubai United,home,Al-Jazira,1.396,1.932,0.7524,1.54,0.1587,0.4022,2.83,0.1382,0.2081,6.6,0.3735,score,0.1587,yes,,0-1,0,no,lost,lost,lost,settled
+2026-12-13,1643082,2026-12-13T15:30:00+00:00,United-Arab-Emirates,Pro League,Al-Jazira,away,Dubai United,1.932,1.396,0.8551,1.01,-0.1363,0.7919,1.08,-0.1447,0.5978,1.34,-0.1989,score,-0.1363,no,,0-1,1,no,won,won,won,settled
+2026-12-13,1648548,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,ASFB,home,Sporting Cascades,1.16,1.171,0.6865,1.34,-0.0801,0.5919,1.33,-0.2128,0.3313,2.5,-0.1718,score,-0.0801,no,,0-3,0,no,lost,lost,lost,settled
+2026-12-13,1648548,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Sporting Cascades,away,ASFB,1.171,1.16,0.6899,1.41,-0.0272,0.6687,1.43,-0.0438,0.4081,2.83,0.1549,score,-0.0272,no,,0-3,3,no,won,won,won,settled
+2026-12-13,1648552,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Réal du Faso,home,Douanes,0.987,0.799,0.6273,1.42,-0.1092,0.7297,1.36,-0.0076,0.3951,2.63,0.0391,dc,-0.0076,no,,0-2,0,no,lost,lost,lost,settled
+2026-12-13,1648552,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Douanes,away,Réal du Faso,0.799,0.987,0.5502,1.44,-0.2077,0.6049,1.4,-0.1531,0.2703,2.77,-0.2513,dc,-0.1531,no,,0-2,2,no,won,won,won,settled
 2026-12-13,1648553,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Vitesse,home,Rahimo,1.025,1.073,0.6412,,,0.6072,1.57,-0.0467,0.3124,3.3,0.0309,dc,-0.0467,no,,,,,,,,pending
 2026-12-13,1648553,2026-12-13T15:30:00+00:00,Burkina-Faso,Ligue 1,Rahimo,away,Vitesse,1.073,1.025,0.658,,,0.6876,1.26,-0.1336,0.3928,2.21,-0.1319,dc,-0.1336,no,,,,,,,,pending
-2026-12-13,1649304,2026-12-13T15:30:00+00:00,Libya,Premier League,Assabah SC,home,Alittihad Misurata,1.115,0.92,0.6721,,,0.7114,1.72,0.2236,0.3905,3.29,0.2847,,,no,,,,,,,,pending
-2026-12-13,1649304,2026-12-13T15:30:00+00:00,Libya,Premier League,Alittihad Misurata,away,Assabah SC,0.92,1.115,0.6015,,,0.6095,1.23,-0.2503,0.2886,1.87,-0.4603,dc,-0.2503,no,,,,,,,,pending
-2026-12-13,1655353,2026-12-13T15:30:00+00:00,Ivory-Coast,Ligue 1,Stella,home,Stade d'Abidjan,0.926,1.043,0.6039,1.36,-0.1787,0.6168,1.35,-0.1673,0.3038,2.48,-0.2466,dc,-0.1673,no,,,,,,,,pending
-2026-12-13,1655353,2026-12-13T15:30:00+00:00,Ivory-Coast,Ligue 1,Stade d'Abidjan,away,Stella,1.043,0.926,0.6476,1.39,-0.0998,0.6962,1.44,0.0025,0.3832,2.69,0.0308,dc,0.0025,no,,,,,,,,pending
-2026-12-13,1552253,2026-12-13T15:45:00+00:00,Netherlands,Eredivisie,AZ Alkmaar,home,NEC Nijmegen,1.936,1.301,0.8557,1.06,-0.093,0.7897,1.18,-0.0682,0.5772,1.62,-0.0649,win,-0.0649,no,,,,,,,,pending
-2026-12-13,1552253,2026-12-13T15:45:00+00:00,Netherlands,Eredivisie,NEC Nijmegen,away,AZ Alkmaar,1.301,1.936,0.7277,1.31,-0.0467,0.4228,2.21,-0.0656,0.2103,4.6,-0.0326,score,-0.0467,no,,,,,,,,pending
-2026-12-13,1565332,2026-12-13T15:45:00+00:00,Romania,Liga I,FC Voluntari,home,Dinamo Bucuresti,1.2,1.711,0.6988,1.49,0.0412,0.3562,2.25,-0.1986,0.1627,5.8,-0.0563,score,0.0412,no,,,,,,,,pending
-2026-12-13,1565332,2026-12-13T15:45:00+00:00,Romania,Liga I,Dinamo Bucuresti,away,FC Voluntari,1.711,1.2,0.8193,1.07,-0.1233,0.8373,1.15,-0.0371,0.6438,1.56,0.0043,win,0.0043,no,,,,,,,,pending
-2026-12-13,1494828,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Bodo/Glimt,home,Sarpsborg 08 FF,2.529,0.993,0.9203,,,0.937,1.02,-0.0443,0.8214,1.1,-0.0965,dc,-0.0443,no,,,,,,,,pending
-2026-12-13,1494828,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Sarpsborg 08 FF,away,Bodo/Glimt,0.993,2.529,0.6295,1.62,0.0198,0.1786,6.88,0.2288,0.063,17.52,0.1038,score,0.0198,no,,,,,,,,pending
-2026-12-13,1494829,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Brann,home,Aalesund,2.483,1.646,0.9165,1.03,-0.056,0.7736,1.17,-0.0949,0.6043,1.47,-0.1117,score,-0.056,no,1X,,,,,,,pending
-2026-12-13,1494829,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Aalesund,away,Brann,1.646,2.483,0.8072,1.19,-0.0394,0.3957,2.55,0.009,0.2264,5.0,0.132,score,-0.0394,no,,,,,,,,pending
-2026-12-13,1494830,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Fredrikstad,home,Molde,1.916,1.897,0.8528,1.11,-0.0534,0.5396,1.71,-0.0773,0.3377,2.82,-0.0477,score,-0.0534,no,,,,,,,,pending
-2026-12-13,1494830,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Molde,away,Fredrikstad,1.897,1.916,0.85,1.06,-0.099,0.6623,1.4,-0.0728,0.4604,2.1,-0.0332,dc,-0.0728,no,,,,,,,,pending
-2026-12-13,1494831,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Lillestrom,home,Tromso,1.772,1.518,0.83,1.22,0.0126,0.6395,1.62,0.036,0.4086,2.95,0.2054,dc,0.036,no,,,,,,,,pending
-2026-12-13,1494831,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Tromso,away,Lillestrom,1.518,1.772,0.7809,1.15,-0.102,0.5914,1.37,-0.1898,0.3605,2.2,-0.2069,score,-0.102,no,,,,,,,,pending
-2026-12-13,1494832,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Rosenborg,home,KFUM Oslo,2.743,1.12,0.9356,1.02,-0.0457,0.9349,1.03,-0.0371,0.8325,1.14,-0.051,dc,-0.0371,no,,,,,,,,pending
-2026-12-13,1494832,2026-12-13T16:00:00+00:00,Norway,Eliteserien,KFUM Oslo,away,Rosenborg,1.12,2.743,0.6737,1.67,0.1251,0.1675,5.5,-0.0787,0.0651,14.0,-0.0886,score,0.1251,yes,,,,,,,,pending
-2026-12-13,1494833,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Sandefjord,home,Valerenga,2.118,1.623,0.8797,1.06,-0.0675,0.6957,1.21,-0.1582,0.4948,1.65,-0.1836,score,-0.0675,no,,,,,,,,pending
-2026-12-13,1494833,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Valerenga,away,Sandefjord,1.623,2.118,0.8027,1.19,-0.0448,0.5052,2.21,0.1165,0.3043,4.19,0.275,dc,0.1165,yes,,,,,,,,pending
-2026-12-13,1494834,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Start,home,Kristiansund BK,1.778,1.509,0.831,1.27,0.0554,0.6426,2.05,0.3173,0.409,3.8,0.5542,score,0.0554,yes,,,,,,,,pending
-2026-12-13,1494834,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Kristiansund BK,away,Start,1.509,1.778,0.7789,1.07,-0.1666,0.591,1.23,-0.2731,0.3574,1.75,-0.3746,score,-0.1666,no,,,,,,,,pending
-2026-12-13,1494835,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Viking,home,Ham-Kam,2.953,1.137,0.9478,1.02,-0.0332,0.9484,1.03,-0.0231,0.8647,1.14,-0.0142,win,-0.0142,no,1X,,,,,,,pending
-2026-12-13,1494835,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Ham-Kam,away,Viking,1.137,2.953,0.6792,1.61,0.0935,0.1353,5.5,-0.2559,0.0516,13.0,-0.3292,score,0.0935,yes,,,,,,,,pending
-2026-12-13,1558305,2026-12-13T16:00:00+00:00,Poland,I Liga,ŁKS Łódź,home,Pogoń Siedlce,1.445,0.886,0.7643,1.07,-0.1822,0.825,1.14,-0.0595,0.5451,1.55,-0.1551,dc,-0.0595,no,,,,,,,,pending
-2026-12-13,1558305,2026-12-13T16:00:00+00:00,Poland,I Liga,Pogoń Siedlce,away,ŁKS Łódź,0.886,1.445,0.5877,1.5,-0.1184,0.4549,2.27,0.0326,0.175,5.0,-0.125,score,-0.1184,no,,,,,,,,pending
-2026-12-13,1561986,2026-12-13T16:00:00+00:00,Austria,Bundesliga,Lask Linz,home,Austria Vienna,2.196,0.986,0.8888,1.04,-0.0756,0.9127,1.09,-0.0052,0.7689,1.36,0.0457,win,0.0457,no,1X,,,,,,,pending
-2026-12-13,1561986,2026-12-13T16:00:00+00:00,Austria,Bundesliga,Austria Vienna,away,Lask Linz,0.986,2.196,0.6269,1.52,-0.0471,0.2311,2.95,-0.3183,0.0873,7.0,-0.3889,score,-0.0471,no,,,,,,,,pending
-2026-12-13,1584497,2026-12-13T16:00:00+00:00,Turkey,Süper Lig,Fenerbahçe,home,Trabzonspor,1.737,1.342,0.824,1.06,-0.1266,0.6975,1.22,-0.1491,0.4647,1.7,-0.21,score,-0.1266,no,,,,,,,,pending
-2026-12-13,1584497,2026-12-13T16:00:00+00:00,Turkey,Süper Lig,Trabzonspor,away,Fenerbahçe,1.342,1.737,0.7387,1.27,-0.0619,0.5353,2.1,0.1241,0.3025,4.15,0.2554,dc,0.1241,yes,,,,,,,,pending
-2026-12-13,1585865,2026-12-13T16:00:00+00:00,Turkey,1. Lig,Sarıyer,home,Bursaspor,1.18,1.47,0.6927,1.49,0.0321,0.4568,2.42,0.1055,0.2084,5.5,0.1462,score,0.0321,no,,,,,,,,pending
-2026-12-13,1585865,2026-12-13T16:00:00+00:00,Turkey,1. Lig,Bursaspor,away,Sarıyer,1.47,1.18,0.7701,1.04,-0.1991,0.7916,1.11,-0.1213,0.5432,1.45,-0.2124,dc,-0.1213,no,,,,,,,,pending
-2026-12-13,1600851,2026-12-13T16:00:00+00:00,Tanzania,Ligi kuu Bara,Geita Gold,home,JKT Tanzania,1.653,0.995,0.8085,1.37,0.1076,0.7904,1.44,0.1382,0.5693,2.75,0.5656,dc,0.1382,yes,,,,,,,,pending
-2026-12-13,1600851,2026-12-13T16:00:00+00:00,Tanzania,Ligi kuu Bara,JKT Tanzania,away,Geita Gold,0.995,1.653,0.6303,1.31,-0.1743,0.4307,1.36,-0.4142,0.2096,2.45,-0.4865,score,-0.1743,no,,,,,,,,pending
-2026-12-13,1648215,2026-12-13T16:00:00+00:00,Bulgaria,Cup,Lokomotiv G. Oryahovitsa,home,Botev Plovdiv,1.388,1.405,0.7504,1.62,0.2156,0.5677,2.4,0.3625,0.3211,6.0,0.9266,,,no,,,,,,,,pending
-2026-12-13,1648215,2026-12-13T16:00:00+00:00,Bulgaria,Cup,Botev Plovdiv,away,Lokomotiv G. Oryahovitsa,1.405,1.388,0.7546,1.06,-0.2001,0.6789,1.1,-0.2532,0.4323,1.48,-0.3602,score,-0.2001,no,,,,,,,,pending
-2026-12-13,1649397,2026-12-13T16:00:00+00:00,Libya,Premier League,Al Jadida,home,Al-Nasr,0.97,1.262,0.6209,,,0.4756,1.81,-0.1392,0.1997,4.27,-0.1473,,,no,,,,,,,,pending
-2026-12-13,1649397,2026-12-13T16:00:00+00:00,Libya,Premier League,Al-Nasr,away,Al Jadida,1.262,0.97,0.7169,,,0.8003,1.13,-0.0957,0.5244,1.77,-0.0718,win,-0.0718,no,,,,,,,,pending
-2026-12-13,1651271,2026-12-13T16:00:00+00:00,Bahrain,Premier League,Al Riffa,home,Muharraq,1.169,1.589,0.6893,1.19,-0.1797,0.445,1.3,-0.4215,0.207,2.25,-0.5343,score,-0.1797,no,,,,,,,,pending
-2026-12-13,1651271,2026-12-13T16:00:00+00:00,Bahrain,Premier League,Muharraq,away,Al Riffa,1.589,1.169,0.7959,1.28,0.0188,0.793,1.53,0.2133,0.555,2.9,0.6095,score,0.0188,no,,,,,,,,pending
-2026-12-13,1651272,2026-12-13T16:00:00+00:00,Bahrain,Premier League,East Riffa,home,Khalidiya,0.908,1.996,0.5967,1.76,0.0502,0.2116,3.0,-0.3652,0.0711,7.7,-0.4525,score,0.0502,yes,,,,,,,,pending
-2026-12-13,1651272,2026-12-13T16:00:00+00:00,Bahrain,Premier League,Khalidiya,away,East Riffa,1.996,0.908,0.8641,1.02,-0.1186,0.9289,1.06,-0.0154,0.7884,1.3,0.0249,win,0.0249,no,,,,,,,,pending
-2026-12-13,1651758,2026-12-13T16:00:00+00:00,Morocco,Botola Pro,Ittihad Tanger,home,Renaissance Berkane,0.944,1.041,0.6109,1.53,-0.0653,0.602,1.74,0.0475,0.2815,3.75,0.0556,dc,0.0475,no,,,,,,,,pending
-2026-12-13,1651758,2026-12-13T16:00:00+00:00,Morocco,Botola Pro,Renaissance Berkane,away,Ittihad Tanger,1.041,0.944,0.6469,1.22,-0.2108,0.7185,1.21,-0.1306,0.398,1.97,-0.2159,dc,-0.1306,no,,,,,,,,pending
-2026-12-13,1655327,2026-12-13T16:00:00+00:00,Mali,Première Division,Stade Malien Bamako,home,USFAS Bamako,1.463,0.89,0.7685,1.14,-0.1239,0.8355,1.12,-0.0642,0.6119,1.56,-0.0454,win,-0.0454,no,,,,,,,,pending
-2026-12-13,1655327,2026-12-13T16:00:00+00:00,Mali,Première Division,USFAS Bamako,away,Stade Malien Bamako,0.89,1.463,0.5893,1.84,0.0843,0.3881,2.14,-0.1695,0.1645,5.6,-0.0788,score,0.0843,yes,,,,,,,,pending
-2026-12-13,1552853,2026-12-13T16:15:00+00:00,France,Ligue 1,Rennes,home,Monaco,2.057,1.647,0.8722,1.16,0.0118,0.6821,1.4,-0.0451,0.4875,2.3,0.1212,score,0.0118,no,,,,,,,,pending
-2026-12-13,1552853,2026-12-13T16:15:00+00:00,France,Ligue 1,Monaco,away,Rennes,1.647,2.057,0.8074,1.22,-0.015,0.5125,1.58,-0.1903,0.3179,2.95,-0.0622,score,-0.015,no,,,,,,,,pending
-2026-12-13,1601653,2026-12-13T16:15:00+00:00,Italy,Serie B,Avellino,home,Empoli,1.746,0.851,0.8255,1.14,-0.0589,0.8726,1.17,0.0209,0.6643,1.71,0.136,win,0.136,yes,,,,,,,,pending
-2026-12-13,1601653,2026-12-13T16:15:00+00:00,Italy,Serie B,Empoli,away,Avellino,0.851,1.746,0.573,1.52,-0.129,0.3357,2.08,-0.3017,0.1274,4.65,-0.4076,score,-0.129,no,,,,,,,,pending
-2026-12-13,1553255,2026-12-13T16:30:00+00:00,Poland,Ekstraklasa,GKS Katowice,home,Wisla Krakow,1.611,1.129,0.8003,1.19,-0.0476,0.7473,1.4,0.0462,0.4994,2.35,0.1736,dc,0.0462,no,,,,,,,,pending
-2026-12-13,1553255,2026-12-13T16:30:00+00:00,Poland,Ekstraklasa,Wisla Krakow,away,GKS Katowice,1.129,1.611,0.6766,1.24,-0.161,0.5006,1.53,-0.2341,0.2527,2.7,-0.3177,score,-0.161,no,,,,,,,,pending
-2026-12-13,1557509,2026-12-13T16:30:00+00:00,England,Premier League,Coventry,home,Aston Villa,1.599,1.583,0.7979,1.34,0.0692,0.5492,1.92,0.0545,0.329,4.1,0.3489,score,0.0692,yes,,,,,,,,pending
-2026-12-13,1557509,2026-12-13T16:30:00+00:00,England,Premier League,Aston Villa,away,Coventry,1.583,1.599,0.7946,1.12,-0.11,0.671,1.23,-0.1747,0.4508,1.9,-0.1435,score,-0.11,no,,,,,,,,pending
-2026-12-13,1573665,2026-12-13T16:30:00+00:00,Spain,Primera División Femenina,Granad. Tenerife W,home,Eibar W,1.477,1.059,0.7717,1.16,-0.1048,0.7762,1.17,-0.0918,0.507,1.75,-0.1128,dc,-0.0918,no,,,,,,,,pending
-2026-12-13,1573665,2026-12-13T16:30:00+00:00,Spain,Primera División Femenina,Eibar W,away,Granad. Tenerife W,1.059,1.477,0.6532,1.62,0.0582,0.493,1.88,-0.0732,0.2238,4.27,-0.0444,score,0.0582,yes,,,,,,,,pending
-2026-12-13,1575248,2026-12-13T16:30:00+00:00,Germany,Bundesliga,1899 Hoffenheim,home,Bayern München,1.409,2.27,0.7556,1.15,-0.1311,0.2641,1.88,-0.5035,0.1191,3.4,-0.5951,score,-0.1311,no,,,,,,,,pending
-2026-12-13,1575248,2026-12-13T16:30:00+00:00,Germany,Bundesliga,Bayern München,away,1899 Hoffenheim,2.27,1.409,0.8967,1.04,-0.0674,0.8809,1.33,0.1716,0.7359,1.94,0.4276,score,-0.0674,no,,,,,,,,pending
-2026-12-13,1608787,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Ravenna,home,Grosseto,1.892,0.97,0.8492,1.01,-0.1423,0.8943,1.06,-0.052,0.7302,1.29,-0.058,dc,-0.052,no,1X,,,,,,,pending
-2026-12-13,1608787,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Grosseto,away,Ravenna,0.97,1.892,0.6209,1.53,-0.05,0.2698,3.1,-0.1636,0.1057,7.5,-0.2072,score,-0.05,no,,,,,,,,pending
-2026-12-13,1608788,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Reggiana,home,Pescara,1.3,1.175,0.7275,1.2,-0.127,0.6608,1.5,-0.0088,0.3948,2.62,0.0344,dc,-0.0088,no,,,,,,,,pending
-2026-12-13,1608788,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Pescara,away,Reggiana,1.175,1.3,0.6912,1.16,-0.1982,0.6052,1.38,-0.1648,0.3392,2.38,-0.1927,dc,-0.1648,no,,,,,,,,pending
-2026-12-13,1608789,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Spezia,home,Guidonia Montecelio 1937,1.548,0.973,0.7873,1.05,-0.1733,0.8369,1.08,-0.0961,0.6083,1.42,-0.1362,dc,-0.0961,no,,,,,,,,pending
-2026-12-13,1608789,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Guidonia Montecelio 1937,away,Spezia,0.973,1.548,0.6221,1.62,0.0078,0.3917,2.55,-0.0012,0.1631,6.25,0.0194,score,0.0078,no,,,,,,,,pending
-2026-12-13,1608790,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Vis Pesaro,home,Vado,1.49,1.293,0.7746,1.22,-0.055,0.6864,1.36,-0.0665,0.4488,2.36,0.0592,score,-0.055,no,,,,,,,,pending
-2026-12-13,1608790,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Vado,away,Vis Pesaro,1.293,1.49,0.7256,1.26,-0.0857,0.5512,1.5,-0.1732,0.3136,2.7,-0.1533,score,-0.0857,no,,,,,,,,pending
-2026-12-13,1609161,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,Bari,home,SS Monopoli,1.219,0.757,0.7045,1.22,-0.1405,0.801,1.21,-0.0308,0.4613,1.97,-0.0912,dc,-0.0308,no,,,,,,,,pending
-2026-12-13,1609161,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,SS Monopoli,away,Bari,0.757,1.219,0.5309,1.54,-0.1824,0.5387,1.69,-0.0896,0.199,3.75,-0.2537,dc,-0.0896,no,,,,,,,,pending
-2026-12-13,1609170,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,Savoia,home,Catania,1.308,1.273,0.7296,1.28,-0.0661,0.5674,1.56,-0.1149,0.3081,3.0,-0.0757,score,-0.0661,no,,,,,,,,pending
-2026-12-13,1609170,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,Catania,away,Savoia,1.273,1.308,0.72,1.17,-0.1576,0.6919,1.3,-0.1005,0.4326,2.16,-0.0656,dc,-0.1005,no,,,,,,,,pending
+2026-12-13,1649304,2026-12-13T15:30:00+00:00,Libya,Premier League,Assabah SC,home,Alittihad Misurata,1.115,0.92,0.6721,,,0.7114,1.72,0.2236,0.3905,3.29,0.2847,,,no,,0-1,0,no,lost,lost,lost,settled
+2026-12-13,1649304,2026-12-13T15:30:00+00:00,Libya,Premier League,Alittihad Misurata,away,Assabah SC,0.92,1.115,0.6015,,,0.6095,1.23,-0.2503,0.2886,1.87,-0.4603,dc,-0.2503,no,,0-1,1,no,won,won,won,settled
+2026-12-13,1655353,2026-12-13T15:30:00+00:00,Ivory-Coast,Ligue 1,Stella,home,Stade d'Abidjan,0.926,1.043,0.6039,1.36,-0.1787,0.6168,1.35,-0.1673,0.3038,2.48,-0.2466,dc,-0.1673,no,,2-0,2,no,won,won,won,settled
+2026-12-13,1655353,2026-12-13T15:30:00+00:00,Ivory-Coast,Ligue 1,Stade d'Abidjan,away,Stella,1.043,0.926,0.6476,1.39,-0.0998,0.6962,1.44,0.0025,0.3832,2.69,0.0308,dc,0.0025,no,,2-0,0,no,lost,lost,lost,settled
+2026-12-13,1552253,2026-12-13T15:45:00+00:00,Netherlands,Eredivisie,AZ Alkmaar,home,NEC Nijmegen,1.936,1.301,0.8557,1.06,-0.093,0.7897,1.18,-0.0682,0.5772,1.62,-0.0649,win,-0.0649,no,,0-1,0,no,lost,lost,lost,settled
+2026-12-13,1552253,2026-12-13T15:45:00+00:00,Netherlands,Eredivisie,NEC Nijmegen,away,AZ Alkmaar,1.301,1.936,0.7277,1.31,-0.0467,0.4228,2.21,-0.0656,0.2103,4.6,-0.0326,score,-0.0467,no,,0-1,1,no,won,won,won,settled
+2026-12-13,1565332,2026-12-13T15:45:00+00:00,Romania,Liga I,FC Voluntari,home,Dinamo Bucuresti,1.2,1.711,0.6988,1.49,0.0412,0.3562,2.25,-0.1986,0.1627,5.8,-0.0563,score,0.0412,no,,0-2,0,yes,lost,lost,lost,settled
+2026-12-13,1565332,2026-12-13T15:45:00+00:00,Romania,Liga I,Dinamo Bucuresti,away,FC Voluntari,1.711,1.2,0.8193,1.07,-0.1233,0.8373,1.15,-0.0371,0.6438,1.56,0.0043,win,0.0043,no,,0-2,2,yes,won,won,won,settled
+2026-12-13,1494828,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Bodo/Glimt,home,Sarpsborg 08 FF,2.529,0.993,0.9203,,,0.937,1.02,-0.0443,0.8214,1.1,-0.0965,dc,-0.0443,no,,1-0,1,no,won,won,won,settled
+2026-12-13,1494828,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Sarpsborg 08 FF,away,Bodo/Glimt,0.993,2.529,0.6295,1.62,0.0198,0.1786,6.88,0.2288,0.063,17.52,0.1038,score,0.0198,no,,1-0,0,no,lost,lost,lost,settled
+2026-12-13,1494829,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Brann,home,Aalesund,2.483,1.646,0.9165,1.03,-0.056,0.7736,1.17,-0.0949,0.6043,1.47,-0.1117,score,-0.056,no,1X,0-2,0,no,lost,lost,lost,settled
+2026-12-13,1494829,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Aalesund,away,Brann,1.646,2.483,0.8072,1.19,-0.0394,0.3957,2.55,0.009,0.2264,5.0,0.132,score,-0.0394,no,,0-2,2,no,won,won,won,settled
+2026-12-13,1494830,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Fredrikstad,home,Molde,1.916,1.897,0.8528,1.11,-0.0534,0.5396,1.71,-0.0773,0.3377,2.82,-0.0477,score,-0.0534,no,,2-2,2,no,won,won,lost,settled
+2026-12-13,1494830,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Molde,away,Fredrikstad,1.897,1.916,0.85,1.06,-0.099,0.6623,1.4,-0.0728,0.4604,2.1,-0.0332,dc,-0.0728,no,,2-2,2,no,won,won,lost,settled
+2026-12-13,1494831,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Lillestrom,home,Tromso,1.772,1.518,0.83,1.22,0.0126,0.6395,1.62,0.036,0.4086,2.95,0.2054,dc,0.036,no,,0-3,0,no,lost,lost,lost,settled
+2026-12-13,1494831,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Tromso,away,Lillestrom,1.518,1.772,0.7809,1.15,-0.102,0.5914,1.37,-0.1898,0.3605,2.2,-0.2069,score,-0.102,no,,0-3,3,no,won,won,won,settled
+2026-12-13,1494832,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Rosenborg,home,KFUM Oslo,2.743,1.12,0.9356,1.02,-0.0457,0.9349,1.03,-0.0371,0.8325,1.14,-0.051,dc,-0.0371,no,,5-1,5,no,won,won,won,settled
+2026-12-13,1494832,2026-12-13T16:00:00+00:00,Norway,Eliteserien,KFUM Oslo,away,Rosenborg,1.12,2.743,0.6737,1.67,0.1251,0.1675,5.5,-0.0787,0.0651,14.0,-0.0886,score,0.1251,yes,,5-1,1,no,won,lost,lost,settled
+2026-12-13,1494833,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Sandefjord,home,Valerenga,2.118,1.623,0.8797,1.06,-0.0675,0.6957,1.21,-0.1582,0.4948,1.65,-0.1836,score,-0.0675,no,,3-0,3,no,won,won,won,settled
+2026-12-13,1494833,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Valerenga,away,Sandefjord,1.623,2.118,0.8027,1.19,-0.0448,0.5052,2.21,0.1165,0.3043,4.19,0.275,dc,0.1165,yes,,3-0,0,no,lost,lost,lost,settled
+2026-12-13,1494834,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Start,home,Kristiansund BK,1.778,1.509,0.831,1.27,0.0554,0.6426,2.05,0.3173,0.409,3.8,0.5542,score,0.0554,yes,,1-3,1,no,won,lost,lost,settled
+2026-12-13,1494834,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Kristiansund BK,away,Start,1.509,1.778,0.7789,1.07,-0.1666,0.591,1.23,-0.2731,0.3574,1.75,-0.3746,score,-0.1666,no,,1-3,3,no,won,won,won,settled
+2026-12-13,1494835,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Viking,home,Ham-Kam,2.953,1.137,0.9478,1.02,-0.0332,0.9484,1.03,-0.0231,0.8647,1.14,-0.0142,win,-0.0142,no,1X,3-0,3,no,won,won,won,settled
+2026-12-13,1494835,2026-12-13T16:00:00+00:00,Norway,Eliteserien,Ham-Kam,away,Viking,1.137,2.953,0.6792,1.61,0.0935,0.1353,5.5,-0.2559,0.0516,13.0,-0.3292,score,0.0935,yes,,3-0,0,no,lost,lost,lost,settled
+2026-12-13,1558305,2026-12-13T16:00:00+00:00,Poland,I Liga,ŁKS Łódź,home,Pogoń Siedlce,1.445,0.886,0.7643,1.07,-0.1822,0.825,1.14,-0.0595,0.5451,1.55,-0.1551,dc,-0.0595,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1558305,2026-12-13T16:00:00+00:00,Poland,I Liga,Pogoń Siedlce,away,ŁKS Łódź,0.886,1.445,0.5877,1.5,-0.1184,0.4549,2.27,0.0326,0.175,5.0,-0.125,score,-0.1184,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1561986,2026-12-13T16:00:00+00:00,Austria,Bundesliga,Lask Linz,home,Austria Vienna,2.196,0.986,0.8888,1.04,-0.0756,0.9127,1.09,-0.0052,0.7689,1.36,0.0457,win,0.0457,no,1X,4-1,4,no,won,won,won,settled
+2026-12-13,1561986,2026-12-13T16:00:00+00:00,Austria,Bundesliga,Austria Vienna,away,Lask Linz,0.986,2.196,0.6269,1.52,-0.0471,0.2311,2.95,-0.3183,0.0873,7.0,-0.3889,score,-0.0471,no,,4-1,1,no,won,lost,lost,settled
+2026-12-13,1584497,2026-12-13T16:00:00+00:00,Turkey,Süper Lig,Fenerbahçe,home,Trabzonspor,1.737,1.342,0.824,1.06,-0.1266,0.6975,1.22,-0.1491,0.4647,1.7,-0.21,score,-0.1266,no,,3-1,3,no,won,won,won,settled
+2026-12-13,1584497,2026-12-13T16:00:00+00:00,Turkey,Süper Lig,Trabzonspor,away,Fenerbahçe,1.342,1.737,0.7387,1.27,-0.0619,0.5353,2.1,0.1241,0.3025,4.15,0.2554,dc,0.1241,yes,,3-1,1,no,won,lost,lost,settled
+2026-12-13,1585865,2026-12-13T16:00:00+00:00,Turkey,1. Lig,Sarıyer,home,Bursaspor,1.18,1.47,0.6927,1.49,0.0321,0.4568,2.42,0.1055,0.2084,5.5,0.1462,score,0.0321,no,,0-2,0,yes,lost,lost,lost,settled
+2026-12-13,1585865,2026-12-13T16:00:00+00:00,Turkey,1. Lig,Bursaspor,away,Sarıyer,1.47,1.18,0.7701,1.04,-0.1991,0.7916,1.11,-0.1213,0.5432,1.45,-0.2124,dc,-0.1213,no,,0-2,2,yes,won,won,won,settled
+2026-12-13,1600851,2026-12-13T16:00:00+00:00,Tanzania,Ligi kuu Bara,Geita Gold,home,JKT Tanzania,1.653,0.995,0.8085,1.37,0.1076,0.7904,1.44,0.1382,0.5693,2.75,0.5656,dc,0.1382,yes,,2-1,2,no,won,won,won,settled
+2026-12-13,1600851,2026-12-13T16:00:00+00:00,Tanzania,Ligi kuu Bara,JKT Tanzania,away,Geita Gold,0.995,1.653,0.6303,1.31,-0.1743,0.4307,1.36,-0.4142,0.2096,2.45,-0.4865,score,-0.1743,no,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1648215,2026-12-13T16:00:00+00:00,Bulgaria,Cup,Lokomotiv G. Oryahovitsa,home,Botev Plovdiv,1.388,1.405,0.7504,1.62,0.2156,0.5677,2.4,0.3625,0.3211,6.0,0.9266,,,no,,0-2,0,no,lost,lost,lost,settled
+2026-12-13,1648215,2026-12-13T16:00:00+00:00,Bulgaria,Cup,Botev Plovdiv,away,Lokomotiv G. Oryahovitsa,1.405,1.388,0.7546,1.06,-0.2001,0.6789,1.1,-0.2532,0.4323,1.48,-0.3602,score,-0.2001,no,,0-2,2,no,won,won,won,settled
+2026-12-13,1649397,2026-12-13T16:00:00+00:00,Libya,Premier League,Al Jadida,home,Al-Nasr,0.97,1.262,0.6209,,,0.4756,1.81,-0.1392,0.1997,4.27,-0.1473,,,no,,2-5,2,no,won,lost,lost,settled
+2026-12-13,1649397,2026-12-13T16:00:00+00:00,Libya,Premier League,Al-Nasr,away,Al Jadida,1.262,0.97,0.7169,,,0.8003,1.13,-0.0957,0.5244,1.77,-0.0718,win,-0.0718,no,,2-5,5,no,won,won,won,settled
+2026-12-13,1651271,2026-12-13T16:00:00+00:00,Bahrain,Premier League,Al Riffa,home,Muharraq,1.169,1.589,0.6893,1.19,-0.1797,0.445,1.3,-0.4215,0.207,2.25,-0.5343,score,-0.1797,no,,2-0,2,no,won,won,won,settled
+2026-12-13,1651271,2026-12-13T16:00:00+00:00,Bahrain,Premier League,Muharraq,away,Al Riffa,1.589,1.169,0.7959,1.28,0.0188,0.793,1.53,0.2133,0.555,2.9,0.6095,score,0.0188,no,,2-0,0,no,lost,lost,lost,settled
+2026-12-13,1651272,2026-12-13T16:00:00+00:00,Bahrain,Premier League,East Riffa,home,Khalidiya,0.908,1.996,0.5967,1.76,0.0502,0.2116,3.0,-0.3652,0.0711,7.7,-0.4525,score,0.0502,yes,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1651272,2026-12-13T16:00:00+00:00,Bahrain,Premier League,Khalidiya,away,East Riffa,1.996,0.908,0.8641,1.02,-0.1186,0.9289,1.06,-0.0154,0.7884,1.3,0.0249,win,0.0249,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1651758,2026-12-13T16:00:00+00:00,Morocco,Botola Pro,Ittihad Tanger,home,Renaissance Berkane,0.944,1.041,0.6109,1.53,-0.0653,0.602,1.74,0.0475,0.2815,3.75,0.0556,dc,0.0475,no,,1-3,1,no,won,lost,lost,settled
+2026-12-13,1651758,2026-12-13T16:00:00+00:00,Morocco,Botola Pro,Renaissance Berkane,away,Ittihad Tanger,1.041,0.944,0.6469,1.22,-0.2108,0.7185,1.21,-0.1306,0.398,1.97,-0.2159,dc,-0.1306,no,,1-3,3,no,won,won,won,settled
+2026-12-13,1655327,2026-12-13T16:00:00+00:00,Mali,Première Division,Stade Malien Bamako,home,USFAS Bamako,1.463,0.89,0.7685,1.14,-0.1239,0.8355,1.12,-0.0642,0.6119,1.56,-0.0454,win,-0.0454,no,,2-1,2,no,won,won,won,settled
+2026-12-13,1655327,2026-12-13T16:00:00+00:00,Mali,Première Division,USFAS Bamako,away,Stade Malien Bamako,0.89,1.463,0.5893,1.84,0.0843,0.3881,2.14,-0.1695,0.1645,5.6,-0.0788,score,0.0843,yes,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1552853,2026-12-13T16:15:00+00:00,France,Ligue 1,Rennes,home,Monaco,2.057,1.647,0.8722,1.16,0.0118,0.6821,1.4,-0.0451,0.4875,2.3,0.1212,score,0.0118,no,,4-2,4,no,won,won,won,settled
+2026-12-13,1552853,2026-12-13T16:15:00+00:00,France,Ligue 1,Monaco,away,Rennes,1.647,2.057,0.8074,1.22,-0.015,0.5125,1.58,-0.1903,0.3179,2.95,-0.0622,score,-0.015,no,,4-2,2,no,won,lost,lost,settled
+2026-12-13,1601653,2026-12-13T16:15:00+00:00,Italy,Serie B,Avellino,home,Empoli,1.746,0.851,0.8255,1.14,-0.0589,0.8726,1.17,0.0209,0.6643,1.71,0.136,win,0.136,yes,,4-3,4,no,won,won,won,settled
+2026-12-13,1601653,2026-12-13T16:15:00+00:00,Italy,Serie B,Empoli,away,Avellino,0.851,1.746,0.573,1.52,-0.129,0.3357,2.08,-0.3017,0.1274,4.65,-0.4076,score,-0.129,no,,4-3,3,no,won,lost,lost,settled
+2026-12-13,1553255,2026-12-13T16:30:00+00:00,Poland,Ekstraklasa,GKS Katowice,home,Wisla Krakow,1.611,1.129,0.8003,1.19,-0.0476,0.7473,1.4,0.0462,0.4994,2.35,0.1736,dc,0.0462,no,,5-3,5,no,won,won,won,settled
+2026-12-13,1553255,2026-12-13T16:30:00+00:00,Poland,Ekstraklasa,Wisla Krakow,away,GKS Katowice,1.129,1.611,0.6766,1.24,-0.161,0.5006,1.53,-0.2341,0.2527,2.7,-0.3177,score,-0.161,no,,5-3,3,no,won,lost,lost,settled
+2026-12-13,1557509,2026-12-13T16:30:00+00:00,England,Premier League,Coventry,home,Aston Villa,1.599,1.583,0.7979,1.34,0.0692,0.5492,1.92,0.0545,0.329,4.1,0.3489,score,0.0692,yes,,0-6,0,no,lost,lost,lost,settled
+2026-12-13,1557509,2026-12-13T16:30:00+00:00,England,Premier League,Aston Villa,away,Coventry,1.583,1.599,0.7946,1.12,-0.11,0.671,1.23,-0.1747,0.4508,1.9,-0.1435,score,-0.11,no,,0-6,6,no,won,won,won,settled
+2026-12-13,1573665,2026-12-13T16:30:00+00:00,Spain,Primera División Femenina,Granad. Tenerife W,home,Eibar W,1.477,1.059,0.7717,1.16,-0.1048,0.7762,1.17,-0.0918,0.507,1.75,-0.1128,dc,-0.0918,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1573665,2026-12-13T16:30:00+00:00,Spain,Primera División Femenina,Eibar W,away,Granad. Tenerife W,1.059,1.477,0.6532,1.62,0.0582,0.493,1.88,-0.0732,0.2238,4.27,-0.0444,score,0.0582,yes,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1575248,2026-12-13T16:30:00+00:00,Germany,Bundesliga,1899 Hoffenheim,home,Bayern München,1.409,2.27,0.7556,1.15,-0.1311,0.2641,1.88,-0.5035,0.1191,3.4,-0.5951,score,-0.1311,no,,3-1,3,no,won,won,won,settled
+2026-12-13,1575248,2026-12-13T16:30:00+00:00,Germany,Bundesliga,Bayern München,away,1899 Hoffenheim,2.27,1.409,0.8967,1.04,-0.0674,0.8809,1.33,0.1716,0.7359,1.94,0.4276,score,-0.0674,no,,3-1,1,no,won,lost,lost,settled
+2026-12-13,1608787,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Ravenna,home,Grosseto,1.892,0.97,0.8492,1.01,-0.1423,0.8943,1.06,-0.052,0.7302,1.29,-0.058,dc,-0.052,no,1X,5-0,5,no,won,won,won,settled
+2026-12-13,1608787,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Grosseto,away,Ravenna,0.97,1.892,0.6209,1.53,-0.05,0.2698,3.1,-0.1636,0.1057,7.5,-0.2072,score,-0.05,no,,5-0,0,no,lost,lost,lost,settled
+2026-12-13,1608788,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Reggiana,home,Pescara,1.3,1.175,0.7275,1.2,-0.127,0.6608,1.5,-0.0088,0.3948,2.62,0.0344,dc,-0.0088,no,,1-2,1,no,won,lost,lost,settled
+2026-12-13,1608788,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Pescara,away,Reggiana,1.175,1.3,0.6912,1.16,-0.1982,0.6052,1.38,-0.1648,0.3392,2.38,-0.1927,dc,-0.1648,no,,1-2,2,no,won,won,won,settled
+2026-12-13,1608789,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Spezia,home,Guidonia Montecelio 1937,1.548,0.973,0.7873,1.05,-0.1733,0.8369,1.08,-0.0961,0.6083,1.42,-0.1362,dc,-0.0961,no,,3-2,3,no,won,won,won,settled
+2026-12-13,1608789,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Guidonia Montecelio 1937,away,Spezia,0.973,1.548,0.6221,1.62,0.0078,0.3917,2.55,-0.0012,0.1631,6.25,0.0194,score,0.0078,no,,3-2,2,no,won,lost,lost,settled
+2026-12-13,1608790,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Vis Pesaro,home,Vado,1.49,1.293,0.7746,1.22,-0.055,0.6864,1.36,-0.0665,0.4488,2.36,0.0592,score,-0.055,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1608790,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone B,Vado,away,Vis Pesaro,1.293,1.49,0.7256,1.26,-0.0857,0.5512,1.5,-0.1732,0.3136,2.7,-0.1533,score,-0.0857,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1609161,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,Bari,home,SS Monopoli,1.219,0.757,0.7045,1.22,-0.1405,0.801,1.21,-0.0308,0.4613,1.97,-0.0912,dc,-0.0308,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1609161,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,SS Monopoli,away,Bari,0.757,1.219,0.5309,1.54,-0.1824,0.5387,1.69,-0.0896,0.199,3.75,-0.2537,dc,-0.0896,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1609170,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,Savoia,home,Catania,1.308,1.273,0.7296,1.28,-0.0661,0.5674,1.56,-0.1149,0.3081,3.0,-0.0757,score,-0.0661,no,,3-3,3,no,won,won,lost,settled
+2026-12-13,1609170,2026-12-13T16:30:00+00:00,Italy,Serie C - Girone C,Catania,away,Savoia,1.273,1.308,0.72,1.17,-0.1576,0.6919,1.3,-0.1005,0.4326,2.16,-0.0656,dc,-0.1005,no,,3-3,3,no,won,won,lost,settled
 2026-12-13,1628075,2026-12-13T16:30:00+00:00,Iraq,Iraqi League,Al Zawra'a,home,Newroz,1.035,1.015,0.6448,1.25,-0.194,0.6419,1.29,-0.1719,0.3156,2.21,-0.3025,dc,-0.1719,no,1X,2-1,2,no,won,won,won,settled
 2026-12-13,1628075,2026-12-13T16:30:00+00:00,Iraq,Iraqi League,Newroz,away,Al Zawra'a,1.015,1.035,0.6376,1.37,-0.1265,0.6844,1.54,0.054,0.3581,3.13,0.1209,dc,0.054,yes,,2-1,1,no,won,lost,lost,settled
-2026-12-13,1635124,2026-12-13T16:30:00+00:00,Bosnia,Premijer Liga,FK Sarajevo,home,Čelik,1.676,0.866,0.8129,1.03,-0.1627,0.8539,1.05,-0.1034,0.6445,1.27,-0.1815,dc,-0.1034,no,,,,,,,,pending
-2026-12-13,1635124,2026-12-13T16:30:00+00:00,Bosnia,Premijer Liga,Čelik,away,FK Sarajevo,0.866,1.676,0.5794,1.92,0.1124,0.3555,3.2,0.1376,0.1461,9.07,0.3251,score,0.1124,yes,,,,,,,,pending
-2026-12-13,1656433,2026-12-13T16:30:00+00:00,Senegal,Ligue 1,AJEL,home,Teungueth,0.639,0.709,0.4722,1.4,-0.3389,0.6512,1.25,-0.186,0.2326,2.25,-0.4767,dc,-0.186,no,,,,,,,,pending
-2026-12-13,1656433,2026-12-13T16:30:00+00:00,Senegal,Ligue 1,Teungueth,away,AJEL,0.709,0.639,0.5079,1.65,-0.162,0.7674,1.5,0.1511,0.3488,3.47,0.2103,dc,0.1511,yes,,,,,,,,pending
-2026-12-13,1622678,2026-12-13T16:35:00+00:00,Kuwait,Premier League,Kazma,home,Al Nasar,1.592,1.35,0.7965,1.08,-0.1398,0.6893,1.12,-0.228,0.4529,1.53,-0.3071,score,-0.1398,no,,,,,,,,pending
-2026-12-13,1622678,2026-12-13T16:35:00+00:00,Kuwait,Premier League,Al Nasar,away,Kazma,1.35,1.592,0.7408,1.49,0.1038,0.5471,2.2,0.2036,0.3107,5.0,0.5535,dc,0.2036,yes,,,,,,,,pending
-2026-12-13,1548580,2026-12-13T17:00:00+00:00,Croatia,HNL,NK Osijek,home,NK Varazdin,1.267,1.236,0.7183,1.18,-0.1524,0.6034,1.35,-0.1854,0.3229,2.25,-0.2735,score,-0.1524,no,,,,,,,,pending
-2026-12-13,1548580,2026-12-13T17:00:00+00:00,Croatia,HNL,NK Varazdin,away,NK Osijek,1.236,1.267,0.7095,1.26,-0.106,0.6771,1.56,0.0563,0.3966,2.9,0.1501,dc,0.0563,yes,,,,,,,,pending
-2026-12-13,1550235,2026-12-13T17:00:00+00:00,Italy,Serie A,Parma,home,Fiorentina,1.303,1.302,0.7283,1.5,0.0924,0.593,2.23,0.3224,0.3266,5.2,0.6983,score,0.0924,yes,,,,,,,,pending
-2026-12-13,1550235,2026-12-13T17:00:00+00:00,Italy,Serie A,Fiorentina,away,Parma,1.302,1.303,0.728,1.1,-0.1992,0.6734,1.17,-0.2121,0.407,1.66,-0.3244,score,-0.1992,no,,,,,,,,pending
-2026-12-13,1551620,2026-12-13T17:00:00+00:00,Slovakia,Super Liga,Slovan Bratislava,home,Dunajska Streda,1.352,1.62,0.7413,1.12,-0.1697,0.5035,1.33,-0.3303,0.261,2.12,-0.4467,score,-0.1697,no,,,,,,,,pending
-2026-12-13,1551620,2026-12-13T17:00:00+00:00,Slovakia,Super Liga,Dunajska Streda,away,Slovan Bratislava,1.62,1.352,0.8021,1.23,-0.0134,0.739,1.65,0.2193,0.4965,2.99,0.4845,score,-0.0134,no,,,,,,,,pending
-2026-12-13,1560102,2026-12-13T17:00:00+00:00,Czech-Republic,Czech Liga,Slavia Praha,home,Slovan Liberec,1.674,0.933,0.8125,1.06,-0.1387,0.8455,1.12,-0.053,0.61,1.51,-0.0789,dc,-0.053,no,1X,,,,,,,pending
-2026-12-13,1560102,2026-12-13T17:00:00+00:00,Czech-Republic,Czech Liga,Slovan Liberec,away,Slavia Praha,0.933,1.674,0.6066,1.51,-0.084,0.39,2.38,-0.0718,0.1545,5.45,-0.158,score,-0.084,no,,,,,,,,pending
-2026-12-13,1593380,2026-12-13T17:00:00+00:00,Greece,Super League 1,AEK Athens FC,home,Volos NFC,2.422,0.676,0.9113,1.02,-0.0705,0.9723,1.02,-0.0083,0.8907,1.12,-0.0024,win,-0.0024,no,1,,,,,,,pending
-2026-12-13,1593380,2026-12-13T17:00:00+00:00,Greece,Super League 1,Volos NFC,away,AEK Athens FC,0.676,2.422,0.4914,2.06,0.0123,0.1093,5.8,-0.3661,0.0277,18.35,-0.4917,,,no,,,,,,,,pending
-2026-12-13,1603636,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Apollon Limassol,home,Aris,1.77,1.328,0.8297,1.25,0.0371,0.7296,1.5,0.0944,0.5124,2.7,0.3835,dc,0.0944,yes,,,,,,,,pending
-2026-12-13,1603636,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Aris,away,Apollon Limassol,1.328,1.77,0.735,1.19,-0.1254,0.4876,1.4,-0.3174,0.2704,2.4,-0.351,score,-0.1254,no,,,,,,,,pending
-2026-12-13,1603637,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Nea Salamis,home,Olympiakos,1.52,1.279,0.7813,1.21,-0.0546,0.6773,1.3,-0.1195,0.4331,2.15,-0.0688,score,-0.0546,no,,,,,,,,pending
-2026-12-13,1603637,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Olympiakos,away,Nea Salamis,1.279,1.52,0.7217,1.36,-0.0185,0.5669,1.62,-0.0816,0.3227,3.1,0.0004,score,-0.0185,no,,,,,,,,pending
-2026-12-13,1641250,2026-12-13T17:00:00+00:00,Morocco,Botola 2,Yacoub El Mansour,home,Chabab Atl. Khenifra,1.338,0.799,0.7376,1.14,-0.1591,0.7929,1.1,-0.1278,0.523,1.57,-0.1789,dc,-0.1278,no,,,,,,,,pending
-2026-12-13,1641250,2026-12-13T17:00:00+00:00,Morocco,Botola 2,Chabab Atl. Khenifra,away,Yacoub El Mansour,0.799,1.338,0.5502,1.87,0.0289,0.477,2.16,0.0303,0.2071,5.88,0.2177,score,0.0289,no,,,,,,,,pending
-2026-12-13,1648055,2026-12-13T17:00:00+00:00,Denmark,DBU Pokalen,FC Midtjylland,home,FC Copenhagen,1.486,1.597,0.7737,1.21,-0.0638,0.5696,1.29,-0.2652,0.3212,2.15,-0.3094,score,-0.0638,no,1X,,,,,,,pending
-2026-12-13,1648055,2026-12-13T17:00:00+00:00,Denmark,DBU Pokalen,FC Copenhagen,away,FC Midtjylland,1.597,1.486,0.7975,1.38,0.1005,0.6788,1.65,0.12,0.4304,3.3,0.4203,dc,0.12,yes,,,,,,,,pending
-2026-12-13,1653512,2026-12-13T17:00:00+00:00,Costa-Rica,Primera División,CS Cartagines,home,Sporting San Jose,1.735,1.239,0.8236,1.16,-0.0446,0.749,1.22,-0.0862,0.5289,2.0,0.0578,win,0.0578,yes,,,,,,,,pending
-2026-12-13,1653512,2026-12-13T17:00:00+00:00,Costa-Rica,Primera División,Sporting San Jose,away,CS Cartagines,1.239,1.735,0.7103,1.38,-0.0198,0.4711,1.71,-0.1944,0.251,3.6,-0.0964,score,-0.0198,no,,,,,,,,pending
-2026-12-13,1653686,2026-12-13T17:00:00+00:00,Costa-Rica,Liga de Ascenso,ADR Jicaral,home,AD Sarchí,1.801,0.891,0.8349,1.07,-0.1067,0.8714,1.13,-0.0153,0.6646,1.57,0.0434,win,0.0434,no,,,,,,,,pending
-2026-12-13,1653686,2026-12-13T17:00:00+00:00,Costa-Rica,Liga de Ascenso,AD Sarchí,away,ADR Jicaral,0.891,1.801,0.5898,1.57,-0.074,0.3354,2.2,-0.2621,0.1286,5.0,-0.357,score,-0.074,no,,,,,,,,pending
-2026-12-13,1656434,2026-12-13T17:00:00+00:00,Senegal,Ligue 1,Jaraaf,home,DSC,1.176,0.593,0.6915,1.31,-0.0941,0.8703,1.14,-0.0079,0.5959,1.91,0.1382,win,0.1382,yes,,,,,,,,pending
-2026-12-13,1656434,2026-12-13T17:00:00+00:00,Senegal,Ligue 1,DSC,away,Jaraaf,0.593,1.176,0.4473,1.85,-0.1725,0.4041,1.71,-0.309,0.1297,4.45,-0.4228,,,no,,,,,,,,pending
-2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Real Avilés,home,Mérida AD,1.772,1.354,0.83,1.17,-0.0289,0.7112,1.42,0.0099,0.4987,2.45,0.2218,dc,0.0099,no,1X,,,,,,,pending
-2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Mérida AD,away,Real Avilés,1.354,1.772,0.7418,1.17,-0.1321,0.5013,1.44,-0.2781,0.2888,2.44,-0.2953,score,-0.1321,no,,,,,,,,pending
-2026-12-13,1558704,2026-12-13T17:30:00+00:00,Belgium,Jupiler Pro League,KV Mechelen,home,Union St. Gilloise,1.109,2.251,0.6701,1.59,0.0655,0.1904,2.8,-0.4669,0.0724,7.0,-0.4932,score,0.0655,yes,,,,,,,,pending
-2026-12-13,1558704,2026-12-13T17:30:00+00:00,Belgium,Jupiler Pro League,Union St. Gilloise,away,KV Mechelen,2.251,1.109,0.8947,1.05,-0.0606,0.9276,1.1,0.0204,0.8096,1.4,0.1334,win,0.1334,yes,2,,,,,,,pending
-2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Cordoba,home,Castellón,1.225,1.493,0.7062,1.17,-0.1737,0.4417,1.53,-0.3242,0.2052,2.61,-0.4644,score,-0.1737,no,1X,,,,,,,pending
-2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Castellón,away,Cordoba,1.493,1.225,0.7753,1.15,-0.1084,0.7948,1.44,0.1445,0.5583,2.4,0.3399,dc,0.1445,yes,,,,,,,,pending
-2026-12-13,1570066,2026-12-13T17:30:00+00:00,Spain,Segunda División,Mallorca,home,Burgos,1.298,0.925,0.7269,1.17,-0.1495,0.7721,1.14,-0.1198,0.4648,1.62,-0.247,dc,-0.1198,no,,,,,,,,pending
-2026-12-13,1570066,2026-12-13T17:30:00+00:00,Spain,Segunda División,Burgos,away,Mallorca,0.925,1.298,0.6035,1.77,0.0682,0.5352,2.21,0.1828,0.2279,5.7,0.299,dc,0.1828,yes,,,,,,,,pending
-2026-12-13,1570491,2026-12-13T17:30:00+00:00,Spain,La Liga,Real Sociedad,home,Getafe,1.735,1.08,0.8236,1.1,-0.094,0.8211,1.13,-0.0722,0.5962,1.55,-0.0759,dc,-0.0722,no,,,,,,,,pending
-2026-12-13,1570491,2026-12-13T17:30:00+00:00,Spain,La Liga,Getafe,away,Real Sociedad,1.08,1.735,0.6604,1.58,0.0434,0.4038,2.48,0.0014,0.1789,6.06,0.0841,score,0.0434,no,,,,,,,,pending
-2026-12-13,1573666,2026-12-13T17:30:00+00:00,Spain,Primera División Femenina,Edf Logrono W,home,Deportivo de La Coruña W,1.552,1.149,0.7882,1.17,-0.0778,0.7584,1.3,-0.0141,0.5043,2.15,0.0842,win,0.0842,yes,,,,,,,,pending
-2026-12-13,1573666,2026-12-13T17:30:00+00:00,Spain,Primera División Femenina,Deportivo de La Coruña W,away,Edf Logrono W,1.149,1.552,0.683,1.3,-0.1121,0.4957,1.57,-0.2218,0.2416,3.0,-0.2752,score,-0.1121,no,,,,,,,,pending
-2026-12-13,1593188,2026-12-13T17:30:00+00:00,Germany,Frauen Bundesliga,Stuttgart W,home,RB Leipzig W,1.669,1.761,0.8116,1.19,-0.0342,0.5246,1.53,-0.1974,0.3022,2.75,-0.1689,score,-0.0342,no,,,,,,,,pending
-2026-12-13,1593188,2026-12-13T17:30:00+00:00,Germany,Frauen Bundesliga,RB Leipzig W,away,Stuttgart W,1.761,1.669,0.8281,1.13,-0.0642,0.6978,1.36,-0.051,0.4754,2.2,0.0459,dc,-0.051,no,,,,,,,,pending
-2026-12-13,1593386,2026-12-13T17:30:00+00:00,Greece,Super League 1,PAOK,home,Panathinaikos,1.315,1.297,0.7315,1.27,-0.071,0.5613,1.48,-0.1693,0.2972,2.7,-0.1976,score,-0.071,no,,,,,,,,pending
-2026-12-13,1593386,2026-12-13T17:30:00+00:00,Greece,Super League 1,Panathinaikos,away,PAOK,1.297,1.315,0.7266,1.23,-0.1063,0.7028,1.42,-0.002,0.4387,2.5,0.0967,dc,-0.002,no,,,,,,,,pending
-2026-12-13,1575571,2026-12-13T18:00:00+00:00,Portugal,Primeira Liga,Vitória SC,home,Alverca,1.274,1.147,0.7203,1.19,-0.1428,0.6623,1.25,-0.1721,0.3751,1.95,-0.2686,score,-0.1428,no,,,,,,,,pending
-2026-12-13,1575571,2026-12-13T18:00:00+00:00,Portugal,Primeira Liga,Alverca,away,Vitória SC,1.147,1.274,0.6824,1.4,-0.0446,0.6249,1.81,0.1311,0.3377,3.75,0.2664,dc,0.1311,yes,,,,,,,,pending
-2026-12-13,1651759,2026-12-13T18:00:00+00:00,Morocco,Botola Pro,Wydad AC,home,Maghreb Fès,0.942,0.995,0.6102,1.33,-0.1884,0.6233,1.28,-0.2022,0.2926,2.25,-0.3416,score,-0.1884,no,,,,,,,,pending
-2026-12-13,1651759,2026-12-13T18:00:00+00:00,Morocco,Botola Pro,Maghreb Fès,away,Wydad AC,0.995,0.942,0.6303,1.52,-0.0419,0.7074,1.53,0.0823,0.3767,3.25,0.2243,dc,0.0823,yes,,,,,,,,pending
-2026-12-13,1558702,2026-12-13T18:15:00+00:00,Belgium,Jupiler Pro League,Gent,home,St. Truiden,1.613,1.335,0.8007,1.17,-0.0632,0.6868,1.36,-0.066,0.4462,2.25,0.0039,score,-0.0632,no,,,,,,,,pending
-2026-12-13,1558702,2026-12-13T18:15:00+00:00,Belgium,Jupiler Pro League,St. Truiden,away,Gent,1.335,1.613,0.7368,1.27,-0.0643,0.5538,1.6,-0.1139,0.3132,2.9,-0.0917,score,-0.0643,no,,,,,,,,pending
-2026-12-13,1559223,2026-12-13T18:15:00+00:00,Belgium,Challenger Pro League,Lokeren-Temse,home,Club Brugge II,2.139,1.496,0.8822,1.02,-0.1002,0.7738,1.15,-0.1101,0.5907,1.53,-0.0962,win,-0.0962,no,,,,,,,,pending
-2026-12-13,1559223,2026-12-13T18:15:00+00:00,Belgium,Challenger Pro League,Club Brugge II,away,Lokeren-Temse,1.496,2.139,0.776,1.31,0.0166,0.4093,2.27,-0.0709,0.2262,4.75,0.0745,score,0.0166,no,,,,,,,,pending
-2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Rapid,home,Uta Arad,1.803,0.816,0.8352,1.11,-0.0729,0.8893,1.17,0.0405,0.6938,1.71,0.1864,win,0.1864,yes,1,,,,,,,pending
-2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Uta Arad,away,Rapid,0.816,1.803,0.5578,1.48,-0.1745,0.3062,2.04,-0.3754,0.1107,4.5,-0.5018,score,-0.1745,no,,,,,,,,pending
-2026-12-13,1575255,2026-12-13T18:30:00+00:00,Germany,Bundesliga,Werder Bremen,home,Bayer Leverkusen,1.864,1.763,0.8449,1.2,0.0139,0.5826,1.93,0.1244,0.3715,3.64,0.3523,dc,0.1244,yes,,,,,,,,pending
-2026-12-13,1575255,2026-12-13T18:30:00+00:00,Germany,Bundesliga,Bayer Leverkusen,away,Werder Bremen,1.763,1.864,0.8285,1.06,-0.1218,0.6285,1.29,-0.1892,0.4174,1.89,-0.2111,score,-0.1218,no,,,,,,,,pending
-2026-12-13,1584105,2026-12-13T18:30:00+00:00,Germany,3. Liga,Hansa Rostock,home,Verl,1.992,1.427,0.8636,1.03,-0.1105,0.7525,1.16,-0.1271,0.5461,1.57,-0.1426,score,-0.1105,no,,,,,,,,pending
-2026-12-13,1584105,2026-12-13T18:30:00+00:00,Germany,3. Liga,Verl,away,Hansa Rostock,1.427,1.992,0.76,1.31,-0.0044,0.4539,2.2,-0.0014,0.2475,4.33,0.0717,score,-0.0044,no,,,,,,,,pending
-2026-12-13,1601659,2026-12-13T18:30:00+00:00,Italy,Serie B,Modena,home,Catanzaro,1.807,0.939,0.8359,1.08,-0.0972,0.8597,1.12,-0.0371,0.6585,1.52,0.0009,win,0.0009,no,,,,,,,,pending
-2026-12-13,1601659,2026-12-13T18:30:00+00:00,Italy,Serie B,Catanzaro,away,Modena,0.939,1.807,0.609,1.55,-0.0561,0.3415,2.46,-0.1599,0.1403,5.9,-0.1722,score,-0.0561,no,,,,,,,,pending
-2026-12-13,1552252,2026-12-13T19:00:00+00:00,Netherlands,Eredivisie,Ajax,home,Cambuur,2.409,1.395,0.9101,1.03,-0.0626,0.8609,1.1,-0.053,0.71,1.32,-0.0628,dc,-0.053,no,,,,,,,,pending
-2026-12-13,1552252,2026-12-13T19:00:00+00:00,Netherlands,Eredivisie,Cambuur,away,Ajax,1.395,2.409,0.7522,1.36,0.023,0.29,3.25,-0.0575,0.1391,7.75,0.078,score,0.023,no,,,,,,,,pending
-2026-12-13,1557510,2026-12-13T19:00:00+00:00,England,Premier League,Crystal Palace,home,Manchester United,1.645,1.779,0.807,1.22,-0.0155,0.5134,1.72,-0.117,0.3078,3.18,-0.0212,score,-0.0155,no,,,,,,,,pending
-2026-12-13,1557510,2026-12-13T19:00:00+00:00,England,Premier League,Manchester United,away,Crystal Palace,1.779,1.645,0.8312,1.12,-0.0691,0.6922,1.35,-0.0655,0.4866,2.1,0.0219,dc,-0.0655,no,,,,,,,,pending
-2026-12-13,1639815,2026-12-13T19:00:00+00:00,Ecuador,Liga Pro,Independiente del Valle,home,Barcelona SC,1.785,1.009,0.8322,1.04,-0.1345,0.8308,1.08,-0.1027,0.6246,1.33,-0.1693,dc,-0.1027,no,,,,,,,,pending
-2026-12-13,1639815,2026-12-13T19:00:00+00:00,Ecuador,Liga Pro,Barcelona SC,away,Independiente del Valle,1.009,1.785,0.6354,1.54,-0.0215,0.3754,2.9,0.0887,0.1692,7.0,0.1844,score,-0.0215,no,,,,,,,,pending
-2026-12-13,1571250,2026-12-13T19:30:00+00:00,Spain,Primera División RFEF - Group 2,Hércules,home,Ibiza,1.264,1.27,0.7175,1.26,-0.0959,0.5703,1.34,-0.2358,0.3115,2.38,-0.2586,score,-0.0959,no,,,,,,,,pending
-2026-12-13,1571250,2026-12-13T19:30:00+00:00,Spain,Primera División RFEF - Group 2,Ibiza,away,Hércules,1.27,1.264,0.7192,1.33,-0.0435,0.6885,1.5,0.0328,0.4297,2.8,0.2032,dc,0.0328,no,,,,,,,,pending
-2026-12-13,1550234,2026-12-13T19:45:00+00:00,Italy,Serie A,Napoli,home,AC Milan,1.349,1.285,0.7405,1.19,-0.1188,0.635,1.35,-0.1427,0.3721,2.25,-0.1628,score,-0.1188,no,,,,,,,,pending
-2026-12-13,1550234,2026-12-13T19:45:00+00:00,Italy,Serie A,AC Milan,away,Napoli,1.285,1.349,0.7233,1.29,-0.0669,0.6279,1.64,0.0298,0.365,3.2,0.168,dc,0.0298,no,,,,,,,,pending
-2026-12-13,1552854,2026-12-13T19:45:00+00:00,France,Ligue 1,Lyon,home,Marseille,1.61,1.319,0.8001,1.17,-0.0639,0.6837,1.33,-0.0907,0.4419,2.2,-0.0278,score,-0.0639,no,,,,,,,,pending
-2026-12-13,1552854,2026-12-13T19:45:00+00:00,France,Ligue 1,Marseille,away,Lyon,1.319,1.61,0.7326,1.31,-0.0403,0.5581,1.67,-0.068,0.3163,3.25,0.028,score,-0.0403,no,,,,,,,,pending
-2026-12-13,1570068,2026-12-13T20:00:00+00:00,Spain,Segunda División,Valladolid,home,Tenerife,1.496,1.209,0.776,1.17,-0.0921,0.6907,1.19,-0.1781,0.4369,1.8,-0.2136,score,-0.0921,no,,,,,,,,pending
-2026-12-13,1570068,2026-12-13T20:00:00+00:00,Spain,Segunda División,Tenerife,away,Valladolid,1.209,1.496,0.7015,1.53,0.0733,0.5631,1.94,0.0924,0.3093,4.3,0.33,dc,0.0924,yes,,,,,,,,pending
-2026-12-13,1570490,2026-12-13T20:00:00+00:00,Spain,La Liga,Real Madrid,home,Osasuna,2.345,0.864,0.9042,1.02,-0.0777,0.9437,1.02,-0.0374,0.8303,1.12,-0.0701,dc,-0.0374,no,1X,,,,,,,pending
-2026-12-13,1570490,2026-12-13T20:00:00+00:00,Spain,La Liga,Osasuna,away,Real Madrid,0.864,2.345,0.5785,1.84,0.0644,0.1697,6.33,0.0742,0.0563,20.0,0.126,score,0.0644,yes,,,,,,,,pending
-2026-12-13,1651760,2026-12-13T20:00:00+00:00,Morocco,Botola Pro,UTS Rabat,home,FAR Rabat,1.05,0.98,0.6501,1.59,0.0337,0.6773,1.9,0.2869,0.3606,4.2,0.5145,score,0.0337,no,,,,,,,,pending
-2026-12-13,1651760,2026-12-13T20:00:00+00:00,Morocco,Botola Pro,FAR Rabat,away,UTS Rabat,0.98,1.05,0.6247,1.15,-0.2816,0.6394,1.17,-0.2519,0.3227,1.78,-0.4256,dc,-0.2519,no,,,,,,,,pending
-2026-12-13,1654206,2026-12-13T20:00:00+00:00,Bolivia,Primera División,Real Potosí,home,Always Ready,1.337,1.215,0.7374,1.52,0.1208,0.6348,2.9,0.8409,0.3212,6.58,1.1135,score,0.1208,yes,,,,,,,,pending
-2026-12-13,1654206,2026-12-13T20:00:00+00:00,Bolivia,Primera División,Always Ready,away,Real Potosí,1.215,1.337,0.7033,1.04,-0.2686,0.6788,1.1,-0.2533,0.3652,1.36,-0.5033,dc,-0.2533,no,,,,,,,,pending
-2026-12-13,1654207,2026-12-13T20:00:00+00:00,Bolivia,Primera División,San Antonio Bulo Bulo,home,Bolívar,1.304,1.711,0.7286,1.59,0.1585,0.3701,4.0,0.4804,0.1614,11.0,0.7754,score,0.1585,yes,,,,,,,,pending
-2026-12-13,1654207,2026-12-13T20:00:00+00:00,Bolivia,Primera División,Bolívar,away,San Antonio Bulo Bulo,1.711,1.304,0.8193,1.02,-0.1643,0.8386,1.05,-0.1195,0.6299,1.18,-0.2567,dc,-0.1195,no,,,,,,,,pending
-2026-12-13,1655338,2026-12-13T20:00:00+00:00,Peru,Segunda División,Deportiva Agropecuaria,home,Carlos A. Mannucci,1.282,0.9,0.7225,1.24,-0.1041,0.7142,1.29,-0.0787,0.4019,2.12,-0.148,dc,-0.0787,no,,,,,,,,pending
-2026-12-13,1655338,2026-12-13T20:00:00+00:00,Peru,Segunda División,Carlos A. Mannucci,away,Deportiva Agropecuaria,0.9,1.282,0.5934,1.38,-0.1811,0.5981,1.53,-0.0849,0.2858,3.06,-0.1255,dc,-0.0849,no,,,,,,,,pending
-2026-12-13,1655355,2026-12-13T20:00:00+00:00,Jamaica,Premier League,Tivoli Gardens,home,Portmore United,1.286,1.666,0.7236,1.42,0.0275,0.4307,1.96,-0.1558,0.2162,4.35,-0.0595,score,0.0275,no,,,,,,,,pending
-2026-12-13,1655355,2026-12-13T20:00:00+00:00,Jamaica,Premier League,Portmore United,away,Tivoli Gardens,1.666,1.286,0.811,1.09,-0.116,0.7838,1.15,-0.0986,0.5693,1.7,-0.0322,win,-0.0322,no,,,,,,,,pending
-2026-12-13,1575567,2026-12-13T20:30:00+00:00,Portugal,Primeira Liga,FC Porto,home,Estrela,2.138,0.889,0.8821,1.04,-0.0826,0.9292,1.02,-0.0522,0.7945,1.14,-0.0943,dc,-0.0522,no,1,,,,,,,pending
-2026-12-13,1575567,2026-12-13T20:30:00+00:00,Portugal,Primeira Liga,Estrela,away,FC Porto,0.889,2.138,0.5889,2.17,0.2779,0.2055,5.5,0.1302,0.0708,17.5,0.239,,,no,,,,,,,,pending
-2026-12-13,1656653,2026-12-13T21:00:00+00:00,Chile,Copa Chile,Colo Colo,home,Universidad de Chile,2.079,1.311,0.8749,1.24,0.0849,0.7408,1.35,0.0001,0.5312,2.3,0.2218,win,0.2218,yes,1X,,,,,,,pending
-2026-12-13,1656653,2026-12-13T21:00:00+00:00,Chile,Copa Chile,Universidad de Chile,away,Colo Colo,1.311,2.079,0.7304,1.33,-0.0286,0.4688,1.55,-0.2734,0.2592,2.95,-0.2354,score,-0.0286,no,,,,,,,,pending
-2026-12-13,1639816,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,Macara,home,Aucas,1.628,0.988,0.8037,1.43,0.1493,0.8082,1.83,0.479,0.5784,3.7,1.1401,score,0.1493,yes,,,,,,,,pending
-2026-12-13,1639816,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,Aucas,away,Macara,0.988,1.628,0.6277,1.19,-0.253,0.4216,1.22,-0.4856,0.1918,1.91,-0.6337,score,-0.253,no,,,,,,,,pending
-2026-12-13,1639817,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,Universidad Catolica,home,LDU de Quito,1.319,0.919,0.7326,1.33,-0.0256,0.7607,1.91,0.4529,0.4702,3.4,0.5987,score,-0.0256,no,,,,,,,,pending
-2026-12-13,1639817,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,LDU de Quito,away,Universidad Catolica,0.919,1.319,0.6011,1.12,-0.3268,0.5298,1.25,-0.3377,0.2393,1.87,-0.5525,score,-0.3268,no,,,,,,,,pending
+2026-12-13,1635124,2026-12-13T16:30:00+00:00,Bosnia,Premijer Liga,FK Sarajevo,home,Čelik,1.676,0.866,0.8129,1.03,-0.1627,0.8539,1.05,-0.1034,0.6445,1.27,-0.1815,dc,-0.1034,no,,3-1,3,no,won,won,won,settled
+2026-12-13,1635124,2026-12-13T16:30:00+00:00,Bosnia,Premijer Liga,Čelik,away,FK Sarajevo,0.866,1.676,0.5794,1.92,0.1124,0.3555,3.2,0.1376,0.1461,9.07,0.3251,score,0.1124,yes,,3-1,1,no,won,lost,lost,settled
+2026-12-13,1656433,2026-12-13T16:30:00+00:00,Senegal,Ligue 1,AJEL,home,Teungueth,0.639,0.709,0.4722,1.4,-0.3389,0.6512,1.25,-0.186,0.2326,2.25,-0.4767,dc,-0.186,no,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1656433,2026-12-13T16:30:00+00:00,Senegal,Ligue 1,Teungueth,away,AJEL,0.709,0.639,0.5079,1.65,-0.162,0.7674,1.5,0.1511,0.3488,3.47,0.2103,dc,0.1511,yes,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1622678,2026-12-13T16:35:00+00:00,Kuwait,Premier League,Kazma,home,Al Nasar,1.592,1.35,0.7965,1.08,-0.1398,0.6893,1.12,-0.228,0.4529,1.53,-0.3071,score,-0.1398,no,,3-1,3,no,won,won,won,settled
+2026-12-13,1622678,2026-12-13T16:35:00+00:00,Kuwait,Premier League,Al Nasar,away,Kazma,1.35,1.592,0.7408,1.49,0.1038,0.5471,2.2,0.2036,0.3107,5.0,0.5535,dc,0.2036,yes,,3-1,1,no,won,lost,lost,settled
+2026-12-13,1548580,2026-12-13T17:00:00+00:00,Croatia,HNL,NK Osijek,home,NK Varazdin,1.267,1.236,0.7183,1.18,-0.1524,0.6034,1.35,-0.1854,0.3229,2.25,-0.2735,score,-0.1524,no,,2-1,2,no,won,won,won,settled
+2026-12-13,1548580,2026-12-13T17:00:00+00:00,Croatia,HNL,NK Varazdin,away,NK Osijek,1.236,1.267,0.7095,1.26,-0.106,0.6771,1.56,0.0563,0.3966,2.9,0.1501,dc,0.0563,yes,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1550235,2026-12-13T17:00:00+00:00,Italy,Serie A,Parma,home,Fiorentina,1.303,1.302,0.7283,1.5,0.0924,0.593,2.23,0.3224,0.3266,5.2,0.6983,score,0.0924,yes,,1-0,1,no,won,won,won,settled
+2026-12-13,1550235,2026-12-13T17:00:00+00:00,Italy,Serie A,Fiorentina,away,Parma,1.302,1.303,0.728,1.1,-0.1992,0.6734,1.17,-0.2121,0.407,1.66,-0.3244,score,-0.1992,no,,1-0,0,no,lost,lost,lost,settled
+2026-12-13,1551620,2026-12-13T17:00:00+00:00,Slovakia,Super Liga,Slovan Bratislava,home,Dunajska Streda,1.352,1.62,0.7413,1.12,-0.1697,0.5035,1.33,-0.3303,0.261,2.12,-0.4467,score,-0.1697,no,,3-0,3,yes,won,won,won,settled
+2026-12-13,1551620,2026-12-13T17:00:00+00:00,Slovakia,Super Liga,Dunajska Streda,away,Slovan Bratislava,1.62,1.352,0.8021,1.23,-0.0134,0.739,1.65,0.2193,0.4965,2.99,0.4845,score,-0.0134,no,,3-0,0,yes,lost,lost,lost,settled
+2026-12-13,1560102,2026-12-13T17:00:00+00:00,Czech-Republic,Czech Liga,Slavia Praha,home,Slovan Liberec,1.674,0.933,0.8125,1.06,-0.1387,0.8455,1.12,-0.053,0.61,1.51,-0.0789,dc,-0.053,no,1X,1-2,1,no,won,lost,lost,settled
+2026-12-13,1560102,2026-12-13T17:00:00+00:00,Czech-Republic,Czech Liga,Slovan Liberec,away,Slavia Praha,0.933,1.674,0.6066,1.51,-0.084,0.39,2.38,-0.0718,0.1545,5.45,-0.158,score,-0.084,no,,1-2,2,no,won,won,won,settled
+2026-12-13,1593380,2026-12-13T17:00:00+00:00,Greece,Super League 1,AEK Athens FC,home,Volos NFC,2.422,0.676,0.9113,1.02,-0.0705,0.9723,1.02,-0.0083,0.8907,1.12,-0.0024,win,-0.0024,no,1,4-0,4,yes,won,won,won,settled
+2026-12-13,1593380,2026-12-13T17:00:00+00:00,Greece,Super League 1,Volos NFC,away,AEK Athens FC,0.676,2.422,0.4914,2.06,0.0123,0.1093,5.8,-0.3661,0.0277,18.35,-0.4917,,,no,,4-0,0,yes,lost,lost,lost,settled
+2026-12-13,1603636,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Apollon Limassol,home,Aris,1.77,1.328,0.8297,1.25,0.0371,0.7296,1.5,0.0944,0.5124,2.7,0.3835,dc,0.0944,yes,,1-2,1,no,won,lost,lost,settled
+2026-12-13,1603636,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Aris,away,Apollon Limassol,1.328,1.77,0.735,1.19,-0.1254,0.4876,1.4,-0.3174,0.2704,2.4,-0.351,score,-0.1254,no,,1-2,2,no,won,won,won,settled
+2026-12-13,1603637,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Nea Salamis,home,Olympiakos,1.52,1.279,0.7813,1.21,-0.0546,0.6773,1.3,-0.1195,0.4331,2.15,-0.0688,score,-0.0546,no,,3-1,3,no,won,won,won,settled
+2026-12-13,1603637,2026-12-13T17:00:00+00:00,Cyprus,1. Division,Olympiakos,away,Nea Salamis,1.279,1.52,0.7217,1.36,-0.0185,0.5669,1.62,-0.0816,0.3227,3.1,0.0004,score,-0.0185,no,,3-1,1,no,won,lost,lost,settled
+2026-12-13,1641250,2026-12-13T17:00:00+00:00,Morocco,Botola 2,Yacoub El Mansour,home,Chabab Atl. Khenifra,1.338,0.799,0.7376,1.14,-0.1591,0.7929,1.1,-0.1278,0.523,1.57,-0.1789,dc,-0.1278,no,,2-1,2,no,won,won,won,settled
+2026-12-13,1641250,2026-12-13T17:00:00+00:00,Morocco,Botola 2,Chabab Atl. Khenifra,away,Yacoub El Mansour,0.799,1.338,0.5502,1.87,0.0289,0.477,2.16,0.0303,0.2071,5.88,0.2177,score,0.0289,no,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1648055,2026-12-13T17:00:00+00:00,Denmark,DBU Pokalen,FC Midtjylland,home,FC Copenhagen,1.486,1.597,0.7737,1.21,-0.0638,0.5696,1.29,-0.2652,0.3212,2.15,-0.3094,score,-0.0638,no,1X,3-0,3,no,won,won,won,settled
+2026-12-13,1648055,2026-12-13T17:00:00+00:00,Denmark,DBU Pokalen,FC Copenhagen,away,FC Midtjylland,1.597,1.486,0.7975,1.38,0.1005,0.6788,1.65,0.12,0.4304,3.3,0.4203,dc,0.12,yes,,3-0,0,no,lost,lost,lost,settled
+2026-12-13,1653512,2026-12-13T17:00:00+00:00,Costa-Rica,Primera División,CS Cartagines,home,Sporting San Jose,1.735,1.239,0.8236,1.16,-0.0446,0.749,1.22,-0.0862,0.5289,2.0,0.0578,win,0.0578,yes,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1653512,2026-12-13T17:00:00+00:00,Costa-Rica,Primera División,Sporting San Jose,away,CS Cartagines,1.239,1.735,0.7103,1.38,-0.0198,0.4711,1.71,-0.1944,0.251,3.6,-0.0964,score,-0.0198,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1653686,2026-12-13T17:00:00+00:00,Costa-Rica,Liga de Ascenso,ADR Jicaral,home,AD Sarchí,1.801,0.891,0.8349,1.07,-0.1067,0.8714,1.13,-0.0153,0.6646,1.57,0.0434,win,0.0434,no,,3-0,3,yes,won,won,won,settled
+2026-12-13,1653686,2026-12-13T17:00:00+00:00,Costa-Rica,Liga de Ascenso,AD Sarchí,away,ADR Jicaral,0.891,1.801,0.5898,1.57,-0.074,0.3354,2.2,-0.2621,0.1286,5.0,-0.357,score,-0.074,no,,3-0,0,yes,lost,lost,lost,settled
+2026-12-13,1656434,2026-12-13T17:00:00+00:00,Senegal,Ligue 1,Jaraaf,home,DSC,1.176,0.593,0.6915,1.31,-0.0941,0.8703,1.14,-0.0079,0.5959,1.91,0.1382,win,0.1382,yes,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1656434,2026-12-13T17:00:00+00:00,Senegal,Ligue 1,DSC,away,Jaraaf,0.593,1.176,0.4473,1.85,-0.1725,0.4041,1.71,-0.309,0.1297,4.45,-0.4228,,,no,,0-0,0,no,lost,won,lost,settled
+2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Real Avilés,home,Mérida AD,1.772,1.354,0.83,1.17,-0.0289,0.7112,1.42,0.0099,0.4987,2.45,0.2218,dc,0.0099,no,1X,0-1,0,no,lost,lost,lost,settled
+2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Mérida AD,away,Real Avilés,1.354,1.772,0.7418,1.17,-0.1321,0.5013,1.44,-0.2781,0.2888,2.44,-0.2953,score,-0.1321,no,,0-1,1,no,won,won,won,settled
+2026-12-13,1558704,2026-12-13T17:30:00+00:00,Belgium,Jupiler Pro League,KV Mechelen,home,Union St. Gilloise,1.109,2.251,0.6701,1.59,0.0655,0.1904,2.8,-0.4669,0.0724,7.0,-0.4932,score,0.0655,yes,,0-4,0,no,lost,lost,lost,settled
+2026-12-13,1558704,2026-12-13T17:30:00+00:00,Belgium,Jupiler Pro League,Union St. Gilloise,away,KV Mechelen,2.251,1.109,0.8947,1.05,-0.0606,0.9276,1.1,0.0204,0.8096,1.4,0.1334,win,0.1334,yes,2,0-4,4,no,won,won,won,settled
+2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Cordoba,home,Castellón,1.225,1.493,0.7062,1.17,-0.1737,0.4417,1.53,-0.3242,0.2052,2.61,-0.4644,score,-0.1737,no,1X,1-4,1,no,won,lost,lost,settled
+2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Castellón,away,Cordoba,1.493,1.225,0.7753,1.15,-0.1084,0.7948,1.44,0.1445,0.5583,2.4,0.3399,dc,0.1445,yes,,1-4,4,no,won,won,won,settled
+2026-12-13,1570066,2026-12-13T17:30:00+00:00,Spain,Segunda División,Mallorca,home,Burgos,1.298,0.925,0.7269,1.17,-0.1495,0.7721,1.14,-0.1198,0.4648,1.62,-0.247,dc,-0.1198,no,,1-0,1,yes,won,won,won,settled
+2026-12-13,1570066,2026-12-13T17:30:00+00:00,Spain,Segunda División,Burgos,away,Mallorca,0.925,1.298,0.6035,1.77,0.0682,0.5352,2.21,0.1828,0.2279,5.7,0.299,dc,0.1828,yes,,1-0,0,yes,lost,lost,lost,settled
+2026-12-13,1570491,2026-12-13T17:30:00+00:00,Spain,La Liga,Real Sociedad,home,Getafe,1.735,1.08,0.8236,1.1,-0.094,0.8211,1.13,-0.0722,0.5962,1.55,-0.0759,dc,-0.0722,no,,2-0,2,yes,won,won,won,settled
+2026-12-13,1570491,2026-12-13T17:30:00+00:00,Spain,La Liga,Getafe,away,Real Sociedad,1.08,1.735,0.6604,1.58,0.0434,0.4038,2.48,0.0014,0.1789,6.06,0.0841,score,0.0434,no,,2-0,0,yes,lost,lost,lost,settled
+2026-12-13,1573666,2026-12-13T17:30:00+00:00,Spain,Primera División Femenina,Edf Logrono W,home,Deportivo de La Coruña W,1.552,1.149,0.7882,1.17,-0.0778,0.7584,1.3,-0.0141,0.5043,2.15,0.0842,win,0.0842,yes,,2-2,2,no,won,won,lost,settled
+2026-12-13,1573666,2026-12-13T17:30:00+00:00,Spain,Primera División Femenina,Deportivo de La Coruña W,away,Edf Logrono W,1.149,1.552,0.683,1.3,-0.1121,0.4957,1.57,-0.2218,0.2416,3.0,-0.2752,score,-0.1121,no,,2-2,2,no,won,won,lost,settled
+2026-12-13,1593188,2026-12-13T17:30:00+00:00,Germany,Frauen Bundesliga,Stuttgart W,home,RB Leipzig W,1.669,1.761,0.8116,1.19,-0.0342,0.5246,1.53,-0.1974,0.3022,2.75,-0.1689,score,-0.0342,no,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1593188,2026-12-13T17:30:00+00:00,Germany,Frauen Bundesliga,RB Leipzig W,away,Stuttgart W,1.761,1.669,0.8281,1.13,-0.0642,0.6978,1.36,-0.051,0.4754,2.2,0.0459,dc,-0.051,no,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1593386,2026-12-13T17:30:00+00:00,Greece,Super League 1,PAOK,home,Panathinaikos,1.315,1.297,0.7315,1.27,-0.071,0.5613,1.48,-0.1693,0.2972,2.7,-0.1976,score,-0.071,no,,1-2,1,yes,won,lost,lost,settled
+2026-12-13,1593386,2026-12-13T17:30:00+00:00,Greece,Super League 1,Panathinaikos,away,PAOK,1.297,1.315,0.7266,1.23,-0.1063,0.7028,1.42,-0.002,0.4387,2.5,0.0967,dc,-0.002,no,,1-2,2,yes,won,won,won,settled
+2026-12-13,1575571,2026-12-13T18:00:00+00:00,Portugal,Primeira Liga,Vitória SC,home,Alverca,1.274,1.147,0.7203,1.19,-0.1428,0.6623,1.25,-0.1721,0.3751,1.95,-0.2686,score,-0.1428,no,,2-1,2,yes,won,won,won,settled
+2026-12-13,1575571,2026-12-13T18:00:00+00:00,Portugal,Primeira Liga,Alverca,away,Vitória SC,1.147,1.274,0.6824,1.4,-0.0446,0.6249,1.81,0.1311,0.3377,3.75,0.2664,dc,0.1311,yes,,2-1,1,yes,won,lost,lost,settled
+2026-12-13,1651759,2026-12-13T18:00:00+00:00,Morocco,Botola Pro,Wydad AC,home,Maghreb Fès,0.942,0.995,0.6102,1.33,-0.1884,0.6233,1.28,-0.2022,0.2926,2.25,-0.3416,score,-0.1884,no,,0-0,0,yes,lost,won,lost,settled
+2026-12-13,1651759,2026-12-13T18:00:00+00:00,Morocco,Botola Pro,Maghreb Fès,away,Wydad AC,0.995,0.942,0.6303,1.52,-0.0419,0.7074,1.53,0.0823,0.3767,3.25,0.2243,dc,0.0823,yes,,0-0,0,yes,lost,won,lost,settled
+2026-12-13,1558702,2026-12-13T18:15:00+00:00,Belgium,Jupiler Pro League,Gent,home,St. Truiden,1.613,1.335,0.8007,1.17,-0.0632,0.6868,1.36,-0.066,0.4462,2.25,0.0039,score,-0.0632,no,,2-2,2,yes,won,won,lost,settled
+2026-12-13,1558702,2026-12-13T18:15:00+00:00,Belgium,Jupiler Pro League,St. Truiden,away,Gent,1.335,1.613,0.7368,1.27,-0.0643,0.5538,1.6,-0.1139,0.3132,2.9,-0.0917,score,-0.0643,no,,2-2,2,yes,won,won,lost,settled
+2026-12-13,1559223,2026-12-13T18:15:00+00:00,Belgium,Challenger Pro League,Lokeren-Temse,home,Club Brugge II,2.139,1.496,0.8822,1.02,-0.1002,0.7738,1.15,-0.1101,0.5907,1.53,-0.0962,win,-0.0962,no,,1-0,1,no,won,won,won,settled
+2026-12-13,1559223,2026-12-13T18:15:00+00:00,Belgium,Challenger Pro League,Club Brugge II,away,Lokeren-Temse,1.496,2.139,0.776,1.31,0.0166,0.4093,2.27,-0.0709,0.2262,4.75,0.0745,score,0.0166,no,,1-0,0,no,lost,lost,lost,settled
+2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Rapid,home,Uta Arad,1.803,0.816,0.8352,1.11,-0.0729,0.8893,1.17,0.0405,0.6938,1.71,0.1864,win,0.1864,yes,1,2-2,2,no,won,won,lost,settled
+2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Uta Arad,away,Rapid,0.816,1.803,0.5578,1.48,-0.1745,0.3062,2.04,-0.3754,0.1107,4.5,-0.5018,score,-0.1745,no,,2-2,2,no,won,won,lost,settled
+2026-12-13,1575255,2026-12-13T18:30:00+00:00,Germany,Bundesliga,Werder Bremen,home,Bayer Leverkusen,1.864,1.763,0.8449,1.2,0.0139,0.5826,1.93,0.1244,0.3715,3.64,0.3523,dc,0.1244,yes,,0-3,0,yes,lost,lost,lost,settled
+2026-12-13,1575255,2026-12-13T18:30:00+00:00,Germany,Bundesliga,Bayer Leverkusen,away,Werder Bremen,1.763,1.864,0.8285,1.06,-0.1218,0.6285,1.29,-0.1892,0.4174,1.89,-0.2111,score,-0.1218,no,,0-3,3,yes,won,won,won,settled
+2026-12-13,1584105,2026-12-13T18:30:00+00:00,Germany,3. Liga,Hansa Rostock,home,Verl,1.992,1.427,0.8636,1.03,-0.1105,0.7525,1.16,-0.1271,0.5461,1.57,-0.1426,score,-0.1105,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1584105,2026-12-13T18:30:00+00:00,Germany,3. Liga,Verl,away,Hansa Rostock,1.427,1.992,0.76,1.31,-0.0044,0.4539,2.2,-0.0014,0.2475,4.33,0.0717,score,-0.0044,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1601659,2026-12-13T18:30:00+00:00,Italy,Serie B,Modena,home,Catanzaro,1.807,0.939,0.8359,1.08,-0.0972,0.8597,1.12,-0.0371,0.6585,1.52,0.0009,win,0.0009,no,,1-0,1,yes,won,won,won,settled
+2026-12-13,1601659,2026-12-13T18:30:00+00:00,Italy,Serie B,Catanzaro,away,Modena,0.939,1.807,0.609,1.55,-0.0561,0.3415,2.46,-0.1599,0.1403,5.9,-0.1722,score,-0.0561,no,,1-0,0,yes,lost,lost,lost,settled
+2026-12-13,1552252,2026-12-13T19:00:00+00:00,Netherlands,Eredivisie,Ajax,home,Cambuur,2.409,1.395,0.9101,1.03,-0.0626,0.8609,1.1,-0.053,0.71,1.32,-0.0628,dc,-0.053,no,,2-1,2,yes,won,won,won,settled
+2026-12-13,1552252,2026-12-13T19:00:00+00:00,Netherlands,Eredivisie,Cambuur,away,Ajax,1.395,2.409,0.7522,1.36,0.023,0.29,3.25,-0.0575,0.1391,7.75,0.078,score,0.023,no,,2-1,1,yes,won,lost,lost,settled
+2026-12-13,1557510,2026-12-13T19:00:00+00:00,England,Premier League,Crystal Palace,home,Manchester United,1.645,1.779,0.807,1.22,-0.0155,0.5134,1.72,-0.117,0.3078,3.18,-0.0212,score,-0.0155,no,,2-1,2,no,won,won,won,settled
+2026-12-13,1557510,2026-12-13T19:00:00+00:00,England,Premier League,Manchester United,away,Crystal Palace,1.779,1.645,0.8312,1.12,-0.0691,0.6922,1.35,-0.0655,0.4866,2.1,0.0219,dc,-0.0655,no,,2-1,1,no,won,lost,lost,settled
+2026-12-13,1639815,2026-12-13T19:00:00+00:00,Ecuador,Liga Pro,Independiente del Valle,home,Barcelona SC,1.785,1.009,0.8322,1.04,-0.1345,0.8308,1.08,-0.1027,0.6246,1.33,-0.1693,dc,-0.1027,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1639815,2026-12-13T19:00:00+00:00,Ecuador,Liga Pro,Barcelona SC,away,Independiente del Valle,1.009,1.785,0.6354,1.54,-0.0215,0.3754,2.9,0.0887,0.1692,7.0,0.1844,score,-0.0215,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1571250,2026-12-13T19:30:00+00:00,Spain,Primera División RFEF - Group 2,Hércules,home,Ibiza,1.264,1.27,0.7175,1.26,-0.0959,0.5703,1.34,-0.2358,0.3115,2.38,-0.2586,score,-0.0959,no,,2-0,2,no,won,won,won,settled
+2026-12-13,1571250,2026-12-13T19:30:00+00:00,Spain,Primera División RFEF - Group 2,Ibiza,away,Hércules,1.27,1.264,0.7192,1.33,-0.0435,0.6885,1.5,0.0328,0.4297,2.8,0.2032,dc,0.0328,no,,2-0,0,no,lost,lost,lost,settled
+2026-12-13,1550234,2026-12-13T19:45:00+00:00,Italy,Serie A,Napoli,home,AC Milan,1.349,1.285,0.7405,1.19,-0.1188,0.635,1.35,-0.1427,0.3721,2.25,-0.1628,score,-0.1188,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1550234,2026-12-13T19:45:00+00:00,Italy,Serie A,AC Milan,away,Napoli,1.285,1.349,0.7233,1.29,-0.0669,0.6279,1.64,0.0298,0.365,3.2,0.168,dc,0.0298,no,,1-1,1,no,won,won,lost,settled
+2026-12-13,1552854,2026-12-13T19:45:00+00:00,France,Ligue 1,Lyon,home,Marseille,1.61,1.319,0.8001,1.17,-0.0639,0.6837,1.33,-0.0907,0.4419,2.2,-0.0278,score,-0.0639,no,,1-2,1,no,won,lost,lost,settled
+2026-12-13,1552854,2026-12-13T19:45:00+00:00,France,Ligue 1,Marseille,away,Lyon,1.319,1.61,0.7326,1.31,-0.0403,0.5581,1.67,-0.068,0.3163,3.25,0.028,score,-0.0403,no,,1-2,2,no,won,won,won,settled
+2026-12-13,1570068,2026-12-13T20:00:00+00:00,Spain,Segunda División,Valladolid,home,Tenerife,1.496,1.209,0.776,1.17,-0.0921,0.6907,1.19,-0.1781,0.4369,1.8,-0.2136,score,-0.0921,no,,2-1,2,yes,won,won,won,settled
+2026-12-13,1570068,2026-12-13T20:00:00+00:00,Spain,Segunda División,Tenerife,away,Valladolid,1.209,1.496,0.7015,1.53,0.0733,0.5631,1.94,0.0924,0.3093,4.3,0.33,dc,0.0924,yes,,2-1,1,yes,won,lost,lost,settled
+2026-12-13,1570490,2026-12-13T20:00:00+00:00,Spain,La Liga,Real Madrid,home,Osasuna,2.345,0.864,0.9042,1.02,-0.0777,0.9437,1.02,-0.0374,0.8303,1.12,-0.0701,dc,-0.0374,no,1X,5-0,5,no,won,won,won,settled
+2026-12-13,1570490,2026-12-13T20:00:00+00:00,Spain,La Liga,Osasuna,away,Real Madrid,0.864,2.345,0.5785,1.84,0.0644,0.1697,6.33,0.0742,0.0563,20.0,0.126,score,0.0644,yes,,5-0,0,no,lost,lost,lost,settled
+2026-12-13,1651760,2026-12-13T20:00:00+00:00,Morocco,Botola Pro,UTS Rabat,home,FAR Rabat,1.05,0.98,0.6501,1.59,0.0337,0.6773,1.9,0.2869,0.3606,4.2,0.5145,score,0.0337,no,,0-1,0,no,lost,lost,lost,settled
+2026-12-13,1651760,2026-12-13T20:00:00+00:00,Morocco,Botola Pro,FAR Rabat,away,UTS Rabat,0.98,1.05,0.6247,1.15,-0.2816,0.6394,1.17,-0.2519,0.3227,1.78,-0.4256,dc,-0.2519,no,,0-1,1,no,won,won,won,settled
+2026-12-13,1654206,2026-12-13T20:00:00+00:00,Bolivia,Primera División,Real Potosí,home,Always Ready,1.337,1.215,0.7374,1.52,0.1208,0.6348,2.9,0.8409,0.3212,6.58,1.1135,score,0.1208,yes,,1-3,1,yes,won,lost,lost,settled
+2026-12-13,1654206,2026-12-13T20:00:00+00:00,Bolivia,Primera División,Always Ready,away,Real Potosí,1.215,1.337,0.7033,1.04,-0.2686,0.6788,1.1,-0.2533,0.3652,1.36,-0.5033,dc,-0.2533,no,,1-3,3,yes,won,won,won,settled
+2026-12-13,1654207,2026-12-13T20:00:00+00:00,Bolivia,Primera División,San Antonio Bulo Bulo,home,Bolívar,1.304,1.711,0.7286,1.59,0.1585,0.3701,4.0,0.4804,0.1614,11.0,0.7754,score,0.1585,yes,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1654207,2026-12-13T20:00:00+00:00,Bolivia,Primera División,Bolívar,away,San Antonio Bulo Bulo,1.711,1.304,0.8193,1.02,-0.1643,0.8386,1.05,-0.1195,0.6299,1.18,-0.2567,dc,-0.1195,no,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1655338,2026-12-13T20:00:00+00:00,Peru,Segunda División,Deportiva Agropecuaria,home,Carlos A. Mannucci,1.282,0.9,0.7225,1.24,-0.1041,0.7142,1.29,-0.0787,0.4019,2.12,-0.148,dc,-0.0787,no,,0-2,0,yes,lost,lost,lost,settled
+2026-12-13,1655338,2026-12-13T20:00:00+00:00,Peru,Segunda División,Carlos A. Mannucci,away,Deportiva Agropecuaria,0.9,1.282,0.5934,1.38,-0.1811,0.5981,1.53,-0.0849,0.2858,3.06,-0.1255,dc,-0.0849,no,,0-2,2,yes,won,won,won,settled
+2026-12-13,1655355,2026-12-13T20:00:00+00:00,Jamaica,Premier League,Tivoli Gardens,home,Portmore United,1.286,1.666,0.7236,1.42,0.0275,0.4307,1.96,-0.1558,0.2162,4.35,-0.0595,score,0.0275,no,,1-2,1,no,won,lost,lost,settled
+2026-12-13,1655355,2026-12-13T20:00:00+00:00,Jamaica,Premier League,Portmore United,away,Tivoli Gardens,1.666,1.286,0.811,1.09,-0.116,0.7838,1.15,-0.0986,0.5693,1.7,-0.0322,win,-0.0322,no,,1-2,2,no,won,won,won,settled
+2026-12-13,1575567,2026-12-13T20:30:00+00:00,Portugal,Primeira Liga,FC Porto,home,Estrela,2.138,0.889,0.8821,1.04,-0.0826,0.9292,1.02,-0.0522,0.7945,1.14,-0.0943,dc,-0.0522,no,1,3-2,3,no,won,won,won,settled
+2026-12-13,1575567,2026-12-13T20:30:00+00:00,Portugal,Primeira Liga,Estrela,away,FC Porto,0.889,2.138,0.5889,2.17,0.2779,0.2055,5.5,0.1302,0.0708,17.5,0.239,,,no,,3-2,2,no,won,lost,lost,settled
+2026-12-13,1656653,2026-12-13T21:00:00+00:00,Chile,Copa Chile,Colo Colo,home,Universidad de Chile,2.079,1.311,0.8749,1.24,0.0849,0.7408,1.35,0.0001,0.5312,2.3,0.2218,win,0.2218,yes,1X,1-1,1,yes,won,won,lost,settled
+2026-12-13,1656653,2026-12-13T21:00:00+00:00,Chile,Copa Chile,Universidad de Chile,away,Colo Colo,1.311,2.079,0.7304,1.33,-0.0286,0.4688,1.55,-0.2734,0.2592,2.95,-0.2354,score,-0.0286,no,,1-1,1,yes,won,won,lost,settled
+2026-12-13,1639816,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,Macara,home,Aucas,1.628,0.988,0.8037,1.43,0.1493,0.8082,1.83,0.479,0.5784,3.7,1.1401,score,0.1493,yes,,0-3,0,yes,lost,lost,lost,settled
+2026-12-13,1639816,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,Aucas,away,Macara,0.988,1.628,0.6277,1.19,-0.253,0.4216,1.22,-0.4856,0.1918,1.91,-0.6337,score,-0.253,no,,0-3,3,yes,won,won,won,settled
+2026-12-13,1639817,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,Universidad Catolica,home,LDU de Quito,1.319,0.919,0.7326,1.33,-0.0256,0.7607,1.91,0.4529,0.4702,3.4,0.5987,score,-0.0256,no,,1-2,1,yes,won,lost,lost,settled
+2026-12-13,1639817,2026-12-13T21:30:00+00:00,Ecuador,Liga Pro,LDU de Quito,away,Universidad Catolica,0.919,1.319,0.6011,1.12,-0.3268,0.5298,1.25,-0.3377,0.2393,1.87,-0.5525,score,-0.3268,no,,1-2,2,yes,won,won,won,settled
+2026-12-14,1654581,2026-12-14T02:07:00+00:00,Mexico,Liga MX,Guadalajara Chivas,home,Cruz Azul,1.757,1.293,0.8274,1.21,0.0012,0.74,1.29,-0.0454,0.5114,2.08,0.0637,score,0.0012,no,,,,,,,,pending
+2026-12-14,1654581,2026-12-14T02:07:00+00:00,Mexico,Liga MX,Cruz Azul,away,Guadalajara Chivas,1.293,1.757,0.7256,1.37,-0.0059,0.4886,1.69,-0.1743,0.26,3.4,-0.116,score,-0.0059,no,,,,,,,,pending
+2026-12-14,1622876,2026-12-14T08:30:00+00:00,Indonesia,Liga 1,Persita,home,Bhayangkara FC,1.727,1.28,0.8222,1.14,-0.0627,0.7204,1.31,-0.0563,0.491,2.1,0.0311,dc,-0.0563,no,,,,,,,,pending
+2026-12-14,1622876,2026-12-14T08:30:00+00:00,Indonesia,Liga 1,Bhayangkara FC,away,Persita,1.28,1.727,0.722,1.25,-0.0975,0.509,1.6,-0.1856,0.2796,3.0,-0.1612,score,-0.0975,no,,,,,,,,pending
+2026-12-14,1622877,2026-12-14T08:30:00+00:00,Indonesia,Liga 1,PSIM Yogyakarta,home,Arema FC,1.5,1.47,0.7769,1.12,-0.1299,0.568,1.27,-0.2786,0.3286,1.98,-0.3494,score,-0.1299,no,,,,,,,,pending
+2026-12-14,1622877,2026-12-14T08:30:00+00:00,Indonesia,Liga 1,Arema FC,away,PSIM Yogyakarta,1.47,1.5,0.7701,1.28,-0.0143,0.6714,1.71,0.1481,0.432,3.25,0.404,score,-0.0143,no,,,,,,,,pending
+2026-12-14,1654612,2026-12-14T10:00:00+00:00,Kenya,Super League,Soy United,home,Gucha Stars,1.096,0.558,0.6658,1.16,-0.2277,0.8601,1.11,-0.0453,0.5058,1.62,-0.1806,dc,-0.0453,no,,,,,,,,pending
+2026-12-14,1654612,2026-12-14T10:00:00+00:00,Kenya,Super League,Gucha Stars,away,Soy United,0.558,1.096,0.4276,1.81,-0.226,0.4942,2.02,-0.0017,0.1399,5.22,-0.2697,,,no,,,,,,,,pending
+2026-12-14,1581586,2026-12-14T10:30:00+00:00,Armenia,Premier League,Van,home,Alashkert,0.973,1.875,0.6221,1.72,0.07,0.2446,3.0,-0.2662,0.0871,8.0,-0.3032,score,0.07,yes,,,,,,,,pending
+2026-12-14,1581586,2026-12-14T10:30:00+00:00,Armenia,Premier League,Alashkert,away,Van,1.875,0.973,0.8466,1.01,-0.1449,0.9129,1.06,-0.0323,0.7554,1.29,-0.0255,dc,-0.0323,no,,,,,,,,pending
+2026-12-14,1565557,2026-12-14T11:00:00+00:00,Ukraine,Premier League,Obolon'-Brovar,home,Epitsentr Dunayivtsi,1.218,1.179,0.7042,1.49,0.0493,0.6261,1.67,0.0456,0.3412,3.5,0.1942,score,0.0493,no,,,,,,,,pending
+2026-12-14,1565557,2026-12-14T11:00:00+00:00,Ukraine,Premier League,Epitsentr Dunayivtsi,away,Obolon'-Brovar,1.179,1.218,0.6924,1.26,-0.1276,0.6588,1.26,-0.1699,0.3739,2.1,-0.2148,score,-0.1276,no,,,,,,,,pending
+2026-12-14,1581581,2026-12-14T11:00:00+00:00,Armenia,Premier League,Ararat-Armenia,home,Ararat,2.029,0.802,0.8685,1.02,-0.1141,0.9302,1.05,-0.0233,0.7823,1.24,-0.0299,dc,-0.0233,no,1,,,,,,,pending
+2026-12-14,1581581,2026-12-14T11:00:00+00:00,Armenia,Premier League,Ararat,away,Ararat-Armenia,0.802,2.029,0.5516,1.86,0.026,0.2177,3.33,-0.2751,0.0698,9.1,-0.3648,score,0.026,no,,,,,,,,pending
+2026-12-14,1554241,2026-12-14T12:00:00+00:00,Serbia,Prva Liga,Loznica,home,Metalac GM,1.414,1.143,0.7568,,,0.6839,1.3,-0.1109,0.4232,2.01,-0.1494,dc,-0.1109,no,,,,,,,,pending
+2026-12-14,1554241,2026-12-14T12:00:00+00:00,Serbia,Prva Liga,Metalac GM,away,Loznica,1.143,1.414,0.6811,,,0.5768,1.67,-0.0367,0.3161,3.2,0.0115,dc,-0.0367,no,,,,,,,,pending
+2026-12-14,1602780,2026-12-14T12:00:00+00:00,Thailand,Thai League 2,Police Tero,home,Chiangmai United,1.581,1.383,0.7942,1.17,-0.0708,0.6362,1.36,-0.1348,0.396,2.3,-0.0892,score,-0.0708,no,,,,,,,,pending
+2026-12-14,1602780,2026-12-14T12:00:00+00:00,Thailand,Thai League 2,Chiangmai United,away,Police Tero,1.383,1.581,0.7492,1.24,-0.071,0.604,1.5,-0.094,0.3638,2.73,-0.0068,score,-0.071,no,,,,,,,,pending
+2026-12-14,1622878,2026-12-14T12:00:00+00:00,Indonesia,Liga 1,Persib Bandung,home,PSS Sleman,2.206,1.075,0.8899,,,0.8936,1.04,-0.0707,0.7477,1.19,-0.1102,dc,-0.0707,no,,,,,,,,pending
+2026-12-14,1622878,2026-12-14T12:00:00+00:00,Indonesia,Liga 1,PSS Sleman,away,Persib Bandung,1.075,2.206,0.6587,1.62,0.0671,0.2523,3.85,-0.0286,0.1064,10.12,0.0768,score,0.0671,yes,,,,,,,,pending
+2026-12-14,1622879,2026-12-14T12:00:00+00:00,Indonesia,Liga 1,Persik Kediri,home,Persijap,1.644,1.08,0.8068,1.02,-0.1771,0.7891,1.06,-0.1636,0.5464,1.35,-0.2624,dc,-0.1636,no,,,,,,,,pending
+2026-12-14,1622879,2026-12-14T12:00:00+00:00,Indonesia,Liga 1,Persijap,away,Persik Kediri,1.08,1.644,0.6604,1.66,0.0963,0.4536,2.88,0.3064,0.2109,7.1,0.4974,score,0.0963,yes,,,,,,,,pending
+2026-12-14,1604098,2026-12-14T12:15:00+00:00,Saudi-Arabia,Division 1,Al Saqer,home,Al Zulfi,1.091,1.219,0.6641,1.38,-0.0835,0.569,1.55,-0.1181,0.2616,3.21,-0.1603,score,-0.0835,no,,,,,,,,pending
+2026-12-14,1604098,2026-12-14T12:15:00+00:00,Saudi-Arabia,Division 1,Al Zulfi,away,Al Saqer,1.219,1.091,0.7045,1.23,-0.1335,0.7384,1.25,-0.077,0.431,2.13,-0.082,dc,-0.077,no,,,,,,,,pending
+2026-12-14,1642096,2026-12-14T12:15:00+00:00,Lebanon,Premier League,Tripoli SC,home,Al Nejmeh,0.952,1.634,0.614,1.85,0.1359,0.2946,2.8,-0.1751,0.1095,7.5,-0.1787,,,no,,,,,,,,pending
+2026-12-14,1642096,2026-12-14T12:15:00+00:00,Lebanon,Premier League,Al Nejmeh,away,Tripoli SC,1.634,0.952,0.8049,1.05,-0.1549,0.8905,1.06,-0.0561,0.7054,1.33,-0.0618,dc,-0.0561,no,,,,,,,,pending
+2026-12-14,1604095,2026-12-14T12:20:00+00:00,Saudi-Arabia,Division 1,Al Taee,home,Al Najma,1.259,1.712,0.7161,1.51,0.0813,0.4102,2.2,-0.0976,0.1968,4.9,-0.0357,score,0.0813,yes,,,,,,,,pending
+2026-12-14,1604095,2026-12-14T12:20:00+00:00,Saudi-Arabia,Division 1,Al Najma,away,Al Taee,1.712,1.259,0.8195,1.09,-0.1067,0.8032,1.13,-0.0924,0.5898,1.57,-0.074,dc,-0.0924,no,,,,,,,,pending
+2026-12-14,1641377,2026-12-14T12:30:00+00:00,Ethiopia,Premier League,Ethiopian Medhin,home,Hadiya Hosaena,0.971,0.919,0.6213,1.33,-0.1737,0.6757,1.25,-0.1554,0.3638,2.22,-0.1924,dc,-0.1554,no,,,,,,,,pending
+2026-12-14,1641377,2026-12-14T12:30:00+00:00,Ethiopia,Premier League,Hadiya Hosaena,away,Ethiopian Medhin,0.919,0.971,0.6011,1.53,-0.0803,0.6362,1.54,-0.0203,0.3243,3.38,0.0961,dc,-0.0203,no,,,,,,,,pending
+2026-12-14,1601956,2026-12-14T13:00:00+00:00,Azerbaijan,Premyer Liqa,Turan,home,Araz,1.703,0.946,0.8179,1.01,-0.1739,0.8639,1.06,-0.0843,0.6577,1.3,-0.145,dc,-0.0843,no,1,,,,,,,pending
+2026-12-14,1601956,2026-12-14T13:00:00+00:00,Azerbaijan,Premyer Liqa,Araz,away,Turan,0.946,1.703,0.6117,1.76,0.0766,0.3423,3.05,0.044,0.1361,8.75,0.1909,score,0.0766,yes,,,,,,,,pending
+2026-12-14,1635362,2026-12-14T13:00:00+00:00,Uganda,Premier League,Kataka,home,Ntugasaze,2.022,1.193,0.8676,1.09,-0.0543,0.8205,1.2,-0.0154,0.6519,1.8,0.1734,dc,-0.0154,no,,,,,,,,pending
+2026-12-14,1635362,2026-12-14T13:00:00+00:00,Uganda,Premier League,Ntugasaze,away,Kataka,1.193,2.022,0.6967,1.34,-0.0664,0.3481,1.82,-0.3665,0.1795,3.71,-0.3341,score,-0.0664,no,,,,,,,,pending
+2026-12-14,1637016,2026-12-14T13:00:00+00:00,Greece,Super League 2,Anagennisi Karditsas,home,Nestos Chrisoupolis,0.965,0.981,0.619,1.21,-0.251,0.5917,1.16,-0.3136,0.2581,1.8,-0.5354,score,-0.251,no,,,,,,,,pending
+2026-12-14,1637016,2026-12-14T13:00:00+00:00,Greece,Super League 2,Nestos Chrisoupolis,away,Anagennisi Karditsas,0.981,0.965,0.6251,1.6,0.0002,0.7419,1.83,0.3577,0.4083,4.42,0.8047,score,0.0002,no,,,,,,,,pending
+2026-12-14,1639679,2026-12-14T13:00:00+00:00,Iran,Persian Gulf Pro League,Sanat Naft,home,Gol Gohar,0.981,0.929,0.6251,,,0.6101,1.55,-0.0543,0.2918,3.33,-0.0283,dc,-0.0543,no,,,,,,,,pending
+2026-12-14,1639679,2026-12-14T13:00:00+00:00,Iran,Persian Gulf Pro League,Gol Gohar,away,Sanat Naft,0.929,0.981,0.6051,,,0.7082,1.24,-0.1218,0.3899,2.14,-0.1656,dc,-0.1218,no,,,,,,,,pending
+2026-12-14,1655357,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,AS Gabes,home,US Tataouine,1.308,0.841,0.7296,1.3,-0.0515,0.7413,1.3,-0.0363,0.4456,2.3,0.0249,dc,-0.0363,no,,,,,,,,pending
+2026-12-14,1655357,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,US Tataouine,away,AS Gabes,0.841,1.308,0.5687,1.42,-0.1924,0.5544,1.47,-0.185,0.2587,3.0,-0.2239,dc,-0.185,no,,,,,,,,pending
+2026-12-14,1655360,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,Sfax Railways,home,Mégrine,1.342,0.679,0.7387,1.19,-0.1209,0.8356,1.17,-0.0223,0.5495,1.8,-0.0109,dc,-0.0223,no,,,,,,,,pending
+2026-12-14,1655360,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,Mégrine,away,Sfax Railways,0.679,1.342,0.4929,1.63,-0.1966,0.4505,1.81,-0.1846,0.1644,4.22,-0.3062,,,no,,,,,,,,pending
+2026-12-14,1655361,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,AS Soliman,home,EM Mahdia,1.529,0.684,0.7832,1.1,-0.1385,0.8806,1.06,-0.0666,0.6527,1.44,-0.0601,dc,-0.0666,no,,,,,,,,pending
+2026-12-14,1655361,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,EM Mahdia,away,AS Soliman,0.684,1.529,0.4954,1.96,-0.029,0.3473,2.43,-0.1561,0.1194,6.75,-0.194,,,no,,,,,,,,pending
+2026-12-14,1655362,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,Sporting Ben Arous,home,M'saken,1.25,0.647,0.7135,1.28,-0.0867,0.83,1.22,0.0126,0.5174,2.1,0.0865,dc,0.0126,no,,,,,,,,pending
+2026-12-14,1655362,2026-12-14T13:00:00+00:00,Tunisia,Ligue 2,M'saken,away,Sporting Ben Arous,0.647,1.25,0.4764,1.55,-0.2616,0.4826,1.6,-0.2278,0.17,3.48,-0.4084,,,no,,,,,,,,pending
+2026-12-14,1611475,2026-12-14T14:00:00+00:00,Algeria,Ligue 1,Ben Aknoun,home,MC Alger,1.109,1.036,0.6701,1.8,0.2062,0.5984,1.69,0.0113,0.3039,4.4,0.3372,dc,0.0113,no,,,,,,,,pending
+2026-12-14,1611475,2026-12-14T14:00:00+00:00,Algeria,Ligue 1,MC Alger,away,Ben Aknoun,1.036,1.109,0.6451,1.31,-0.1549,0.6961,1.17,-0.1856,0.4016,1.95,-0.2169,score,-0.1549,no,,,,,,,,pending
+2026-12-14,1642219,2026-12-14T14:00:00+00:00,India,Indian Super League,Kerala Blasters,home,Minerva Punjab,1.249,1.246,0.7132,1.22,-0.1299,0.6177,1.4,-0.1352,0.3427,2.4,-0.1775,score,-0.1299,no,,,,,,,,pending
+2026-12-14,1642219,2026-12-14T14:00:00+00:00,India,Indian Super League,Minerva Punjab,away,Kerala Blasters,1.246,1.249,0.7123,1.24,-0.1167,0.6573,1.47,-0.0338,0.3823,2.62,0.0016,dc,-0.0338,no,,,,,,,,pending
+2026-12-14,1622675,2026-12-14T14:20:00+00:00,Kuwait,Premier League,Al Kuwait,home,Al Fahaheel,2.759,0.898,0.9366,1.02,-0.0447,0.9722,1.02,-0.0084,0.9096,1.1,0.0006,dc,-0.0084,no,1,,,,,,,pending
+2026-12-14,1622675,2026-12-14T14:20:00+00:00,Kuwait,Premier League,Al Fahaheel,away,Al Kuwait,0.898,2.759,0.5926,1.86,0.1022,0.0904,5.9,-0.4666,0.0278,17.0,-0.5274,score,0.1022,yes,,,,,,,,pending
+2026-12-14,1612299,2026-12-14T15:00:00+00:00,Egypt,Premier League,Smouha SC,home,Zamalek SC,0.698,1.102,0.5024,1.57,-0.2112,0.4777,1.62,-0.2261,0.1599,3.6,-0.4244,score,-0.2112,no,,,,,,,,pending
+2026-12-14,1612299,2026-12-14T15:00:00+00:00,Egypt,Premier League,Zamalek SC,away,Smouha SC,1.102,0.698,0.6678,1.28,-0.1452,0.8401,1.25,0.0501,0.5223,2.15,0.1229,dc,0.0501,yes,,,,,,,,pending
+2026-12-14,1612301,2026-12-14T15:00:00+00:00,Egypt,Premier League,Masr,home,Petrojet,1.461,1.182,0.768,1.22,-0.063,0.718,1.25,-0.1025,0.4852,2.05,-0.0053,score,-0.063,no,,,,,,,,pending
+2026-12-14,1612301,2026-12-14T15:00:00+00:00,Egypt,Premier League,Petrojet,away,Masr,1.182,1.461,0.6933,1.45,0.0053,0.5148,1.7,-0.1248,0.282,3.65,0.0293,score,0.0053,no,,,,,,,,pending
+2026-12-14,1628633,2026-12-14T15:00:00+00:00,Nigeria,NPFL,Inter Lagos,home,Rivers United,1.001,1.179,0.6325,1.45,-0.0829,0.3995,1.81,-0.2769,0.1587,4.1,-0.3493,score,-0.0829,no,,,,,,,,pending
+2026-12-14,1628633,2026-12-14T15:00:00+00:00,Nigeria,NPFL,Rivers United,away,Inter Lagos,1.179,1.001,0.6924,1.11,-0.2314,0.8413,1.19,0.0011,0.6005,1.75,0.0509,dc,0.0011,no,,,,,,,,pending
+2026-12-14,1628639,2026-12-14T15:00:00+00:00,Nigeria,NPFL,Shooting Stars,home,Niger Tornadoes,1.667,0.61,0.8112,1.12,-0.0915,0.8882,1.05,-0.0674,0.6713,1.41,-0.0535,dc,-0.0674,no,,,,,,,,pending
+2026-12-14,1628639,2026-12-14T15:00:00+00:00,Nigeria,NPFL,Niger Tornadoes,away,Shooting Stars,0.61,1.667,0.4566,1.96,-0.1051,0.3287,2.46,-0.1914,0.1118,6.9,-0.2286,,,no,,,,,,,,pending
+2026-12-14,1631027,2026-12-14T15:00:00+00:00,Ghana,Division One League,Inter Allies,home,WAFA,1.821,0.875,0.8381,1.1,-0.0781,0.8552,1.08,-0.0764,0.6592,1.57,0.0349,dc,-0.0764,no,,,,,,,,pending
+2026-12-14,1631027,2026-12-14T15:00:00+00:00,Ghana,Division One League,WAFA,away,Inter Allies,0.875,1.821,0.5831,1.61,-0.0612,0.3408,2.1,-0.2843,0.1448,5.15,-0.2543,score,-0.0612,no,,,,,,,,pending
+2026-12-14,1601952,2026-12-14T15:15:00+00:00,Azerbaijan,Premyer Liqa,Neftchi Baku,home,Imisli FK,1.832,0.863,0.8399,1.01,-0.1517,0.9059,1.05,-0.0488,0.7302,1.29,-0.058,dc,-0.0488,no,1,,,,,,,pending
+2026-12-14,1601952,2026-12-14T15:15:00+00:00,Azerbaijan,Premyer Liqa,Imisli FK,away,Neftchi Baku,0.863,1.832,0.5781,1.76,0.0175,0.2698,3.17,-0.1447,0.0941,8.0,-0.2472,score,0.0175,no,,,,,,,,pending
+2026-12-14,1560104,2026-12-14T16:00:00+00:00,Czech-Republic,Czech Liga,Zlin,home,Plzen,1.129,1.962,0.6766,1.5,0.0149,0.2818,2.44,-0.3124,0.118,5.8,-0.3156,score,0.0149,no,,,,,,,,pending
+2026-12-14,1560104,2026-12-14T16:00:00+00:00,Czech-Republic,Czech Liga,Plzen,away,Zlin,1.962,1.129,0.8594,1.05,-0.0976,0.882,1.11,-0.021,0.7182,1.48,0.0629,dc,-0.021,no,,,,,,,,pending
+2026-12-14,1565553,2026-12-14T16:00:00+00:00,Ukraine,Premier League,Karpaty,home,Kryvbas KR,1.772,0.946,0.83,1.02,-0.1534,0.8706,1.08,-0.0598,0.6772,1.4,-0.0519,dc,-0.0598,no,1X,,,,,,,pending
+2026-12-14,1565553,2026-12-14T16:00:00+00:00,Ukraine,Premier League,Kryvbas KR,away,Karpaty,0.946,1.772,0.6117,1.52,-0.0702,0.3228,2.72,-0.122,0.1294,6.5,-0.1589,score,-0.0702,no,,,,,,,,pending
+2026-12-14,1637925,2026-12-14T16:00:00+00:00,Qatar,Qatar Cup,Al Sadd,home,Al-Rayyan SC,1.918,1.693,0.8531,1.1,-0.0616,0.6809,1.51,0.0282,0.4594,2.5,0.1485,dc,0.0282,no,,,,,,,,pending
+2026-12-14,1637925,2026-12-14T16:00:00+00:00,Qatar,Qatar Cup,Al-Rayyan SC,away,Al Sadd,1.693,1.918,0.816,1.08,-0.1187,0.5406,1.44,-0.2215,0.3191,2.2,-0.298,score,-0.1187,no,,,,,,,,pending
+2026-12-14,1648216,2026-12-14T16:00:00+00:00,Bulgaria,Cup,Slavia Sofia,home,CSKA Sofia,0.814,1.124,0.5569,1.81,0.008,0.4992,2.75,0.3728,0.1837,7.5,0.3778,score,0.008,no,,,,,,,,pending
+2026-12-14,1648216,2026-12-14T16:00:00+00:00,Bulgaria,Cup,CSKA Sofia,away,Slavia Sofia,1.124,0.814,0.675,1.06,-0.2845,0.8163,1.08,-0.1184,0.5008,1.4,-0.2989,dc,-0.1184,no,,,,,,,,pending
+2026-12-14,1634799,2026-12-14T16:35:00+00:00,Kuwait,Premier League,Al Sahel,home,Al Jahra,1.33,1.017,0.7355,1.31,-0.0365,0.753,1.36,0.0241,0.4609,2.45,0.1292,dc,0.0241,no,,,,,,,,pending
+2026-12-14,1634799,2026-12-14T16:35:00+00:00,Kuwait,Premier League,Al Jahra,away,Al Sahel,1.017,1.33,0.6383,1.35,-0.1383,0.5391,1.44,-0.2237,0.247,2.8,-0.3084,score,-0.1383,no,,,,,,,,pending
+2026-12-14,1548579,2026-12-14T17:00:00+00:00,Croatia,HNL,NK Lokomotiva Zagreb,home,Dinamo Zagreb,1.168,1.846,0.689,1.65,0.1368,0.3242,3.85,0.2482,0.1409,9.45,0.3315,,,no,,,,,,,,pending
+2026-12-14,1548579,2026-12-14T17:00:00+00:00,Croatia,HNL,Dinamo Zagreb,away,NK Lokomotiva Zagreb,1.846,1.168,0.8421,,,0.8591,1.04,-0.1065,0.6758,1.23,-0.1688,dc,-0.1065,no,X2,,,,,,,pending
+2026-12-14,1555227,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Bnei Yehuda,home,Maccabi Bnei Raina,1.74,1.328,0.8245,1.05,-0.1343,0.7414,1.17,-0.1326,0.5169,1.69,-0.1264,dc,-0.1326,no,1X,,,,,,,pending
+2026-12-14,1555227,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Maccabi Bnei Raina,away,Bnei Yehuda,1.328,1.74,0.735,1.33,-0.0224,0.4831,2.0,-0.0338,0.2586,4.12,0.0654,score,-0.0224,no,,,,,,,,pending
+2026-12-14,1555231,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Maccabi Herzliya,home,Ironi Modi'in,1.53,1.332,0.7835,1.12,-0.1225,0.6816,1.22,-0.1684,0.4331,1.92,-0.1684,score,-0.1225,no,,,,,,,,pending
+2026-12-14,1555231,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Ironi Modi'in,away,Maccabi Herzliya,1.332,1.53,0.7361,1.36,0.0011,0.5669,1.74,-0.0136,0.3184,3.7,0.1781,score,0.0011,no,,,,,,,,pending
+2026-12-14,1555232,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Maccabi Ahi Nazareth,home,Hapoel Ra'anana,1.334,1.718,0.7366,1.19,-0.1234,0.462,1.52,-0.2978,0.2427,2.62,-0.3641,score,-0.1234,no,,,,,,,,pending
+2026-12-14,1555232,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Hapoel Ra'anana,away,Maccabi Ahi Nazareth,1.718,1.334,0.8206,1.15,-0.0563,0.7573,1.39,0.0526,0.538,2.3,0.2374,dc,0.0526,yes,,,,,,,,pending
+2026-12-14,1558303,2026-12-14T17:00:00+00:00,Poland,I Liga,Chrobry Głogów,home,Stal Rzeszów,1.502,1.296,0.7773,1.15,-0.1061,0.665,1.36,-0.0956,0.4085,2.24,-0.085,dc,-0.0956,no,,,,,,,,pending
+2026-12-14,1558303,2026-12-14T17:00:00+00:00,Poland,I Liga,Stal Rzeszów,away,Chrobry Głogów,1.296,1.502,0.7264,1.24,-0.0993,0.5915,1.56,-0.0773,0.335,2.8,-0.062,dc,-0.0773,no,,,,,,,,pending
+2026-12-14,1584498,2026-12-14T17:00:00+00:00,Turkey,Süper Lig,Gaziantep FK,home,Beşiktaş,1.142,1.83,0.6808,1.39,-0.0537,0.3205,2.45,-0.2148,0.1365,5.43,-0.2588,score,-0.0537,no,,,,,,,,pending
+2026-12-14,1584498,2026-12-14T17:00:00+00:00,Turkey,Süper Lig,Beşiktaş,away,Gaziantep FK,1.83,1.142,0.8396,1.05,-0.1184,0.8635,1.15,-0.007,0.6795,1.52,0.0328,dc,-0.007,no,,,,,,,,pending
+2026-12-14,1585868,2026-12-14T17:00:00+00:00,Turkey,1. Lig,Vanspor FK,home,Esenler Erokspor,1.333,1.351,0.7363,1.31,-0.0354,0.5747,1.67,-0.0403,0.3111,3.25,0.0111,score,-0.0354,no,,,,,,,,pending
+2026-12-14,1585868,2026-12-14T17:00:00+00:00,Turkey,1. Lig,Esenler Erokspor,away,Vanspor FK,1.351,1.333,0.741,1.16,-0.1404,0.6889,1.27,-0.1251,0.4253,2.05,-0.1281,dc,-0.1251,no,,,,,,,,pending
+2026-12-14,1593184,2026-12-14T17:00:00+00:00,Germany,Frauen Bundesliga,Bayer Leverkusen W,home,FC Koln W,1.874,1.388,0.8465,1.1,-0.0688,0.7595,1.21,-0.081,0.5375,1.85,-0.0056,score,-0.0688,no,,,,,,,,pending
+2026-12-14,1593184,2026-12-14T17:00:00+00:00,Germany,Frauen Bundesliga,FC Koln W,away,Bayer Leverkusen W,1.388,1.874,0.7504,1.31,-0.017,0.4625,1.77,-0.1814,0.2405,3.54,-0.1486,score,-0.017,no,,,,,,,,pending
+2026-12-14,1593384,2026-12-14T17:00:00+00:00,Greece,Super League 1,Kifisia,home,OFI,1.504,1.205,0.7778,1.2,-0.0666,0.6794,1.25,-0.1507,0.4267,2.0,-0.1466,score,-0.0666,no,,,,,,,,pending
+2026-12-14,1593384,2026-12-14T17:00:00+00:00,Greece,Super League 1,OFI,away,Kifisia,1.205,1.504,0.7003,1.44,0.0084,0.5733,1.77,0.0147,0.3206,3.76,0.2055,dc,0.0147,no,,,,,,,,pending
+2026-12-14,1603640,2026-12-14T17:00:00+00:00,Cyprus,1. Division,Pafos,home,Karmiotissa,1.884,0.82,0.848,1.01,-0.1435,0.9289,1.03,-0.0432,0.7714,1.15,-0.1129,dc,-0.0432,no,,,,,,,,pending
+2026-12-14,1603640,2026-12-14T17:00:00+00:00,Cyprus,1. Division,Karmiotissa,away,Pafos,0.82,1.884,0.5596,1.97,0.1024,0.2286,4.75,0.0858,0.0711,13.5,-0.0402,score,0.1024,yes,,,,,,,,pending
+2026-12-14,1656693,2026-12-14T17:00:00+00:00,Mauritania,Premier League,Gendrim,home,Police,1.08,0.933,0.6604,1.5,-0.0094,0.7101,1.53,0.0865,0.3809,3.1,0.1808,dc,0.0865,yes,,,,,,,,pending
+2026-12-14,1656693,2026-12-14T17:00:00+00:00,Mauritania,Premier League,Police,away,Gendrim,0.933,1.08,0.6066,1.3,-0.2114,0.6191,1.3,-0.1952,0.2899,2.24,-0.3506,dc,-0.1952,no,,,,,,,,pending
+2026-12-14,1550227,2026-12-14T17:30:00+00:00,Italy,Serie A,Atalanta,home,Genoa,1.612,1.2,0.8005,1.12,-0.1034,0.7515,1.22,-0.0832,0.5173,1.82,-0.0585,dc,-0.0832,no,,,,,,,,pending
+2026-12-14,1550227,2026-12-14T17:30:00+00:00,Italy,Serie A,Genoa,away,Atalanta,1.2,1.612,0.6988,1.36,-0.0496,0.4827,2.01,-0.0298,0.2485,4.2,0.0437,score,-0.0496,no,,,,,,,,pending
+2026-12-14,1565333,2026-12-14T17:30:00+00:00,Romania,Liga I,Oţelul,home,Petrolul Ploiesti,1.562,1.153,0.7903,1.18,-0.0674,0.7179,1.3,-0.0667,0.4713,2.1,-0.0103,dc,-0.0667,no,,,,,,,,pending
+2026-12-14,1565333,2026-12-14T17:30:00+00:00,Romania,Liga I,Petrolul Ploiesti,away,Oţelul,1.153,1.562,0.6843,1.33,-0.0899,0.5287,1.66,-0.1224,0.2821,3.25,-0.0832,score,-0.0899,no,,,,,,,,pending
+2026-12-14,1553259,2026-12-14T18:00:00+00:00,Poland,Ekstraklasa,Piast Gliwice,home,Zaglebie Lubin,1.425,1.097,0.7595,1.17,-0.1114,0.7112,1.3,-0.0754,0.4333,2.05,-0.1117,dc,-0.0754,no,,,,,,,,pending
+2026-12-14,1553259,2026-12-14T18:00:00+00:00,Poland,Ekstraklasa,Zaglebie Lubin,away,Piast Gliwice,1.097,1.425,0.6661,1.33,-0.1141,0.5667,1.7,-0.0366,0.2888,3.3,-0.047,dc,-0.0366,no,,,,,,,,pending
+2026-12-14,1555571,2026-12-14T18:00:00+00:00,Israel,Ligat Ha'al,Hapoel Haifa,home,Hapoel Beer Sheva,1.323,1.665,0.7337,1.38,0.0125,0.4766,2.1,0.0009,0.2486,4.4,0.0938,score,0.0125,no,,,,,,,,pending
+2026-12-14,1555571,2026-12-14T18:00:00+00:00,Israel,Ligat Ha'al,Hapoel Beer Sheva,away,Hapoel Haifa,1.665,1.323,0.8108,1.08,-0.1243,0.7514,1.18,-0.1133,0.5234,1.65,-0.1364,dc,-0.1133,no,,,,,,,,pending
+2026-12-14,1560103,2026-12-14T18:00:00+00:00,Czech-Republic,Czech Liga,Teplice,home,Sparta Praha,1.45,1.566,0.7654,1.35,0.0333,0.5422,2.06,0.1169,0.3115,4.22,0.3145,dc,0.1169,yes,,,,,,,,pending
+2026-12-14,1560103,2026-12-14T18:00:00+00:00,Czech-Republic,Czech Liga,Sparta Praha,away,Teplice,1.566,1.45,0.7911,1.07,-0.1535,0.6885,1.18,-0.1876,0.4578,1.7,-0.2217,score,-0.1535,no,,,,,,,,pending
+2026-12-14,1576558,2026-12-14T18:00:00+00:00,Portugal,Segunda Liga,Benfica B,home,Vizela,1.285,0.96,0.7233,1.15,-0.1682,0.7597,1.27,-0.0352,0.4715,2.01,-0.0523,dc,-0.0352,no,,,,,,,,pending
+2026-12-14,1576558,2026-12-14T18:00:00+00:00,Portugal,Segunda Liga,Vizela,away,Benfica B,0.96,1.285,0.6171,1.35,-0.1669,0.5285,1.73,-0.0857,0.2403,3.4,-0.183,dc,-0.0857,no,,,,,,,,pending
+2026-12-14,1612300,2026-12-14T18:00:00+00:00,Egypt,Premier League,Pyramids FC,home,National Bank of Egypt,1.599,0.97,0.7979,1.06,-0.1542,0.8357,1.1,-0.0807,0.6253,1.48,-0.0746,dc,-0.0807,no,1,,,,,,,pending
+2026-12-14,1612300,2026-12-14T18:00:00+00:00,Egypt,Premier League,National Bank of Egypt,away,Pyramids FC,0.97,1.599,0.6209,1.61,-0.0004,0.3747,2.45,-0.082,0.1643,6.0,-0.0142,score,-0.0004,no,,,,,,,,pending
+2026-12-14,1612302,2026-12-14T18:00:00+00:00,Egypt,Premier League,Al Ahly,home,Asyut Petrol,1.471,0.753,0.7703,1.0,-0.2297,0.9038,1.03,-0.0691,0.6926,1.17,-0.1897,dc,-0.0691,no,,,,,,,,pending
+2026-12-14,1612302,2026-12-14T18:00:00+00:00,Egypt,Premier League,Asyut Petrol,away,Al Ahly,0.753,1.471,0.529,2.32,0.2273,0.3074,4.4,0.3526,0.0962,14.0,0.3468,,,no,,,,,,,,pending
+2026-12-14,1648693,2026-12-14T18:00:00+00:00,Denmark,DBU Pokalen,FC Nordsjaelland,home,Lyngby,2.152,1.09,0.8837,1.03,-0.0898,0.8809,1.08,-0.0486,0.7128,1.32,-0.0591,dc,-0.0486,no,,,,,,,,pending
+2026-12-14,1648693,2026-12-14T18:00:00+00:00,Denmark,DBU Pokalen,Lyngby,away,FC Nordsjaelland,1.09,2.152,0.6638,1.54,0.0223,0.2872,3.2,-0.081,0.1191,7.58,-0.0972,score,0.0223,no,,,,,,,,pending
+2026-12-14,1555570,2026-12-14T18:30:00+00:00,Israel,Ligat Ha'al,Beitar Jerusalem,home,Hapoel Tel Aviv,1.25,1.297,0.7135,1.24,-0.1153,0.6054,1.53,-0.0737,0.3232,2.75,-0.1112,dc,-0.0737,no,,,,,,,,pending
+2026-12-14,1555570,2026-12-14T18:30:00+00:00,Israel,Ligat Ha'al,Hapoel Tel Aviv,away,Beitar Jerusalem,1.297,1.25,0.7266,1.18,-0.1426,0.6768,1.4,-0.0525,0.3946,2.32,-0.0845,dc,-0.0525,no,,,,,,,,pending
+2026-12-14,1560297,2026-12-14T18:30:00+00:00,Hungary,NB I,Ferencvarosi TC,home,Puskas Academy,1.743,1.051,0.825,1.0,-0.175,0.8409,1.14,-0.0414,0.6176,1.47,-0.0921,dc,-0.0414,no,,,,,,,,pending
+2026-12-14,1560297,2026-12-14T18:30:00+00:00,Hungary,NB I,Puskas Academy,away,Ferencvarosi TC,1.051,1.743,0.6504,1.33,-0.135,0.3824,2.48,-0.0516,0.1591,5.2,-0.1727,score,-0.135,no,,,,,,,,pending
+2026-12-14,1576561,2026-12-14T18:45:00+00:00,Portugal,Segunda Liga,Felgueiras 1932,home,Torreense,1.23,1.187,0.7077,1.28,-0.0941,0.6371,1.44,-0.0826,0.3595,2.62,-0.0581,dc,-0.0826,no,,,,,,,,pending
+2026-12-14,1576561,2026-12-14T18:45:00+00:00,Portugal,Segunda Liga,Torreense,away,Felgueiras 1932,1.187,1.23,0.6949,1.26,-0.1244,0.6405,1.42,-0.0905,0.3629,2.5,-0.0927,dc,-0.0905,no,,,,,,,,pending
+2026-12-14,1551904,2026-12-14T19:00:00+00:00,Netherlands,Eerste Divisie,Emmen,home,Helmond Sport,2.047,1.736,0.8709,1.06,-0.0768,0.6546,1.29,-0.1556,0.4519,1.86,-0.1595,score,-0.0768,no,,,,,,,,pending
+2026-12-14,1551904,2026-12-14T19:00:00+00:00,Netherlands,Eerste Divisie,Helmond Sport,away,Emmen,1.736,2.047,0.8238,1.21,-0.0032,0.5481,1.85,0.014,0.3454,3.38,0.1675,dc,0.014,no,,,,,,,,pending
+2026-12-14,1551905,2026-12-14T19:00:00+00:00,Netherlands,Eerste Divisie,FC Volendam,home,FC Eindhoven,2.211,1.321,0.8904,1.01,-0.1007,0.8315,1.23,0.0227,0.6539,1.72,0.1247,dc,0.0227,no,,,,,,,,pending
+2026-12-14,1551905,2026-12-14T19:00:00+00:00,Netherlands,Eerste Divisie,FC Eindhoven,away,FC Volendam,1.321,2.211,0.7331,1.18,-0.1349,0.3461,2.04,-0.294,0.1685,3.88,-0.3462,score,-0.1349,no,,,,,,,,pending
+2026-12-14,1570062,2026-12-14T19:30:00+00:00,Spain,Segunda División,Eldense,home,FC Andorra,1.628,1.119,0.8037,1.25,0.0046,0.7556,1.42,0.073,0.5149,2.5,0.2873,dc,0.073,yes,,,,,,,,pending
+2026-12-14,1570062,2026-12-14T19:30:00+00:00,Spain,Segunda División,FC Andorra,away,Eldense,1.119,1.628,0.6734,1.3,-0.1246,0.4851,1.48,-0.2821,0.2444,2.67,-0.3475,score,-0.1246,no,,,,,,,,pending
+2026-12-14,1609162,2026-12-14T19:30:00+00:00,Italy,Serie C - Girone C,Barletta,home,Sorrento,1.451,0.998,0.7657,1.24,-0.0505,0.7437,1.25,-0.0704,0.4732,2.12,0.0032,score,-0.0505,no,,,,,,,,pending
+2026-12-14,1609162,2026-12-14T19:30:00+00:00,Italy,Serie C - Girone C,Sorrento,away,Barletta,0.998,1.451,0.6314,1.42,-0.1034,0.5268,1.6,-0.1571,0.2563,3.37,-0.1363,score,-0.1034,no,,,,,,,,pending
+2026-12-14,1550231,2026-12-14T19:45:00+00:00,Italy,Serie A,Juventus,home,Monza,1.825,1.166,0.8388,1.06,-0.1109,0.8151,1.1,-0.1034,0.6184,1.4,-0.1342,dc,-0.1034,no,,,,,,,,pending
+2026-12-14,1550231,2026-12-14T19:45:00+00:00,Italy,Serie A,Monza,away,Juventus,1.166,1.825,0.6884,1.69,0.1634,0.3816,3.0,0.1448,0.1849,8.0,0.4792,,,no,,,,,,,,pending
+2026-12-14,1552557,2026-12-14T19:45:00+00:00,France,Ligue 2,Sochaux,home,Montpellier,0.906,1.273,0.5959,1.38,-0.1777,0.4749,1.76,-0.1642,0.1811,3.64,-0.3408,score,-0.1777,no,,,,,,,,pending
+2026-12-14,1552557,2026-12-14T19:45:00+00:00,France,Ligue 2,Montpellier,away,Sochaux,1.273,0.906,0.72,1.17,-0.1576,0.8189,1.25,0.0236,0.5251,1.98,0.0397,dc,0.0236,no,,,,,,,,pending
+2026-12-14,1608784,2026-12-14T19:45:00+00:00,Italy,Serie C - Girone B,Latina,home,Livorno,1.286,0.992,0.7236,1.13,-0.1823,0.7447,1.14,-0.151,0.4626,1.71,-0.209,dc,-0.151,no,,,,,,,,pending
+2026-12-14,1608784,2026-12-14T19:45:00+00:00,Italy,Serie C - Girone B,Livorno,away,Latina,0.992,1.286,0.6292,1.52,-0.0436,0.5374,2.0,0.0748,0.2553,4.5,0.1489,dc,0.0748,yes,,,,,,,,pending
+2026-12-14,1656694,2026-12-14T19:50:00+00:00,Mauritania,Premier League,AC Douane,home,Pompiers,1.074,1.091,0.6584,1.3,-0.1441,0.6168,1.29,-0.2043,0.3082,2.26,-0.3035,score,-0.1441,no,,,,,,,,pending
+2026-12-14,1656694,2026-12-14T19:50:00+00:00,Mauritania,Premier League,Pompiers,away,AC Douane,1.091,1.074,0.6641,1.42,-0.057,0.6918,1.5,0.0377,0.3832,3.0,0.1496,dc,0.0377,no,,,,,,,,pending
+2026-12-14,1557512,2026-12-14T20:00:00+00:00,England,Premier League,Hull City,home,Tottenham,1.291,1.013,0.725,1.5,0.0875,0.7254,2.0,0.4508,0.4192,4.53,0.899,score,0.0875,yes,,,,,,,,pending
+2026-12-14,1557512,2026-12-14T20:00:00+00:00,England,Premier League,Tottenham,away,Hull City,1.013,1.291,0.6369,1.15,-0.2676,0.5808,1.21,-0.2972,0.2746,1.82,-0.5002,score,-0.2676,no,,,,,,,,pending
+2026-12-14,1570487,2026-12-14T20:00:00+00:00,Spain,La Liga,Espanyol,home,Celta Vigo,1.3,0.941,0.7275,1.29,-0.0615,0.7467,1.4,0.0454,0.4351,2.57,0.1182,dc,0.0454,no,,,,,,,,pending
+2026-12-14,1570487,2026-12-14T20:00:00+00:00,Spain,La Liga,Celta Vigo,away,Espanyol,0.941,1.3,0.6098,1.33,-0.189,0.5649,1.5,-0.1527,0.2533,2.88,-0.2705,dc,-0.1527,no,,,,,,,,pending
+2026-12-14,1575564,2026-12-14T20:15:00+00:00,Portugal,Primeira Liga,Benfica,home,SC Braga,2.035,1.03,0.8693,1.05,-0.0872,0.8755,1.12,-0.0194,0.7015,1.44,0.0102,dc,-0.0194,no,1X,,,,,,,pending
+2026-12-14,1575564,2026-12-14T20:15:00+00:00,Portugal,Primeira Liga,SC Braga,away,Benfica,1.03,2.035,0.643,1.45,-0.0676,0.2985,2.65,-0.209,0.1245,6.41,-0.202,score,-0.0676,no,,,,,,,,pending
+2026-12-14,1576559,2026-12-14T20:45:00+00:00,Portugal,Segunda Liga,Chaves,home,FC Porto B,1.645,1.455,0.807,1.12,-0.0962,0.6681,1.21,-0.1916,0.4485,1.8,-0.1927,score,-0.0962,no,,,,,,,,pending
+2026-12-14,1576559,2026-12-14T20:45:00+00:00,Portugal,Segunda Liga,FC Porto B,away,Chaves,1.455,1.645,0.7666,1.41,0.0809,0.5515,1.91,0.0534,0.3319,4.0,0.3276,score,0.0809,yes,,,,,,,,pending
+2026-12-14,1647147,2026-12-15T00:30:00+00:00,Aruba,Division di Honor,RCA,home,Bubali,1.468,2.019,0.7696,1.02,-0.215,0.4812,1.14,-0.4514,0.2514,1.49,-0.6254,score,-0.215,no,,,,,,,,pending
+2026-12-14,1647147,2026-12-15T00:30:00+00:00,Aruba,Division di Honor,Bubali,away,RCA,2.019,1.468,0.8672,1.35,0.1707,0.7486,2.23,0.6694,0.5188,4.35,1.2568,,,no,,,,,,,,pending
+2026-12-14,1655319,2026-12-15T01:00:00+00:00,Mexico,Liga MX Femenil,América W,home,Pumas UNAM W,3.124,1.231,0.956,,,0.9524,1.01,-0.0381,0.8759,1.09,-0.0453,dc,-0.0381,no,1X,,,,,,,pending
+2026-12-14,1655319,2026-12-15T01:00:00+00:00,Mexico,Liga MX Femenil,Pumas UNAM W,away,América W,1.231,3.124,0.708,1.6,0.1328,0.1241,5.2,-0.3547,0.0476,13.5,-0.3574,,,no,,,,,,,,pending
+2026-12-14,1593685,2026-12-15T08:30:00+00:00,Australia,A-League,Adelaide United,home,Brisbane Roar,1.617,1.259,0.8015,1.12,-0.1023,0.7263,1.36,-0.0122,0.4873,2.15,0.0477,dc,-0.0122,no,,,,,,,,pending
+2026-12-14,1593685,2026-12-15T08:30:00+00:00,Australia,A-League,Brisbane Roar,away,Adelaide United,1.259,1.617,0.7161,1.22,-0.1264,0.5127,1.67,-0.1438,0.2737,3.0,-0.1789,score,-0.1264,no,,,,,,,,pending
+2026-12-14,1651167,2026-12-15T11:30:00+00:00,Iran,Azadegan League,Fard Alborz,home,Mes Soongoun,1.31,0.792,0.7302,,,0.7936,1.27,0.0079,0.5354,2.24,0.1993,dc,0.0079,no,,,,,,,,pending
+2026-12-14,1651167,2026-12-15T11:30:00+00:00,Iran,Azadegan League,Mes Soongoun,away,Fard Alborz,0.792,1.31,0.5471,,,0.4646,1.48,-0.3124,0.2064,3.06,-0.3684,,,no,,,,,,,,pending
+2026-12-14,1651168,2026-12-15T11:30:00+00:00,Iran,Azadegan League,Mes Rafsanjan,home,Saipa,0.807,0.595,0.5538,,,0.7799,1.2,-0.0641,0.3687,2.25,-0.1704,dc,-0.0641,no,,,,,,,,pending
+2026-12-14,1651168,2026-12-15T11:30:00+00:00,Iran,Azadegan League,Saipa,away,Mes Rafsanjan,0.595,0.807,0.4484,,,0.6313,1.48,-0.0657,0.2201,3.6,-0.2076,dc,-0.0657,no,,,,,,,,pending
+2026-12-14,1651169,2026-12-15T12:00:00+00:00,Iran,Azadegan League,Novin Ahvaz,home,Mes Kerman,0.878,0.568,0.5844,,,0.8112,,,0.4237,1.44,-0.3899,,,no,,,,,,,,pending
+2026-12-14,1651169,2026-12-15T12:00:00+00:00,Iran,Azadegan League,Mes Kerman,away,Novin Ahvaz,0.568,0.878,0.4333,,,0.5763,2.35,0.3543,0.1888,8.0,0.5104,,,no,,,,,,,,pending
+2026-12-14,1651170,2026-12-15T12:30:00+00:00,Iran,Azadegan League,Pars Jonoubi JAM,home,Niroye Zamini,1.707,0.466,0.8186,,,0.9626,,,0.83,1.21,0.0043,,,no,1X,,,,,,,pending
+2026-12-14,1651170,2026-12-15T12:30:00+00:00,Iran,Azadegan League,Niroye Zamini,away,Pars Jonoubi JAM,0.466,1.707,0.3725,,,0.17,3.41,-0.4203,0.0374,10.6,-0.6036,,,no,,,,,,,,pending
+2026-12-14,1603110,2026-12-15T14:50:00+00:00,Saudi-Arabia,Pro League,Al-Hazm,home,Al-Qadisiyah FC,1.157,2.035,0.6856,1.48,0.0147,0.2823,3.15,-0.1108,0.1171,6.8,-0.2037,score,0.0147,no,,,,,,,,pending
+2026-12-14,1603110,2026-12-15T14:50:00+00:00,Saudi-Arabia,Pro League,Al-Qadisiyah FC,away,Al-Hazm,2.035,1.157,0.8693,1.05,-0.0872,0.8829,1.09,-0.0376,0.7177,1.33,-0.0455,dc,-0.0376,no,,,,,,,,pending
+2026-12-14,1612303,2026-12-15T15:00:00+00:00,Egypt,Premier League,El Gouna FC,home,Abu Qair Semad,0.985,0.871,0.6266,1.33,-0.1666,0.7611,1.33,0.0123,0.4143,2.5,0.0357,dc,0.0123,no,,,,,,,,pending
+2026-12-14,1612303,2026-12-15T15:00:00+00:00,Egypt,Premier League,Abu Qair Semad,away,El Gouna FC,0.871,0.985,0.5815,1.42,-0.1743,0.5857,1.44,-0.1566,0.2389,2.96,-0.2929,dc,-0.1566,no,,,,,,,,pending
+2026-12-14,1602587,2026-12-15T17:00:00+00:00,Romania,Liga II,Concordia,home,CSA Steaua Bucureşti,2.412,1.101,0.9104,1.08,-0.0168,0.9039,1.19,0.0756,0.7735,1.73,0.3382,score,-0.0168,no,1X,,,,,,,pending
+2026-12-14,1602587,2026-12-15T17:00:00+00:00,Romania,Liga II,CSA Steaua Bucureşti,away,Concordia,1.101,2.412,0.6675,1.33,-0.1122,0.2265,1.91,-0.5674,0.0961,3.96,-0.6194,score,-0.1122,no,,,,,,,,pending
+2026-12-14,1603639,2026-12-15T17:00:00+00:00,Cyprus,1. Division,Omonia Aradippou,home,Omonia Nicosia,0.887,1.822,0.5881,1.74,0.0233,0.2419,3.05,-0.2622,0.079,8.13,-0.3577,score,0.0233,no,,,,,,,,pending
+2026-12-14,1603639,2026-12-15T17:00:00+00:00,Cyprus,1. Division,Omonia Nicosia,away,Omonia Aradippou,1.822,0.887,0.8383,1.02,-0.1449,0.921,1.06,-0.0237,0.7581,1.33,0.0083,dc,-0.0237,no,X2,,,,,,,pending
+2026-12-14,1600393,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Chippa United,home,Amazulu,0.928,1.168,0.6047,1.45,-0.1232,0.4981,1.55,-0.2279,0.2173,3.2,-0.3046,score,-0.1232,no,,,,,,,,pending
+2026-12-14,1600393,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Amazulu,away,Chippa United,1.168,0.928,0.689,1.28,-0.1181,0.7827,1.29,0.0097,0.5019,2.21,0.1092,dc,0.0097,no,,,,,,,,pending
+2026-12-14,1600394,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Durban City,home,Marumo Gallants,1.188,0.859,0.6952,1.22,-0.1519,0.7471,1.2,-0.1035,0.4437,1.87,-0.1703,dc,-0.1035,no,,,,,,,,pending
+2026-12-14,1600394,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Marumo Gallants,away,Durban City,0.859,1.188,0.5764,1.58,-0.0893,0.5563,1.78,-0.0098,0.2529,4.0,0.0116,dc,-0.0098,no,,,,,,,,pending
+2026-12-14,1600395,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Kaizer Chiefs,home,TS Galaxy,1.647,0.695,0.8074,1.09,-0.1199,0.9077,1.06,-0.0378,0.7189,1.41,0.0136,dc,-0.0378,no,,,,,,,,pending
+2026-12-14,1600395,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,TS Galaxy,away,Kaizer Chiefs,0.695,1.647,0.5009,1.91,-0.0433,0.2811,2.55,-0.2832,0.0923,7.0,-0.3539,score,-0.0433,no,,,,,,,,pending
+2026-12-14,1600396,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Kruger United,home,Siwelele,1.232,1.265,0.7083,,,0.5203,,,0.2757,2.6,-0.2832,,,no,,,,,,,,pending
+2026-12-14,1600396,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Siwelele,away,Kruger United,1.265,1.232,0.7178,,,0.7243,,,0.4797,2.7,0.2952,,,no,,,,,,,,pending
+2026-12-14,1600398,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Stellenbosch,home,Milford FC,1.005,0.835,0.634,1.24,-0.2138,0.7024,1.22,-0.1431,0.3574,1.97,-0.2959,dc,-0.1431,no,,,,,,,,pending
+2026-12-14,1600398,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Milford FC,away,Stellenbosch,0.835,1.005,0.5661,1.54,-0.1282,0.6426,1.7,0.0924,0.2976,3.74,0.113,dc,0.0924,yes,,,,,,,,pending
+2026-12-14,1603107,2026-12-15T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Ahli Jeddah,home,Al-Ettifaq,2.075,1.349,0.8744,1.02,-0.1081,0.8019,1.06,-0.15,0.6125,1.26,-0.2282,score,-0.1081,no,,,,,,,,pending
+2026-12-14,1603107,2026-12-15T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Ettifaq,away,Al-Ahli Jeddah,1.349,2.075,0.7405,1.54,0.1404,0.3875,3.45,0.3369,0.1981,8.5,0.6839,,,no,,,,,,,,pending
+2026-12-14,1612304,2026-12-15T18:00:00+00:00,Egypt,Premier League,Olympic El Qanah,home,Al Ittihad,1.084,1.225,0.6618,1.4,-0.0735,0.555,1.44,-0.2008,0.2928,2.75,-0.1948,score,-0.0735,no,,,,,,,,pending
+2026-12-14,1612304,2026-12-15T18:00:00+00:00,Egypt,Premier League,Al Ittihad,away,Olympic El Qanah,1.225,1.084,0.7062,1.37,-0.0325,0.7072,1.36,-0.0382,0.445,2.6,0.157,score,-0.0325,no,,,,,,,,pending
+2026-12-14,1612305,2026-12-15T18:00:00+00:00,Egypt,Premier League,Wadi Degla,home,Ceramica Cleopatra,1.166,1.104,0.6884,1.35,-0.0707,0.655,1.47,-0.0372,0.3785,2.76,0.0447,dc,-0.0372,no,,,,,,,,pending
+2026-12-14,1612305,2026-12-15T18:00:00+00:00,Egypt,Premier League,Ceramica Cleopatra,away,Wadi Degla,1.104,1.166,0.6685,1.3,-0.131,0.6215,1.36,-0.1548,0.345,2.45,-0.1548,score,-0.131,no,,,,,,,,pending
+2026-12-14,1556902,2026-12-15T19:45:00+00:00,Scotland,Championship,Dunfermline,home,Morton,1.716,0.748,0.8202,1.01,-0.1716,0.9104,1.06,-0.035,0.7178,1.29,-0.074,dc,-0.035,no,1X,,,,,,,pending
+2026-12-14,1556902,2026-12-15T19:45:00+00:00,Scotland,Championship,Morton,away,Dunfermline,0.748,1.716,0.5267,1.83,-0.0361,0.2822,3.3,-0.0687,0.0896,9.39,-0.1587,score,-0.0361,no,,,,,,,,pending
+2026-12-14,1557062,2026-12-15T19:45:00+00:00,Scotland,League One,Cove Rangers,home,East Kilbride,1.402,1.359,0.7539,1.28,-0.035,0.5999,1.8,0.0798,0.347,3.61,0.2527,dc,0.0798,yes,,,,,,,,pending
+2026-12-14,1557062,2026-12-15T19:45:00+00:00,Scotland,League One,East Kilbride,away,Cove Rangers,1.359,1.402,0.7431,1.09,-0.19,0.653,1.25,-0.1837,0.4001,1.84,-0.2638,dc,-0.1837,no,,,,,,,,pending
+2026-12-14,1557822,2026-12-15T19:45:00+00:00,Scotland,League Two,Spartans,home,Dumbarton,2.069,1.249,0.8737,1.04,-0.0914,0.8421,1.14,-0.04,0.6614,1.59,0.0516,dc,-0.04,no,,,,,,,,pending
+2026-12-14,1557822,2026-12-15T19:45:00+00:00,Scotland,League Two,Dumbarton,away,Spartans,1.249,2.069,0.7132,1.32,-0.0586,0.3386,2.1,-0.2889,0.1579,4.4,-0.3052,score,-0.0586,no,,,,,,,,pending
+2026-12-14,1563782,2026-12-15T19:45:00+00:00,England,League Two,Colchester,home,Port Vale,1.308,1.235,0.7296,1.32,-0.0369,0.6246,1.54,-0.0381,0.3545,2.96,0.0493,score,-0.0369,no,,,,,,,,pending
+2026-12-14,1563782,2026-12-15T19:45:00+00:00,England,League Two,Port Vale,away,Colchester,1.235,1.308,0.7092,1.22,-0.1348,0.6455,1.36,-0.1221,0.3754,2.3,-0.1366,dc,-0.1221,no,,,,,,,,pending
+2026-12-14,1564321,2026-12-15T19:45:00+00:00,England,League One,Doncaster,home,Oxford United,1.302,1.577,0.728,1.21,-0.1191,0.4616,1.58,-0.2707,0.2369,2.86,-0.3225,score,-0.1191,no,,,,,,,,pending
+2026-12-14,1564321,2026-12-15T19:45:00+00:00,England,League One,Oxford United,away,Doncaster,1.577,1.302,0.7934,1.14,-0.0955,0.7631,1.39,0.0607,0.5384,2.26,0.2168,dc,0.0607,yes,,,,,,,,pending
+2026-12-14,1564332,2026-12-15T19:45:00+00:00,England,League One,Barnsley,home,Milton Keynes Dons,1.281,1.647,0.7222,1.13,-0.1839,0.4248,1.56,-0.3373,0.211,2.7,-0.4303,score,-0.1839,no,,,,,,,,pending
+2026-12-14,1564332,2026-12-15T19:45:00+00:00,England,League One,Milton Keynes Dons,away,Barnsley,1.647,1.281,0.8074,1.1,-0.1119,0.789,1.43,0.1283,0.5752,2.3,0.323,score,-0.1119,no,,,,,,,,pending
+2026-12-14,1564339,2026-12-15T19:45:00+00:00,England,League One,Peterborough,home,Notts County,1.08,1.111,0.6604,1.16,-0.2339,0.6084,1.36,-0.1726,0.2875,2.15,-0.3819,dc,-0.1726,no,,,,,,,,pending
+2026-12-14,1564339,2026-12-15T19:45:00+00:00,England,League One,Notts County,away,Peterborough,1.111,1.08,0.6708,1.28,-0.1414,0.7125,1.65,0.1756,0.3916,2.99,0.1709,score,-0.1414,no,,,,,,,,pending
+2026-12-14,1638207,2026-12-15T20:00:00+00:00,Italy,Coppa Italia,Bologna,home,Palermo,1.398,1.465,0.7529,1.09,-0.1793,0.5687,1.13,-0.3574,0.3278,1.53,-0.4985,score,-0.1793,no,,,,,,,,pending
+2026-12-14,1638207,2026-12-15T20:00:00+00:00,Italy,Coppa Italia,Palermo,away,Bologna,1.465,1.398,0.7689,1.6,0.2302,0.6722,2.4,0.6133,0.4313,5.6,1.4153,,,no,,,,,,,,pending
+2026-12-14,1647903,2026-12-15T20:00:00+00:00,England,League Cup,Manchester City,home,Bradford,1.569,0.966,0.7917,1.02,-0.1925,0.781,1.02,-0.2034,0.5224,1.1,-0.4254,score,-0.1925,no,,,,,,,,pending
+2026-12-14,1647903,2026-12-15T20:00:00+00:00,England,League Cup,Bradford,away,Manchester City,0.966,1.569,0.6194,1.85,0.1459,0.4776,6.75,2.2238,0.219,19.0,3.161,,,no,,,,,,,,pending
+2026-12-14,1654365,2026-12-15T20:00:00+00:00,Spain,Copa del Rey,Zaragoza,home,Barcelona,1.515,1.973,0.7802,1.83,0.4278,0.4496,7.65,2.4394,0.2433,23.0,4.5959,,,no,,,,,,,,pending
+2026-12-14,1654365,2026-12-15T20:00:00+00:00,Spain,Copa del Rey,Barcelona,away,Zaragoza,1.973,1.515,0.861,,,0.7567,1.01,-0.2357,0.5504,1.09,-0.4001,dc,-0.2357,no,,,,,,,,pending
+2026-12-14,1656655,2026-12-16T00:30:00+00:00,Colombia,Copa Colombia,America de Cali,home,Once Caldas,1.468,0.782,0.7696,1.18,-0.0919,0.8319,1.22,0.0149,0.5744,1.92,0.1028,dc,0.0149,no,,,,,,,,pending
+2026-12-14,1656655,2026-12-16T00:30:00+00:00,Colombia,Copa Colombia,Once Caldas,away,America de Cali,0.782,1.468,0.5425,1.5,-0.1863,0.4256,1.79,-0.2382,0.1681,4.15,-0.3024,score,-0.1863,no,,,,,,,,pending
+2026-12-14,1622880,2026-12-16T08:30:00+00:00,Indonesia,Liga 1,Persija,home,Persepam Madura Utd,1.785,0.941,0.8322,,,0.8549,1.06,-0.0938,0.6371,1.25,-0.2036,dc,-0.0938,no,,,,,,,,pending
+2026-12-14,1622880,2026-12-16T08:30:00+00:00,Indonesia,Liga 1,Persepam Madura Utd,away,Persija,0.941,1.785,0.6098,1.63,-0.006,0.3629,3.32,0.2048,0.1451,8.89,0.2899,score,-0.006,no,,,,,,,,pending
+2026-12-14,1556158,2026-12-16T10:00:00+00:00,Japan,J1 League,Gamba Osaka,home,Kashiwa Reysol,1.308,1.647,0.7296,1.31,-0.0442,0.4665,1.9,-0.1137,0.2432,3.68,-0.105,score,-0.0442,no,,,,,,,,pending
+2026-12-14,1556158,2026-12-16T10:00:00+00:00,Japan,J1 League,Kashiwa Reysol,away,Gamba Osaka,1.647,1.308,0.8074,1.11,-0.1038,0.7568,1.25,-0.054,0.5335,1.88,0.003,dc,-0.054,no,,,,,,,,pending
+2026-12-14,1556159,2026-12-16T10:00:00+00:00,Japan,J1 League,Kashima,home,Machida Zelvia,1.336,1.882,0.7371,1.29,-0.0491,0.3732,1.4,-0.4775,0.1843,2.47,-0.5448,score,-0.0491,no,,,,,,,,pending
+2026-12-14,1556159,2026-12-16T10:00:00+00:00,Japan,J1 League,Machida Zelvia,away,Kashima,1.882,1.336,0.8477,1.31,0.1105,0.8157,1.49,0.2154,0.6268,2.8,0.755,,,no,,,,,,,,pending
+2026-12-14,1651171,2026-12-16T10:30:00+00:00,Iran,Azadegan League,Be'sat Kermanshah,home,Naft Masjed Soleyman,0.951,0.935,0.6136,,,0.6077,1.3,-0.21,0.3112,2.31,-0.2811,dc,-0.21,no,,,,,,,,pending
+2026-12-14,1651171,2026-12-16T10:30:00+00:00,Iran,Azadegan League,Naft Masjed Soleyman,away,Be'sat Kermanshah,0.935,0.951,0.6074,,,0.6888,1.46,0.0056,0.3923,2.91,0.1416,dc,0.0056,no,,,,,,,,pending
+2026-12-14,1651172,2026-12-16T10:30:00+00:00,Iran,Azadegan League,Havadar,home,Naft Gachsaran,1.175,0.769,0.6912,,,0.7762,1.58,0.2264,0.4944,3.52,0.7403,,,no,,,,,,,,pending
+2026-12-14,1651172,2026-12-16T10:30:00+00:00,Iran,Azadegan League,Naft Gachsaran,away,Havadar,0.769,1.175,0.5365,,,0.5056,1.2,-0.3933,0.2238,2.05,-0.5412,dc,-0.3933,no,,,,,,,,pending
+2026-12-14,1642220,2026-12-16T11:30:00+00:00,India,Indian Super League,Chennaiyin,home,Inter Kashi,1.601,0.989,0.7983,,,0.8276,1.03,-0.1476,0.595,1.17,-0.3039,dc,-0.1476,no,,,,,,,,pending
+2026-12-14,1642220,2026-12-16T11:30:00+00:00,India,Indian Super League,Inter Kashi,away,Chennaiyin,0.989,1.601,0.6281,1.97,0.2374,0.405,4.4,0.782,0.1724,13.3,1.2929,,,no,,,,,,,,pending
+2026-12-14,1651173,2026-12-16T11:30:00+00:00,Iran,Azadegan League,Ario Eslamshahr,home,Shahin Bandar Ameri,1.151,0.854,0.6837,,,0.7311,1.37,0.0016,0.4573,2.48,0.1341,dc,0.0016,no,,,,,,,,pending
+2026-12-14,1651173,2026-12-16T11:30:00+00:00,Iran,Azadegan League,Shahin Bandar Ameri,away,Ario Eslamshahr,0.854,1.151,0.5743,,,0.5427,1.39,-0.2456,0.2689,2.55,-0.3143,dc,-0.2456,no,,,,,,,,pending
+2026-12-14,1600399,2026-12-16T13:30:00+00:00,South-Africa,Premier Soccer League,Richards Bay,home,Orlando Pirates,0.739,1.877,0.5224,2.09,0.0918,0.1598,3.0,-0.5206,0.0434,8.5,-0.6311,score,0.0918,yes,,,,,,,,pending
+2026-12-14,1600399,2026-12-16T13:30:00+00:00,South-Africa,Premier Soccer League,Orlando Pirates,away,Richards Bay,1.877,0.739,0.847,1.08,-0.0852,0.9566,1.06,0.014,0.8402,1.33,0.1175,dc,0.014,no,,,,,,,,pending
+2026-12-14,1651174,2026-12-16T13:45:00+00:00,Iran,Azadegan League,Naft Bandar Abbas,home,Shenavarsazi Qeshm,0.872,0.878,0.5819,,,0.6135,1.32,-0.1902,0.286,2.69,-0.2307,dc,-0.1902,no,,,,,,,,pending
+2026-12-14,1651174,2026-12-16T13:45:00+00:00,Iran,Azadegan League,Shenavarsazi Qeshm,away,Naft Bandar Abbas,0.878,0.872,0.5844,,,0.714,1.33,-0.0504,0.3865,2.73,0.0551,dc,-0.0504,no,,,,,,,,pending
+2026-12-14,1642221,2026-12-16T14:00:00+00:00,India,Indian Super League,Odisha,home,SC Delhi,1.314,1.518,0.7313,1.15,-0.159,0.5208,1.44,-0.25,0.2839,2.5,-0.2903,score,-0.159,no,,,,,,,,pending
+2026-12-14,1642221,2026-12-16T14:00:00+00:00,India,Indian Super League,SC Delhi,away,Odisha,1.518,1.314,0.7809,1.15,-0.102,0.7161,1.44,0.0312,0.4792,2.44,0.1692,dc,0.0312,no,,,,,,,,pending
+2026-12-14,1603108,2026-12-16T14:30:00+00:00,Saudi-Arabia,Pro League,Al-Fateh,home,Al Kholood,1.372,1.455,0.7464,1.18,-0.1192,0.5676,1.57,-0.1089,0.3106,2.7,-0.1614,dc,-0.1089,no,,,,,,,,pending
+2026-12-14,1603108,2026-12-16T14:30:00+00:00,Saudi-Arabia,Pro League,Al Kholood,away,Al-Fateh,1.455,1.372,0.7666,1.13,-0.1337,0.6894,1.42,-0.0211,0.4324,2.29,-0.0098,dc,-0.0211,no,,,,,,,,pending
+2026-12-14,1603114,2026-12-16T14:45:00+00:00,Saudi-Arabia,Pro League,Al Shabab,home,NEOM,1.361,1.35,0.7436,1.14,-0.1523,0.614,1.29,-0.2079,0.3451,1.95,-0.3271,score,-0.1523,no,,,,,,,,pending
+2026-12-14,1603114,2026-12-16T14:45:00+00:00,Saudi-Arabia,Pro League,NEOM,away,Al Shabab,1.35,1.361,0.7408,1.29,-0.0444,0.6549,1.77,0.1592,0.386,3.4,0.3124,score,-0.0444,no,,,,,,,,pending
+2026-12-14,1612306,2026-12-16T15:00:00+00:00,Egypt,Premier League,El Mokawloon,home,Future FC,1.116,0.887,0.6724,1.41,-0.0519,0.744,1.33,-0.0105,0.4382,2.6,0.1393,dc,-0.0105,no,,,,,,,,pending
+2026-12-14,1612306,2026-12-16T15:00:00+00:00,Egypt,Premier League,Future FC,away,El Mokawloon,0.887,1.116,0.5881,1.5,-0.1179,0.5618,1.44,-0.191,0.256,3.0,-0.232,score,-0.1179,no,,,,,,,,pending
+2026-12-14,1600400,2026-12-16T16:00:00+00:00,South-Africa,Premier Soccer League,Polokwane City,home,Golden Arrows,0.824,0.794,0.5613,1.36,-0.2366,0.6764,1.33,-0.1004,0.2807,2.45,-0.3123,dc,-0.1004,no,,,,,,,,pending
+2026-12-14,1600400,2026-12-16T16:00:00+00:00,South-Africa,Premier Soccer League,Golden Arrows,away,Polokwane City,0.794,0.824,0.548,1.43,-0.2164,0.7193,1.44,0.0358,0.3236,2.8,-0.0939,dc,0.0358,no,,,,,,,,pending
+2026-12-14,1657014,2026-12-16T16:00:00+00:00,World,FIFA Intercontinental Cup,Paris Saint Germain,home,Mamelodi Sundowns,1.695,1.342,0.8164,1.02,-0.1673,0.705,1.01,-0.288,0.4608,1.09,-0.4977,score,-0.1673,no,,,,,,,,pending
+2026-12-14,1657014,2026-12-16T16:00:00+00:00,World,FIFA Intercontinental Cup,Mamelodi Sundowns,away,Paris Saint Germain,1.342,1.695,0.7387,2.44,0.8024,0.5392,7.25,2.9092,0.295,26.55,6.8323,,,no,,,,,,,,pending
+2026-12-14,1553130,2026-12-16T17:00:00+00:00,Poland,Ekstraklasa,Jagiellonia,home,Pogon Szczecin,1.479,1.188,0.7721,1.12,-0.1352,0.6885,1.25,-0.1394,0.4252,1.9,-0.1921,score,-0.1352,no,,,,,,,,pending
+2026-12-14,1553130,2026-12-16T17:00:00+00:00,Poland,Ekstraklasa,Pogon Szczecin,away,Jagiellonia,1.188,1.479,0.6952,1.33,-0.0754,0.5748,1.81,0.0404,0.3115,3.59,0.1183,dc,0.0404,no,,,,,,,,pending
+2026-12-14,1603109,2026-12-16T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Fayha,home,Al-Nassr,1.28,1.861,0.722,1.68,0.213,0.3812,3.85,0.4676,0.1821,9.5,0.73,,,no,,,,,,,,pending
+2026-12-14,1603109,2026-12-16T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Nassr,away,Al-Fayha,1.861,1.28,0.8445,1.01,-0.1471,0.8179,1.06,-0.133,0.6188,1.22,-0.2451,dc,-0.133,no,,,,,,,,pending
+2026-12-14,1612307,2026-12-16T18:00:00+00:00,Egypt,Premier League,AL Masry,home,Ghazl El Mehalla,1.122,1.051,0.6744,1.17,-0.211,0.6683,1.12,-0.2515,0.3807,1.69,-0.3566,score,-0.211,no,,,,,,,,pending
+2026-12-14,1612307,2026-12-16T18:00:00+00:00,Egypt,Premier League,Ghazl El Mehalla,away,AL Masry,1.051,1.122,0.6504,1.72,0.1187,0.6193,2.08,0.2881,0.3317,5.1,0.6917,,,no,,,,,,,,pending
+2026-12-14,1612308,2026-12-16T18:00:00+00:00,Egypt,Premier League,Enppi,home,El Geish,1.256,1.03,0.7152,1.44,0.0299,0.7343,1.38,0.0133,0.4641,2.8,0.2995,score,0.0299,no,,,,,,,,pending
+2026-12-14,1612308,2026-12-16T18:00:00+00:00,Egypt,Premier League,El Geish,away,Enppi,1.03,1.256,0.643,1.44,-0.0741,0.5359,1.38,-0.2605,0.2657,2.8,-0.256,score,-0.0741,no,,,,,,,,pending
+2026-12-14,1647901,2026-12-16T19:30:00+00:00,England,League Cup,Crystal Palace,home,Sunderland,1.492,1.495,0.7751,1.19,-0.0776,0.5973,1.29,-0.2295,0.3625,2.0,-0.275,score,-0.0776,no,,,,,,,,pending
+2026-12-14,1647901,2026-12-16T19:30:00+00:00,England,League Cup,Sunderland,away,Crystal Palace,1.495,1.492,0.7758,1.38,0.0706,0.6375,1.75,0.1156,0.4027,3.6,0.4497,score,0.0706,yes,,,,,,,,pending
+2026-12-14,1638290,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Roma W,home,Real Madrid W,1.932,1.847,0.8551,1.4,0.1971,0.6097,2.88,0.7559,0.3993,6.64,1.6514,,,no,,,,,,,,pending
+2026-12-14,1638290,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Real Madrid W,away,Roma W,1.847,1.932,0.8423,,,0.6007,1.06,-0.3633,0.3903,1.32,-0.4848,dc,-0.3633,no,,,,,,,,pending
+2026-12-14,1638298,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Bayern Munich W,home,Barcelona W,1.811,1.718,0.8365,1.36,0.1376,0.6188,2.4,0.4851,0.3493,5.04,0.7605,,,no,,,,,,,,pending
+2026-12-14,1638298,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Barcelona W,away,Bayern Munich W,1.718,1.811,0.8206,1.02,-0.163,0.6507,1.1,-0.2842,0.3812,1.44,-0.4511,score,-0.163,no,,,,,,,,pending
+2026-12-14,1638307,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Inter Milano W,home,Arsenal W,1.464,1.403,0.7687,1.43,0.0992,0.6459,2.48,0.6018,0.3822,5.7,1.1785,,,no,,,,,,,,pending
+2026-12-14,1638307,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Arsenal W,away,Inter Milano W,1.403,1.464,0.7541,1.02,-0.2308,0.6178,1.1,-0.3204,0.3541,1.4,-0.5043,score,-0.2308,no,,,,,,,,pending
+2026-12-14,1638314,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Køge W,home,SL Benfica W,1.626,1.761,0.8033,1.08,-0.1324,0.5389,1.44,-0.224,0.2948,2.19,-0.3544,score,-0.1324,no,,,,,,,,pending
+2026-12-14,1638314,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,SL Benfica W,away,Køge W,1.761,1.626,0.8281,1.12,-0.0725,0.7052,1.55,0.0931,0.4611,2.55,0.1758,score,-0.0725,no,,,,,,,,pending
+2026-12-14,1638316,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,OH Leuven W,home,Chelsea W,1.259,1.66,0.7161,2.99,1.1411,0.4831,7.1,2.43,0.2341,41.0,8.5981,,,no,,,,,,,,pending
+2026-12-14,1638316,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Chelsea W,away,OH Leuven W,1.66,1.259,0.8099,,,0.7659,,,0.5169,1.03,-0.4676,,,no,,,,,,,,pending
+2026-12-14,1638320,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Manchester City W,home,Austria Wien W,1.414,1.48,0.7568,,,0.4914,1.0,-0.5086,0.2257,1.05,-0.763,,,no,,,,,,,,pending
+2026-12-14,1638320,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Austria Wien W,away,Manchester City W,1.48,1.414,0.7724,2.16,0.6684,0.7743,6.92,4.3582,0.5086,21.0,9.6806,,,no,,,,,,,,pending
+2026-12-14,1638323,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Lyon W,home,Häcken W,2.188,1.733,0.8879,,,0.6856,,,0.442,1.03,-0.5447,,,no,,,,,,,,pending
+2026-12-14,1638323,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Häcken W,away,Lyon W,1.733,2.188,0.8232,2.23,0.8357,0.558,7.6,3.2408,0.3144,41.0,11.8904,,,no,,,,,,,,pending
+2026-12-14,1638329,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Paris Saint Germain W,home,Juventus W,1.566,1.27,0.7911,1.06,-0.1614,0.7794,1.17,-0.0881,0.5373,1.71,-0.0812,dc,-0.0881,no,,,,,,,,pending
+2026-12-14,1638329,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Juventus W,away,Paris Saint Germain W,1.27,1.566,0.7192,1.33,-0.0435,0.4627,1.94,-0.1024,0.2206,3.92,-0.1352,score,-0.0435,no,,,,,,,,pending
+2026-12-14,1638336,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Servette Chênois W,home,Paris FC W,2.192,1.331,0.8883,1.63,0.4479,0.8136,4.1,2.3358,0.6245,10.0,5.245,,,no,,,,,,,,pending
+2026-12-14,1638336,2026-12-16T20:00:00+00:00,World,UEFA Champions League Women,Paris FC W,away,Servette Chênois W,1.331,2.192,0.7358,,,0.3755,1.04,-0.6095,0.1864,1.19,-0.7782,,,no,,,,,,,,pending
+2026-12-14,1639883,2026-12-16T20:00:00+00:00,Italy,Coppa Italia,Napoli,home,Fiorentina,1.811,0.97,0.8365,1.1,-0.0798,0.8614,1.21,0.0423,0.6667,1.75,0.1667,dc,0.0423,no,,,,,,,,pending
+2026-12-14,1639883,2026-12-16T20:00:00+00:00,Italy,Coppa Italia,Fiorentina,away,Napoli,0.97,1.811,0.6209,1.37,-0.1494,0.3333,2.05,-0.3167,0.1386,4.2,-0.4179,score,-0.1494,no,,,,,,,,pending
+2026-12-14,1647902,2026-12-16T20:00:00+00:00,England,League Cup,Liverpool,home,Bournemouth,1.556,1.217,0.789,1.12,-0.1163,0.7031,1.23,-0.1352,0.4482,1.83,-0.1798,score,-0.1163,no,,,,,,,,pending
+2026-12-14,1647902,2026-12-16T20:00:00+00:00,England,League Cup,Bournemouth,away,Liverpool,1.217,1.556,0.7039,1.38,-0.0286,0.5518,1.93,0.065,0.2969,3.95,0.1728,dc,0.065,yes,,,,,,,,pending
+2026-12-14,1622881,2026-12-17T08:30:00+00:00,Indonesia,Liga 1,PSM Makassar,home,Garudayaksa,1.723,1.127,0.8215,1.14,-0.0635,0.7895,1.27,0.0027,0.5605,2.05,0.149,dc,0.0027,no,,,,,,,,pending
+2026-12-14,1622881,2026-12-17T08:30:00+00:00,Indonesia,Liga 1,Garudayaksa,away,PSM Makassar,1.127,1.723,0.676,1.3,-0.1212,0.4395,1.66,-0.2704,0.2105,3.25,-0.3159,score,-0.1212,no,,,,,,,,pending
+2026-12-14,1642222,2026-12-17T11:30:00+00:00,India,Indian Super League,Mumbai City,home,ATK Mohun Bagan,1.036,1.28,0.6451,1.39,-0.1033,0.5264,2.1,0.1054,0.2405,4.48,0.0774,dc,0.1054,yes,,,,,,,,pending
+2026-12-14,1642222,2026-12-17T11:30:00+00:00,India,Indian Super League,ATK Mohun Bagan,away,Mumbai City,1.28,1.036,0.722,1.07,-0.2275,0.7595,1.17,-0.1114,0.4736,1.67,-0.2091,dc,-0.1114,no,,,,,,,,pending
+2026-12-14,1622882,2026-12-17T12:00:00+00:00,Indonesia,Liga 1,Dewa United,home,Isenmulang Kalteng,1.964,0.82,0.8597,,,0.9211,1.03,-0.0513,0.7559,1.17,-0.1156,dc,-0.0513,no,,,,,,,,pending
+2026-12-14,1622882,2026-12-17T12:00:00+00:00,Indonesia,Liga 1,Isenmulang Kalteng,away,Dewa United,0.82,1.964,0.5596,1.83,0.0241,0.2441,4.5,0.0985,0.0789,13.0,0.0257,score,0.0241,no,,,,,,,,pending
+2026-12-14,1649613,2026-12-17T13:30:00+00:00,Iran,Persian Gulf Pro League,Sepahan FC,home,Aluminium Arak,1.377,0.704,0.7477,,,0.8429,1.01,-0.1487,0.5822,1.39,-0.1907,dc,-0.1487,no,1X,,,,,,,pending
+2026-12-14,1649613,2026-12-17T13:30:00+00:00,Iran,Persian Gulf Pro League,Aluminium Arak,away,Sepahan FC,0.704,1.377,0.5054,,,0.4178,2.5,0.0445,0.1571,7.75,0.2175,,,no,,,,,,,,pending
+2026-12-14,1585857,2026-12-17T14:00:00+00:00,Turkey,1. Lig,Mardin 1969,home,Sarıyer,1.449,0.95,0.7652,1.09,-0.1659,0.7864,1.17,-0.0799,0.5023,1.73,-0.131,dc,-0.0799,no,,,,,,,,pending
+2026-12-14,1585857,2026-12-17T14:00:00+00:00,Turkey,1. Lig,Sarıyer,away,Mardin 1969,0.95,1.449,0.6133,1.41,-0.1352,0.4977,1.95,-0.0295,0.2136,4.07,-0.1306,score,-0.1352,no,,,,,,,,pending
+2026-12-14,1603113,2026-12-17T14:45:00+00:00,Saudi-Arabia,Pro League,Al Riyadh,home,Al-Ittihad FC,1.163,1.869,0.6875,1.39,-0.0444,0.3354,2.42,-0.1883,0.1448,5.1,-0.2615,score,-0.0444,no,,,,,,,,pending
+2026-12-14,1603113,2026-12-17T14:45:00+00:00,Saudi-Arabia,Pro League,Al-Ittihad FC,away,Al Riyadh,1.869,1.163,0.8457,1.05,-0.112,0.8552,1.13,-0.0336,0.6646,1.47,-0.023,dc,-0.0336,no,,,,,,,,pending
+2026-12-14,1553135,2026-12-17T17:00:00+00:00,Poland,Ekstraklasa,Wisla Plock,home,Lech Poznan,1.244,1.793,0.7118,1.31,-0.0675,0.3586,1.92,-0.3115,0.1652,3.82,-0.3689,score,-0.0675,no,,,,,,,,pending
+2026-12-14,1553135,2026-12-17T17:00:00+00:00,Poland,Ekstraklasa,Lech Poznan,away,Wisla Plock,1.793,1.244,0.8335,1.08,-0.0998,0.8348,1.23,0.0268,0.6414,1.8,0.1545,dc,0.0268,no,,,,,,,,pending
+2026-12-14,1603111,2026-12-17T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Hilal Saudi FC,home,Abha,2.134,0.771,0.8816,,,0.9571,1.01,-0.0333,0.8322,1.05,-0.1262,dc,-0.0333,no,1,,,,,,,pending
+2026-12-14,1603111,2026-12-17T17:30:00+00:00,Saudi-Arabia,Pro League,Abha,away,Al-Hilal Saudi FC,0.771,2.134,0.5374,2.08,0.1178,0.1678,8.7,0.4599,0.0429,22.5,-0.0347,score,0.1178,yes,,,,,,,,pending
+2026-12-14,1563913,2026-12-17T20:00:00+00:00,England,League Two,Crewe,home,Salford City,1.419,1.343,0.758,1.24,-0.0601,0.6151,1.62,-0.0035,0.3656,2.98,0.0895,dc,-0.0035,no,,,,,,,,pending
+2026-12-14,1563913,2026-12-17T20:00:00+00:00,England,League Two,Salford City,away,Crewe,1.343,1.419,0.7389,1.14,-0.1577,0.6344,1.35,-0.1436,0.3849,2.15,-0.1725,dc,-0.1436,no,,,,,,,,pending
+2026-12-14,1636380,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Ajax,home,Getafe,2.073,0.746,0.8742,1.07,-0.0646,0.9429,1.18,0.1126,0.8088,1.67,0.3507,score,-0.0646,no,,,,,,,,pending
+2026-12-14,1636380,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Getafe,away,Ajax,0.746,2.073,0.5257,1.41,-0.2588,0.1912,2.15,-0.5889,0.0571,4.65,-0.7345,score,-0.2588,no,,,,,,,,pending
+2026-12-14,1636384,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Atalanta,home,Mjallby AIF,1.688,1.3,0.8151,,,0.7599,1.04,-0.2097,0.5422,1.18,-0.3602,dc,-0.2097,no,,,,,,,,pending
+2026-12-14,1636384,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Mjallby AIF,away,Atalanta,1.3,1.688,0.7275,1.87,0.3604,0.4578,4.5,1.0601,0.2401,13.5,2.2414,,,no,,,,,,,,pending
+2026-12-14,1636387,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Borac Banja Luka,home,Riga,1.461,1.264,0.768,1.14,-0.1245,0.6898,1.31,-0.0964,0.4071,2.05,-0.1654,dc,-0.0964,no,,,,,,,,pending
+2026-12-14,1636387,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Riga,away,Borac Banja Luka,1.264,1.461,0.7175,1.28,-0.0816,0.5929,1.73,0.0257,0.3102,3.3,0.0237,dc,0.0257,no,,,,,,,,pending
+2026-12-14,1636390,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,SC Braga,home,Egnatia Rrogozhinë,1.233,1.44,0.7086,,,0.5072,1.06,-0.4624,0.2597,1.25,-0.6754,dc,-0.4624,no,,,,,,,,pending
+2026-12-14,1636390,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Egnatia Rrogozhinë,away,SC Braga,1.44,1.233,0.7631,1.75,0.3354,0.7403,3.75,1.7761,0.4928,10.5,4.1744,,,no,,,,,,,,pending
+2026-12-14,1636398,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FK Crvena Zvezda,home,Trabzonspor,1.833,0.895,0.8401,1.17,-0.0171,0.8833,1.44,0.272,0.658,2.5,0.645,score,-0.0171,no,,,,,,,,pending
+2026-12-14,1636398,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Trabzonspor,away,FK Crvena Zvezda,0.895,1.833,0.5914,1.19,-0.2962,0.342,1.5,-0.487,0.1167,2.7,-0.6849,score,-0.2962,no,,,,,,,,pending
+2026-12-14,1636400,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,CSKA Sofia,home,FC Thun,2.549,1.254,0.9218,1.12,0.0324,0.9127,1.24,0.1317,0.7924,1.85,0.4659,score,0.0324,no,,,,,,,,pending
+2026-12-14,1636400,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FC Thun,away,CSKA Sofia,1.254,2.549,0.7146,1.37,-0.021,0.2076,1.88,-0.6097,0.0873,3.92,-0.6578,score,-0.021,no,,,,,,,,pending
+2026-12-14,1636413,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Gent,home,Brann,1.782,1.156,0.8317,1.11,-0.0768,0.7841,1.2,-0.0591,0.5522,1.75,-0.0336,dc,-0.0591,no,,,,,,,,pending
+2026-12-14,1636413,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Brann,away,Gent,1.156,1.782,0.6853,1.45,-0.0063,0.4478,2.03,-0.091,0.2159,4.5,-0.0284,score,-0.0063,no,,,,,,,,pending
+2026-12-14,1636432,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FK Jablonec,home,FC Iberia 1999,1.228,1.415,0.7071,1.02,-0.2788,0.5371,1.12,-0.3984,0.2882,1.44,-0.585,score,-0.2788,no,,,,,,,,pending
+2026-12-14,1636432,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FC Iberia 1999,away,FK Jablonec,1.415,1.228,0.7571,1.52,0.1508,0.7118,2.75,0.9574,0.4629,6.5,2.0088,,,no,,,,,,,,pending
+2026-12-14,1636436,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Kauno Žalgiris,home,SC Freiburg,1.858,1.076,0.844,1.88,0.5867,0.8225,3.95,2.2489,0.6082,11.0,5.6902,,,no,,,,,,,,pending
+2026-12-14,1636436,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,SC Freiburg,away,Kauno Žalgiris,1.076,1.858,0.659,1.0,-0.341,0.3918,1.05,-0.5886,0.1775,1.22,-0.7834,score,-0.341,no,,,,,,,,pending
+2026-12-14,1636446,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FC Lugano,home,St. Truiden,2.43,1.433,0.912,1.16,0.0579,0.8426,1.33,0.1207,0.6901,2.17,0.4975,score,0.0579,yes,,,,,,,,pending
+2026-12-14,1636446,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,St. Truiden,away,FC Lugano,1.433,2.43,0.7614,1.28,-0.0254,0.3099,1.67,-0.4825,0.1574,3.1,-0.5121,score,-0.0254,no,,,,,,,,pending
+2026-12-14,1636450,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FC Midtjylland,home,HNK Hajduk Split,1.604,1.524,0.7989,1.1,-0.1212,0.6171,1.29,-0.2039,0.3799,1.9,-0.2782,score,-0.1212,no,,,,,,,,pending
+2026-12-14,1636450,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,HNK Hajduk Split,away,FC Midtjylland,1.524,1.604,0.7822,1.28,0.0012,0.6201,1.83,0.1348,0.3829,3.75,0.4359,score,0.0012,no,,,,,,,,pending
+2026-12-14,1636455,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Monaco,home,Lincoln Red Imps FC,1.182,1.7,0.6933,,,0.3458,1.01,-0.6507,0.1312,1.02,-0.8662,,,no,,,,,,,,pending
+2026-12-14,1636455,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Lincoln Red Imps FC,away,Monaco,1.7,1.182,0.8173,2.99,1.4437,0.8688,12.12,9.5299,0.6542,54.0,34.3268,,,no,,,,,,,,pending
+2026-12-14,1636458,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FC Nordsjaelland,home,KuPS,1.576,1.164,0.7932,,,0.7404,1.03,-0.2374,0.4873,1.12,-0.4542,dc,-0.2374,no,,,,,,,,pending
+2026-12-14,1636458,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,KuPS,away,FC Nordsjaelland,1.164,1.576,0.6878,2.24,0.5407,0.5127,5.8,1.9737,0.2596,20.5,4.3218,,,no,,,,,,,,pending
+2026-12-14,1636461,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Pafos,home,Heart Of Midlothian,1.576,1.502,0.7932,1.1,-0.1275,0.6165,1.29,-0.2047,0.377,1.91,-0.2799,score,-0.1275,no,,,,,,,,pending
+2026-12-14,1636461,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Heart Of Midlothian,away,Pafos,1.502,1.576,0.7773,1.28,-0.0051,0.623,1.83,0.1401,0.3835,3.6,0.3806,score,-0.0051,no,,,,,,,,pending
+2026-12-14,1636463,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Panathinaikos,home,Brighton,1.518,0.941,0.7809,1.33,0.0386,0.794,1.73,0.3736,0.529,3.35,0.7722,score,0.0386,no,,,,,,,,pending
+2026-12-14,1636463,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Brighton,away,Panathinaikos,0.941,1.518,0.6098,1.15,-0.2987,0.471,1.3,-0.3877,0.206,2.05,-0.5777,score,-0.2987,no,,,,,,,,pending
+2026-12-14,1636479,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Twente,home,Kairat Almaty,1.598,1.61,0.7977,,,0.5722,1.05,-0.3992,0.3427,1.2,-0.5888,dc,-0.3992,no,,,,,,,,pending
+2026-12-14,1636479,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Kairat Almaty,away,Twente,1.61,1.598,0.8001,1.86,0.4882,0.6573,4.35,1.8593,0.4278,13.0,4.5614,,,no,,,,,,,,pending
+2026-12-14,1636481,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,Universitatea Craiova,home,FC Copenhagen,1.86,1.134,0.8443,1.18,-0.0037,0.814,1.36,0.107,0.5918,2.2,0.302,score,-0.0037,no,,,,,,,,pending
+2026-12-14,1636481,2026-12-17T20:00:00+00:00,World,UEFA Europa Conference League,FC Copenhagen,away,Universitatea Craiova,1.134,1.86,0.6783,1.28,-0.1318,0.4082,1.62,-0.3387,0.186,3.04,-0.4346,score,-0.1318,no,,,,,,,,pending
+2026-12-14,1648238,2026-12-17T20:00:00+00:00,England,League Cup,Fleetwood Town,home,Everton,1.533,1.063,0.7841,1.92,0.5055,0.7683,3.83,1.9426,0.5231,11.0,4.7541,,,no,,,,,,,,pending
+2026-12-14,1648238,2026-12-17T20:00:00+00:00,England,League Cup,Everton,away,Fleetwood Town,1.063,1.533,0.6546,1.04,-0.3192,0.4769,1.05,-0.4993,0.2317,1.25,-0.7104,score,-0.3192,no,,,,,,,,pending
+2026-12-14,1593720,2026-12-18T08:40:00+00:00,Australia,A-League,Sydney,home,Perth Glory,1.322,0.961,0.7334,1.1,-0.1933,0.7701,1.19,-0.0836,0.4693,1.71,-0.1975,dc,-0.0836,no,,,,,,,,pending
+2026-12-14,1593720,2026-12-18T08:40:00+00:00,Australia,A-League,Perth Glory,away,Sydney,0.961,1.322,0.6175,1.4,-0.1355,0.5307,2.1,0.1145,0.2299,4.5,0.0345,dc,0.1145,yes,,,,,,,,pending
+2026-12-14,1649614,2026-12-18T12:00:00+00:00,Iran,Persian Gulf Pro League,Kheybar Khorramabad,home,Malavan,1.437,0.815,0.7624,,,0.8226,,,0.5834,1.53,-0.1074,,,no,,,,,,,,pending
+2026-12-14,1649614,2026-12-18T12:00:00+00:00,Iran,Persian Gulf Pro League,Malavan,away,Kheybar Khorramabad,0.815,1.437,0.5574,,,0.4166,2.16,-0.1001,0.1774,5.27,-0.0651,,,no,,,,,,,,pending
+2026-12-14,1649615,2026-12-18T12:45:00+00:00,Iran,Persian Gulf Pro League,Chadormalu SC,home,Paykan,1.356,0.798,0.7423,,,0.8132,1.17,-0.0486,0.5571,1.86,0.0362,dc,-0.0486,no,,,,,,,,pending
+2026-12-14,1649615,2026-12-18T12:45:00+00:00,Iran,Persian Gulf Pro League,Paykan,away,Chadormalu SC,0.798,1.356,0.5498,,,0.4429,1.73,-0.2338,0.1868,3.8,-0.2902,,,no,,,,,,,,pending
+2026-12-14,1649616,2026-12-18T12:45:00+00:00,Iran,Persian Gulf Pro League,Esteghlal FC,home,Fajr Sepasi,1.424,0.653,0.7593,,,0.8855,,,0.6526,1.35,-0.119,,,no,,,,,,,,pending
+2026-12-14,1649616,2026-12-18T12:45:00+00:00,Iran,Persian Gulf Pro League,Fajr Sepasi,away,Esteghlal FC,0.653,1.424,0.4795,,,0.3474,2.67,-0.0724,0.1145,8.35,-0.0439,,,no,,,,,,,,pending
+2026-12-14,1603112,2026-12-18T13:00:00+00:00,Saudi-Arabia,Pro League,Al Khaleej Saihat,home,Al Diriyah,1.303,1.356,0.7283,1.21,-0.1188,0.619,1.5,-0.0715,0.3377,2.58,-0.1287,dc,-0.0715,no,,,,,,,,pending
+2026-12-14,1603112,2026-12-18T13:00:00+00:00,Saudi-Arabia,Pro League,Al Diriyah,away,Al Khaleej Saihat,1.356,1.303,0.7423,1.18,-0.1241,0.6623,1.44,-0.0463,0.381,2.48,-0.0551,dc,-0.0463,no,,,,,,,,pending
+2026-12-14,1565337,2026-12-18T15:00:00+00:00,Romania,Liga I,Farul Constanta,home,Arges Pitesti,1.406,0.94,0.7549,1.22,-0.079,0.7739,1.31,0.0138,0.4921,2.16,0.0629,dc,0.0138,no,,,,,,,,pending
+2026-12-14,1565337,2026-12-18T15:00:00+00:00,Romania,Liga I,Arges Pitesti,away,Farul Constanta,0.94,1.406,0.6094,1.36,-0.1712,0.5079,1.61,-0.1823,0.2261,3.13,-0.2923,score,-0.1712,no,,,,,,,,pending
+2026-12-14,1647692,2026-12-18T16:00:00+00:00,World,CAF Champions League,Pyramids FC,home,Al Hilal Omdurman,1.397,1.007,0.7527,,,0.756,,,0.4676,1.29,-0.3968,,,no,,,,,,,,pending
+2026-12-14,1647692,2026-12-18T16:00:00+00:00,World,CAF Champions League,Al Hilal Omdurman,away,Pyramids FC,1.007,1.397,0.6347,,,0.5324,2.9,0.544,0.244,10.1,1.4644,,,no,,,,,,,,pending
+2026-12-14,1584502,2026-12-18T17:00:00+00:00,Turkey,Süper Lig,Amed,home,Göztepe,1.955,1.335,0.8584,1.17,0.0043,0.7814,1.35,0.0549,0.5868,2.15,0.2616,dc,0.0549,yes,,,,,,,,pending
+2026-12-14,1584502,2026-12-18T17:00:00+00:00,Turkey,Süper Lig,Göztepe,away,Amed,1.335,1.955,0.7368,1.27,-0.0643,0.4132,1.67,-0.31,0.2186,3.04,-0.3355,score,-0.0643,no,,,,,,,,pending
+2026-12-14,1584507,2026-12-18T17:00:00+00:00,Turkey,Süper Lig,Kasımpaşa,home,Fenerbahçe,1.421,1.643,0.7585,1.44,0.0922,0.5062,2.54,0.2857,0.2803,5.7,0.5977,,,no,,,,,,,,pending
+2026-12-14,1584507,2026-12-18T17:00:00+00:00,Turkey,Süper Lig,Fenerbahçe,away,Kasımpaşa,1.643,1.421,0.8066,1.06,-0.145,0.7197,1.15,-0.1723,0.4938,1.49,-0.2642,score,-0.145,no,,,,,,,,pending
+2026-12-14,1585870,2026-12-18T17:00:00+00:00,Turkey,1. Lig,Bursaspor,home,Ümraniyespor,1.861,0.978,0.8445,1.01,-0.1471,0.8654,1.06,-0.0827,0.6634,1.29,-0.1442,dc,-0.0827,no,,,,,,,,pending
+2026-12-14,1585870,2026-12-18T17:00:00+00:00,Turkey,1. Lig,Ümraniyespor,away,Bursaspor,0.978,1.861,0.6239,1.8,0.123,0.3366,3.35,0.1276,0.1346,9.1,0.2249,,,no,,,,,,,,pending
+2026-12-14,1653662,2026-12-18T17:00:00+00:00,France,Coupe de France,Nice,home,Toulouse,1.66,1.253,0.8099,1.15,-0.0686,0.7424,1.36,0.0097,0.5088,2.1,0.0685,dc,0.0097,no,,,,,,,,pending
+2026-12-14,1653662,2026-12-18T17:00:00+00:00,France,Coupe de France,Toulouse,away,Nice,1.253,1.66,0.7144,1.25,-0.107,0.4912,1.66,-0.1846,0.2576,3.04,-0.2169,score,-0.107,no,,,,,,,,pending
+2026-12-14,1550241,2026-12-18T17:30:00+00:00,Italy,Serie A,Frosinone,home,Lazio,1.754,1.783,0.8269,1.14,-0.0573,0.558,1.62,-0.096,0.36,2.95,0.062,score,-0.0573,no,,,,,,,,pending
+2026-12-14,1550241,2026-12-18T17:30:00+00:00,Italy,Serie A,Lazio,away,Frosinone,1.783,1.754,0.8319,1.1,-0.0849,0.64,1.41,-0.0976,0.442,2.2,-0.0276,score,-0.0849,no,,,,,,,,pending
+2026-12-14,1576270,2026-12-18T17:30:00+00:00,Germany,2. Bundesliga,Energie Cottbus,home,Holstein Kiel,1.445,1.391,0.7643,1.24,-0.0523,0.5808,1.83,0.0629,0.329,3.5,0.1515,dc,0.0629,yes,,,,,,,,pending
+2026-12-14,1576270,2026-12-18T17:30:00+00:00,Germany,2. Bundesliga,Holstein Kiel,away,Energie Cottbus,1.391,1.445,0.7512,1.1,-0.1737,0.671,1.29,-0.1344,0.4192,1.91,-0.1993,dc,-0.1344,no,,,,,,,,pending
+2026-12-14,1576275,2026-12-18T17:30:00+00:00,Germany,2. Bundesliga,1. FC Nürnberg,home,VfL Osnabrück,1.911,1.046,0.8521,,,0.8492,1.23,0.0445,0.6476,1.73,0.1203,dc,0.0445,no,,,,,,,,pending
+2026-12-14,1576275,2026-12-18T17:30:00+00:00,Germany,2. Bundesliga,VfL Osnabrück,away,1. FC Nürnberg,1.046,1.911,0.6487,,,0.3524,2.12,-0.2529,0.1508,4.34,-0.3455,,,no,,,,,,,,pending
+2026-12-14,1603115,2026-12-18T17:30:00+00:00,Saudi-Arabia,Pro League,Al Taawon,home,Al-Faisaly FC,1.362,1.369,0.7439,1.15,-0.1445,0.6049,1.29,-0.2197,0.3356,2.0,-0.3288,score,-0.1445,no,,,,,,,,pending
+2026-12-14,1603115,2026-12-18T17:30:00+00:00,Saudi-Arabia,Pro League,Al-Faisaly FC,away,Al Taawon,1.369,1.362,0.7456,1.35,0.0066,0.6644,1.73,0.1494,0.3951,3.48,0.3749,score,0.0066,no,,,,,,,,pending
+2026-12-14,1565335,2026-12-18T18:00:00+00:00,Romania,Liga I,CFR 1907 Cluj,home,Corvinul Hunedoara,1.258,1.164,0.7158,1.23,-0.1196,0.6129,1.46,-0.1052,0.3315,2.58,-0.1447,dc,-0.1052,no,,,,,,,,pending
+2026-12-14,1565335,2026-12-18T18:00:00+00:00,Romania,Liga I,Corvinul Hunedoara,away,CFR 1907 Cluj,1.164,1.258,0.6878,1.23,-0.154,0.6685,1.44,-0.0374,0.3871,2.52,-0.0245,dc,-0.0374,no,X2,,,,,,,pending
+2026-12-14,1584122,2026-12-18T18:00:00+00:00,Germany,3. Liga,FC Viktoria Köln,home,Waldhof Mannheim,2.436,1.204,0.9125,1.01,-0.0784,0.8923,1.12,-0.0006,0.7518,1.44,0.0826,dc,-0.0006,no,,,,,,,,pending
+2026-12-14,1584122,2026-12-18T18:00:00+00:00,Germany,3. Liga,Waldhof Mannheim,away,FC Viktoria Köln,1.204,2.436,0.7,1.33,-0.069,0.2482,2.45,-0.3919,0.1077,5.15,-0.4453,score,-0.069,no,,,,,,,,pending
+2026-12-14,1551927,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Almere City FC,home,Vitesse,1.962,1.152,0.8594,1.03,-0.1148,0.8317,1.17,-0.0269,0.6254,1.6,0.0006,dc,-0.0269,no,1X,,,,,,,pending
+2026-12-14,1551927,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Vitesse,away,Almere City FC,1.152,1.962,0.684,1.3,-0.1108,0.3746,2.23,-0.1646,0.1683,4.6,-0.2258,score,-0.1108,no,,,,,,,,pending
+2026-12-14,1551928,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,De Graafschap,home,Heracles,1.448,2.281,0.765,1.23,-0.0591,0.2796,2.19,-0.3877,0.1301,4.21,-0.4523,score,-0.0591,no,,,,,,,,pending
+2026-12-14,1551928,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Heracles,away,De Graafschap,2.281,1.448,0.8978,1.02,-0.0842,0.8699,1.2,0.0439,0.7204,1.62,0.167,dc,0.0439,no,,,,,,,,pending
+2026-12-14,1551929,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Dordrecht,home,Den Bosch,1.781,1.764,0.8315,1.13,-0.0604,0.5666,1.47,-0.1671,0.3504,2.5,-0.124,score,-0.0604,no,,,,,,,,pending
+2026-12-14,1551929,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Den Bosch,away,Dordrecht,1.764,1.781,0.8286,1.13,-0.0637,0.6496,1.47,-0.0451,0.4334,2.5,0.0835,dc,-0.0451,no,,,,,,,,pending
+2026-12-14,1551930,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,FC Volendam,home,Emmen,2.338,1.473,0.9035,,,0.8103,,,0.6392,2.06,0.3168,,,no,,,,,,,,pending
+2026-12-14,1551930,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Emmen,away,FC Volendam,1.473,2.338,0.7708,,,0.3608,,,0.1897,2.92,-0.4461,,,no,,,,,,,,pending
+2026-12-14,1551931,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Helmond Sport,home,Jong AZ,2.072,1.855,0.8741,,,0.6183,,,0.4212,2.36,-0.006,,,no,,,,,,,,pending
+2026-12-14,1551931,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Jong AZ,away,Helmond Sport,1.855,2.072,0.8435,,,0.5788,,,0.3817,2.48,-0.0534,,,no,,,,,,,,pending
+2026-12-14,1551932,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,MVV,home,FC OSS,1.365,1.647,0.7446,1.14,-0.1512,0.4703,1.29,-0.3933,0.2355,2.0,-0.529,score,-0.1512,no,,,,,,,,pending
+2026-12-14,1551932,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,FC OSS,away,MVV,1.647,1.365,0.8074,1.32,0.0658,0.7645,1.73,0.3226,0.5297,3.37,0.7851,score,0.0658,yes,,,,,,,,pending
+2026-12-14,1551933,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,NAC Breda,home,Roda,1.767,1.27,0.8292,1.03,-0.1459,0.7452,1.12,-0.1654,0.5051,1.5,-0.2424,score,-0.1459,no,,,,,,,,pending
+2026-12-14,1551933,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Roda,away,NAC Breda,1.27,1.767,0.7192,1.41,0.0141,0.4949,2.49,0.2323,0.2548,5.5,0.4014,score,0.0141,no,,,,,,,,pending
+2026-12-14,1551934,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Waalwijk,home,Jong Ajax,2.203,1.332,0.8895,,,0.8274,1.15,-0.0485,0.6478,1.48,-0.0413,dc,-0.0485,no,,,,,,,,pending
+2026-12-14,1551934,2026-12-18T19:00:00+00:00,Netherlands,Eerste Divisie,Jong Ajax,away,Waalwijk,1.332,2.203,0.7361,1.25,-0.0799,0.3522,2.5,-0.1195,0.1726,5.11,-0.118,score,-0.0799,no,,,,,,,,pending
+2026-12-14,1552268,2026-12-18T19:00:00+00:00,Netherlands,Eredivisie,Telstar,home,Willem II,2.2,1.283,0.8892,1.08,-0.0397,0.8626,1.2,0.0351,0.6929,1.68,0.1641,dc,0.0351,no,,,,,,,,pending
+2026-12-14,1552268,2026-12-18T19:00:00+00:00,Netherlands,Eredivisie,Willem II,away,Telstar,1.283,2.2,0.7228,1.35,-0.0242,0.3071,2.15,-0.3397,0.1374,4.4,-0.3954,score,-0.0242,no,,,,,,,,pending
+2026-12-14,1559225,2026-12-18T19:00:00+00:00,Belgium,Challenger Pro League,RSC Anderlecht II,home,Seraing United,1.577,1.631,0.7934,1.15,-0.0876,0.565,1.4,-0.209,0.3399,2.3,-0.2182,score,-0.0876,no,,,,,,,,pending
+2026-12-14,1559225,2026-12-18T19:00:00+00:00,Belgium,Challenger Pro League,Seraing United,away,RSC Anderlecht II,1.631,1.577,0.8043,1.19,-0.0429,0.6601,1.53,0.01,0.435,2.7,0.1745,dc,0.01,no,,,,,,,,pending
+2026-12-14,1559231,2026-12-18T19:00:00+00:00,Belgium,Challenger Pro League,Patro Eisden,home,Excelsior Virton,1.743,1.328,0.825,1.08,-0.109,0.734,1.19,-0.1265,0.5093,1.7,-0.1342,score,-0.109,no,,,,,,,,pending
+2026-12-14,1559231,2026-12-18T19:00:00+00:00,Belgium,Challenger Pro League,Excelsior Virton,away,Patro Eisden,1.328,1.743,0.735,1.36,-0.0004,0.4907,2.0,-0.0186,0.266,4.15,0.1039,score,-0.0004,no,,,,,,,,pending
+2026-12-14,1647690,2026-12-18T19:00:00+00:00,World,CAF Champions League,ES Tunis,home,Petro de Luanda,0.806,1.05,0.5534,,,0.534,,,0.1908,1.35,-0.7424,,,no,,,,,,,,pending
+2026-12-14,1647690,2026-12-18T19:00:00+00:00,World,CAF Champions League,Petro de Luanda,away,ES Tunis,1.05,0.806,0.6501,,,0.8092,2.67,1.1606,0.466,8.35,2.8911,,,no,,,,,,,,pending
+2026-12-14,1555102,2026-12-18T19:15:00+00:00,Switzerland,Challenge League,FC Aarau,home,FC Winterthur,1.385,1.828,0.7497,1.18,-0.1154,0.3966,1.71,-0.3218,0.1957,3.19,-0.3757,score,-0.1154,no,,,,,,,,pending
+2026-12-14,1555102,2026-12-18T19:15:00+00:00,Switzerland,Challenge League,FC Winterthur,away,FC Aarau,1.828,1.385,0.8393,1.07,-0.1019,0.8043,1.29,0.0375,0.6034,1.96,0.1827,dc,0.0375,no,,,,,,,,pending
+2026-12-14,1556919,2026-12-18T19:30:00+00:00,Scotland,Championship,Queen's Park,home,Raith Rovers,0.968,1.474,0.6202,1.6,-0.0077,0.3798,2.08,-0.21,0.1499,4.8,-0.2805,score,-0.0077,no,,,,,,,,pending
+2026-12-14,1556919,2026-12-18T19:30:00+00:00,Scotland,Championship,Raith Rovers,away,Queen's Park,1.474,0.968,0.771,1.13,-0.1288,0.8501,1.15,-0.0224,0.6202,1.7,0.0543,dc,-0.0224,no,,,,,,,,pending
+2026-12-14,1575257,2026-12-18T19:30:00+00:00,Germany,Bundesliga,Bayern München,home,Werder Bremen,2.681,1.212,0.9315,1.03,-0.0406,0.9148,1.08,-0.012,0.7975,1.28,0.0208,dc,-0.012,no,,,,,,,,pending
+2026-12-14,1575257,2026-12-18T19:30:00+00:00,Germany,Bundesliga,Werder Bremen,away,Bayern München,1.212,2.681,0.7024,1.38,-0.0307,0.2025,3.55,-0.2811,0.0852,8.0,-0.3184,score,-0.0307,no,,,,,,,,pending
+2026-12-14,1601672,2026-12-18T19:30:00+00:00,Italy,Serie B,Hellas Verona,home,Cremonese,1.496,1.093,0.776,1.17,-0.0921,0.7271,1.25,-0.0911,0.4692,1.95,-0.0851,dc,-0.0911,no,,,,,,,,pending
+2026-12-14,1601672,2026-12-18T19:30:00+00:00,Italy,Serie B,Cremonese,away,Hellas Verona,1.093,1.496,0.6648,1.39,-0.0759,0.5308,1.81,-0.0393,0.2729,3.7,0.0097,dc,-0.0393,no,,,,,,,,pending
+2026-12-14,1550243,2026-12-18T19:45:00+00:00,Italy,Serie A,Lecce,home,Inter,1.326,2.074,0.7345,1.5,0.1018,0.3192,3.5,0.1172,0.1555,8.5,0.3217,,,no,,,,,,,,pending
+2026-12-14,1550243,2026-12-18T19:45:00+00:00,Italy,Serie A,Inter,away,Lecce,2.074,1.326,0.8743,1.05,-0.082,0.8445,1.08,-0.0879,0.6808,1.3,-0.115,score,-0.082,no,,,,,,,,pending
+2026-12-14,1558707,2026-12-18T19:45:00+00:00,Belgium,Jupiler Pro League,Antwerp,home,OH Leuven,1.59,1.425,0.7961,1.18,-0.0606,0.6433,1.44,-0.0736,0.4063,2.38,-0.033,score,-0.0606,no,,,,,,,,pending
+2026-12-14,1558707,2026-12-18T19:45:00+00:00,Belgium,Jupiler Pro League,OH Leuven,away,Antwerp,1.425,1.59,0.7595,1.21,-0.081,0.5937,1.54,-0.0857,0.3567,2.66,-0.0512,score,-0.081,no,,,,,,,,pending
+2026-12-14,1564467,2026-12-18T19:45:00+00:00,England,League One,Cambridge United,home,Stevenage,1.323,1.132,0.7337,1.18,-0.1342,0.6706,1.28,-0.1416,0.3868,2.04,-0.2109,score,-0.1342,no,,,,,,,,pending
+2026-12-14,1564467,2026-12-18T19:45:00+00:00,England,League One,Stevenage,away,Cambridge United,1.132,1.323,0.6776,1.38,-0.0649,0.6132,1.73,0.0608,0.3294,3.47,0.143,dc,0.0608,yes,,,,,,,,pending
+2026-12-14,1585401,2026-12-18T19:45:00+00:00,England,National League,AFC Fylde,home,Southend,1.957,1.778,0.8587,1.11,-0.0468,0.623,1.57,-0.0219,0.4231,2.65,0.1212,dc,-0.0219,no,,,,,,,,pending
+2026-12-14,1585401,2026-12-18T19:45:00+00:00,England,National League,Southend,away,AFC Fylde,1.778,1.957,0.831,1.07,-0.1108,0.5769,1.44,-0.1693,0.377,2.25,-0.1518,score,-0.1108,no,,,,,,,,pending
+2026-12-14,1653653,2026-12-18T19:45:00+00:00,France,Coupe de France,Clermont Foot,home,RED Star FC 93,1.23,1.493,0.7077,1.35,-0.0446,0.5273,1.62,-0.1458,0.2844,3.1,-0.1184,score,-0.0446,no,,,,,,,,pending
+2026-12-14,1653653,2026-12-18T19:45:00+00:00,France,Coupe de France,RED Star FC 93,away,Clermont Foot,1.493,1.23,0.7753,1.23,-0.0464,0.7156,1.32,-0.0554,0.4727,2.17,0.0258,score,-0.0464,no,,,,,,,,pending
+2026-12-14,1653680,2026-12-18T19:45:00+00:00,France,Coupe de France,Versailles,home,Nantes,1.687,1.055,0.8149,1.35,0.1001,0.8201,1.62,0.3286,0.6043,3.12,0.8854,,,no,,,,,,,,pending
+2026-12-14,1653680,2026-12-18T19:45:00+00:00,France,Coupe de France,Nantes,away,Versailles,1.055,1.687,0.6518,1.22,-0.2048,0.3957,1.3,-0.4856,0.1799,2.21,-0.6024,score,-0.2048,no,,,,,,,,pending
+2026-12-14,1563345,2026-12-18T20:00:00+00:00,England,Championship,West Brom,home,Sheffield Utd,1.471,1.159,0.7703,1.18,-0.091,0.7171,1.22,-0.1251,0.4573,1.88,-0.1403,score,-0.091,no,,,,,,,,pending
+2026-12-14,1563345,2026-12-18T20:00:00+00:00,England,Championship,Sheffield Utd,away,West Brom,1.159,1.471,0.6862,1.48,0.0156,0.5427,1.86,0.0094,0.2829,4.0,0.1316,score,0.0156,no,,,,,,,,pending

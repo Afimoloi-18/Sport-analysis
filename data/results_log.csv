@@ -162,21 +162,49 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-13,1654478,2026-12-12T22:00:00+00:00,Argentina,Liga Profesional Argentina,Rosario Central,River Plate,home,1X,2,,0-0,won
 2026-12-13,1639401,2026-12-13T07:00:00+00:00,Chinese-Taipei,Taiwan Football Premier League,Hang Yuen,Kaohsiung,home,1X,2,1.44,1-3,lost
 2026-12-13,1556730,2026-12-13T15:00:00+00:00,Scotland,Premiership,Celtic,Hibernian,home,1,3,,,pending
-2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Rapid,Uta Arad,home,1,3,1.75,,pending
+2026-12-13,1565330,2026-12-13T18:30:00+00:00,Romania,Liga I,Rapid,Uta Arad,home,1,3,1.75,2-2,lost
 2026-12-13,1654599,2026-12-13T12:45:00+00:00,Oman,Professional League,Al-Nahda,Smail,home,1,3,1.22,3-1,won
 2026-12-13,1655346,2026-12-13T14:00:00+00:00,Lesotho,Premier League,Lijabatho,Machokha,home,1,3,,3-1,won
 2026-12-13,1657006,2026-12-13T13:00:00+00:00,Liberia,LFA First Division,Fassell,Shaita,home,1,2,,4-0,won
-2026-12-13,1607064,2026-12-13T13:00:00+00:00,Germany,2. Frauen Bundesliga,Viktoria Berlin W,Hoffenheim II W,home,1,2,,,pending
-2026-12-13,1651700,2026-12-13T15:00:00+00:00,Luxembourg,Cup,US Mondorf-les-bains,Wiltz,home,1,2,,,pending
+2026-12-13,1607064,2026-12-13T13:00:00+00:00,Germany,2. Frauen Bundesliga,Viktoria Berlin W,Hoffenheim II W,home,1,2,,2-0,won
+2026-12-13,1651700,2026-12-13T15:00:00+00:00,Luxembourg,Cup,US Mondorf-les-bains,Wiltz,home,1,2,,4-3,won
 2026-12-13,1649303,2026-12-13T13:30:00+00:00,Libya,Premier League,Al Watan,Al Ahli Tripoli,away,2,3,1.23,0-4,won
-2026-12-13,1558704,2026-12-13T17:30:00+00:00,Belgium,Jupiler Pro League,KV Mechelen,Union St. Gilloise,away,2,3,1.4,,pending
+2026-12-13,1558704,2026-12-13T17:30:00+00:00,Belgium,Jupiler Pro League,KV Mechelen,Union St. Gilloise,away,2,3,1.4,0-4,won
 2026-12-13,1552257,2026-12-13T16:00:00+00:00,Netherlands,Eredivisie,Twente,Sparta Rotterdam,home,1X,2,,,pending
-2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Cordoba,Castellón,home,1X,2,1.53,,pending
+2026-12-13,1570060,2026-12-13T17:30:00+00:00,Spain,Segunda División,Cordoba,Castellón,home,1X,2,1.53,1-4,lost
 2026-12-13,1548578,2026-12-13T14:00:00+00:00,Croatia,HNL,HNK Hajduk Split,HNK Rijeka,home,1X,2,1.25,0-2,lost
-2026-12-13,1657008,2026-12-13T16:00:00+00:00,Liberia,LFA First Division,BEA Mountain,Freeport,home,1X,2,,,pending
-2026-12-13,1657010,2026-12-13T16:00:00+00:00,Liberia,LFA First Division,LPRC Oilers,Downtown,home,1X,2,,,pending
-2026-12-13,1656653,2026-12-13T21:00:00+00:00,Chile,Copa Chile,Colo Colo,Universidad de Chile,home,1X,2,1.36,,pending
+2026-12-13,1657008,2026-12-13T16:00:00+00:00,Liberia,LFA First Division,BEA Mountain,Freeport,home,1X,2,,4-2,won
+2026-12-13,1657010,2026-12-13T16:00:00+00:00,Liberia,LFA First Division,LPRC Oilers,Downtown,home,1X,2,,3-1,won
+2026-12-13,1656653,2026-12-13T21:00:00+00:00,Chile,Copa Chile,Colo Colo,Universidad de Chile,home,1X,2,1.36,1-1,void (red card)
 2026-12-13,1650440,2026-12-13T13:30:00+00:00,England,FA Women's Cup,Ipswich Town W,Southampton W,home,1X,2,1.67,,pending
 2026-12-13,1631040,2026-12-13T15:00:00+00:00,Ghana,Division One League,Koforidua,Home Stars,home,1X,2,,,pending
-2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Real Avilés,Mérida AD,home,1X,2,1.44,,pending
-2026-12-13,1648055,2026-12-13T17:00:00+00:00,Denmark,DBU Pokalen,FC Midtjylland,FC Copenhagen,home,1X,2,1.3,,pending
+2026-12-13,1570872,2026-12-13T17:15:00+00:00,Spain,Primera División RFEF - Group 1,Real Avilés,Mérida AD,home,1X,2,1.44,0-1,lost
+2026-12-13,1648055,2026-12-13T17:00:00+00:00,Denmark,DBU Pokalen,FC Midtjylland,FC Copenhagen,home,1X,2,1.3,3-0,won
+2026-12-14,1612300,2026-12-14T18:00:00+00:00,Egypt,Premier League,Pyramids FC,National Bank of Egypt,home,1,3,1.44,,pending
+2026-12-14,1581581,2026-12-14T11:00:00+00:00,Armenia,Premier League,Ararat-Armenia,Ararat,home,1,3,1.25,,pending
+2026-12-14,1601956,2026-12-14T13:00:00+00:00,Azerbaijan,Premyer Liqa,Turan,Araz,home,1,2,1.3,,pending
+2026-12-14,1601952,2026-12-14T15:15:00+00:00,Azerbaijan,Premyer Liqa,Neftchi Baku,Imisli FK,home,1,2,1.3,,pending
+2026-12-14,1555227,2026-12-14T17:00:00+00:00,Israel,Liga Leumit,Bnei Yehuda,Maccabi Bnei Raina,home,1X,3,1.2,,pending
+2026-12-14,1600397,2026-12-15T17:30:00+00:00,South-Africa,Premier Soccer League,Mamelodi Sundowns,Sekhukhune United,home,1,3,,,pending
+2026-12-14,1651170,2026-12-15T12:30:00+00:00,Iran,Azadegan League,Pars Jonoubi JAM,Niroye Zamini,home,1X,3,,,pending
+2026-12-14,1630482,2026-12-16T14:30:00+00:00,Azerbaijan,Birinci Dasta,Səbail,Baku Sportinq,home,1,2,,,pending
+2026-12-14,1644974,2026-12-16T13:00:00+00:00,Congo-DR,Ligue 1,TP Mazembe,Malole,home,1X,3,,,pending
+2026-12-14,1652989,2026-12-16T19:45:00+00:00,Northern-Ireland,League Cup,Coleraine FC,Carrick Rangers,home,1X,2,,,pending
+2026-12-14,1630480,2026-12-16T15:00:00+00:00,Azerbaijan,Birinci Dasta,Cəbrayıl,Mingəçevir,home,1X,2,,,pending
+2026-12-14,1648180,2026-12-16T15:00:00+00:00,Jordan,Cup,Al Hussein,Doqarah,home,1X,2,,,pending
+2026-12-14,1654366,2026-12-16T18:00:00+00:00,Spain,Copa del Rey,Castellón,Albacete,home,1X,2,,,pending
+2026-12-14,1604093,2026-12-16T15:15:00+00:00,Saudi-Arabia,Division 1,Al Wehda Club,Al Ula,away,X2,3,,,pending
+2026-12-14,1645913,2026-12-17T16:00:00+00:00,Cameroon,Elite One,Panthère,APEJES Academy,home,1,2,,,pending
+2026-12-14,1641962,2026-12-17T08:00:00+00:00,Laos,Lao League,Salavan United,Oudomxay Entremets,home,1,2,,,pending
+2026-12-14,1629171,2026-12-17T15:00:00+00:00,Kenya,FKF Premier League,GOR Mahia,Ulinzi Stars,home,1,2,,,pending
+2026-12-14,1654615,2026-12-17T12:50:00+00:00,Oman,Sultan Cup,Al-Nahda,Sohar,home,1X,3,,,pending
+2026-12-14,1601876,2026-12-17T11:00:00+00:00,Azerbaijan,Premyer Liqa,Sabah FA,Sumqayıt,home,1X,2,,,pending
+2026-12-14,1601181,2026-12-18T09:30:00+00:00,Malaysia,Super League,Johor Darul Takzim FC,Sabah FA,home,1,3,,,pending
+2026-12-14,1576043,2026-12-18T19:45:00+00:00,Wales,Premier League,Penybont,Holywell,home,1,3,,,pending
+2026-12-14,1640145,2026-12-18T08:30:00+00:00,Bangladesh,Premier League,Fortis,PWD Sports Club,home,1,2,,,pending
+2026-12-14,1622660,2026-12-18T16:40:00+00:00,Kuwait,Premier League,Al Kuwait,Kazma,home,1X,3,,,pending
+2026-12-14,1564968,2026-12-18T19:45:00+00:00,Northern-Ireland,Championship,Glenavon FC,Ballinamallard United,home,1X,2,,,pending
+2026-12-14,1649313,2026-12-18T13:30:00+00:00,Libya,Premier League,Al-Ittihad,Al Bashaer Club,home,1X,2,,,pending
+2026-12-14,1593192,2026-12-18T17:30:00+00:00,Germany,Frauen Bundesliga,Eintracht Frankfurt W,SC Freiburg W,home,1X,2,,,pending
+2026-12-14,1576036,2026-12-18T19:45:00+00:00,Wales,Premier League,Airbus UK,Llandudno,home,1X,2,,,pending
+2026-12-14,1565335,2026-12-18T18:00:00+00:00,Romania,Liga I,CFR 1907 Cluj,Corvinul Hunedoara,away,X2,3,1.44,,pending
