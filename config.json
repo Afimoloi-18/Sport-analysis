@@ -107,8 +107,9 @@
   "itss_min_prob": 0.5,
   "itss_max_gap": 0.06,
   "itss_options": [
-    "score",
-    "dc"
+    "score"
   ],
-  "ruleset": "v1"
+  "ruleset": "v1",
+  "itss_min_odds": 1.5,
+  "itss_max_odds": 2.0
 }
