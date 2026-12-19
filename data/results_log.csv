@@ -199,22 +199,15 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-14,1629171,2026-12-17T15:00:00+00:00,Kenya,FKF Premier League,GOR Mahia,Ulinzi Stars,home,1,2,,,void
 2026-12-14,1654615,2026-12-17T12:50:00+00:00,Oman,Sultan Cup,Al-Nahda,Sohar,home,1X,3,,5-0,won
 2026-12-14,1601876,2026-12-17T11:00:00+00:00,Azerbaijan,Premyer Liqa,Sabah FA,Sumqayıt,home,1X,2,,5-0,won
-2026-12-14,1601181,2026-12-18T09:30:00+00:00,Malaysia,Super League,Johor Darul Takzim FC,Sabah FA,home,1,3,,,pending
-2026-12-14,1576043,2026-12-18T19:45:00+00:00,Wales,Premier League,Penybont,Holywell,home,1,3,,,pending
-2026-12-14,1640145,2026-12-18T08:30:00+00:00,Bangladesh,Premier League,Fortis,PWD Sports Club,home,1,2,,,pending
-2026-12-14,1622660,2026-12-18T16:40:00+00:00,Kuwait,Premier League,Al Kuwait,Kazma,home,1X,3,,,pending
-2026-12-14,1564968,2026-12-18T19:45:00+00:00,Northern-Ireland,Championship,Glenavon FC,Ballinamallard United,home,1X,2,,,pending
-2026-12-14,1649313,2026-12-18T13:30:00+00:00,Libya,Premier League,Al-Ittihad,Al Bashaer Club,home,1X,2,,,pending
-2026-12-14,1593192,2026-12-18T17:30:00+00:00,Germany,Frauen Bundesliga,Eintracht Frankfurt W,SC Freiburg W,home,1X,2,,,pending
-2026-12-14,1576036,2026-12-18T19:45:00+00:00,Wales,Premier League,Airbus UK,Llandudno,home,1X,2,,,pending
-2026-12-14,1565335,2026-12-18T18:00:00+00:00,Romania,Liga I,CFR 1907 Cluj,Corvinul Hunedoara,away,X2,3,1.44,,pending
-2026-12-19,1580963,2026-12-19T20:00:00+00:00,France,Feminine Division 1,Lyon W,FC Fleury 91 W,home,1,3,,,pending
-2026-12-19,1657656,2026-12-19T10:15:00+00:00,Lesotho,Premier League,Lijabatho,Limkokwing University,home,1,3,,,pending
-2026-12-19,1645730,2026-12-19T11:00:00+00:00,Syria,Premier League,Damascus Al-Ahli,Al Karama,away,2,3,,,pending
-2026-12-19,1576039,2026-12-19T12:45:00+00:00,Wales,Premier League,Cambrian & Clydach,Haverfordwest County AFC,home,1X,2,1.4,,pending
-2026-12-19,1634159,2026-12-19T17:00:00+00:00,Botswana,Premier League,Galaxy,Tonota,home,1X,2,,,pending
-2026-12-19,1646655,2026-12-19T13:00:00+00:00,India,I-League,Nagaland United,Mohammedan,home,1X,2,,,pending
-2026-12-19,1557096,2026-12-19T15:00:00+00:00,Scotland,League One,Airdrie United,Ross County,away,X2,3,1.2,,pending
+2026-12-14,1601181,2026-12-18T09:30:00+00:00,Malaysia,Super League,Johor Darul Takzim FC,Sabah FA,home,1,3,,4-0,won
+2026-12-14,1576043,2026-12-18T19:45:00+00:00,Wales,Premier League,Penybont,Holywell,home,1,3,,3-2,won
+2026-12-14,1640145,2026-12-18T08:30:00+00:00,Bangladesh,Premier League,Fortis,PWD Sports Club,home,1,2,,2-0,won
+2026-12-14,1622660,2026-12-18T16:40:00+00:00,Kuwait,Premier League,Al Kuwait,Kazma,home,1X,3,,3-2,won
+2026-12-14,1564968,2026-12-18T19:45:00+00:00,Northern-Ireland,Championship,Glenavon FC,Ballinamallard United,home,1X,2,,2-0,won
+2026-12-14,1649313,2026-12-18T13:30:00+00:00,Libya,Premier League,Al-Ittihad,Al Bashaer Club,home,1X,2,,1-0,won
+2026-12-14,1593192,2026-12-18T17:30:00+00:00,Germany,Frauen Bundesliga,Eintracht Frankfurt W,SC Freiburg W,home,1X,2,,3-0,won
+2026-12-14,1576036,2026-12-18T19:45:00+00:00,Wales,Premier League,Airbus UK,Llandudno,home,1X,2,,2-0,won
+2026-12-14,1565335,2026-12-18T18:00:00+00:00,Romania,Liga I,CFR 1907 Cluj,Corvinul Hunedoara,away,X2,3,1.44,1-1,won
 2026-12-20,1657925,2026-12-20T19:30:00+00:00,Suriname,Eerste Divisie,Notch,FC Inter Wanica,home,1,3,,,pending
 2026-12-20,1607070,2026-12-20T13:00:00+00:00,Germany,2. Frauen Bundesliga,SGS Essen W,Carl Zeiss Jena  W,home,1,3,1.74,,pending
 2026-12-20,1650032,2026-12-19T23:00:00+00:00,Antigua-And-Barbuda,Premier Division,Grenades,All Saints United,home,1,3,,,pending
@@ -235,3 +228,8 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-20,1655381,2026-12-20T01:00:00+00:00,Nicaragua,Primera Division,Managua,Real Estelí,home,1X,2,,,pending
 2026-12-20,1648561,2026-12-20T15:30:00+00:00,Burkina-Faso,Ligue 1,Rahimo,ASFB,home,1X,2,,,pending
 2026-12-20,1637759,2026-12-20T12:00:00+00:00,Indonesia,Liga 2,Bekasi City,PSIS Semarang,away,X2,3,,,pending
+2026-12-19,1657656,2026-12-19T10:15:00+00:00,Lesotho,Premier League,Lijabatho,Limkokwing University,home,1,3,,,pending
+2026-12-19,1645730,2026-12-19T11:00:00+00:00,Syria,Premier League,Damascus Al-Ahli,Al Karama,away,2,3,,,pending
+2026-12-19,1576039,2026-12-19T12:45:00+00:00,Wales,Premier League,Cambrian & Clydach,Haverfordwest County AFC,home,1X,2,1.36,,pending
+2026-12-19,1634159,2026-12-19T17:00:00+00:00,Botswana,Premier League,Galaxy,Tonota,home,1X,2,,,pending
+2026-12-19,1646655,2026-12-19T13:00:00+00:00,India,I-League,Nagaland United,Mohammedan,home,1X,2,,,pending
