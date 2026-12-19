@@ -75639,10 +75639,10 @@
  ],
  "notes": [],
  "log": [
-  "ITSS: settled 42 matches",
+  "ITSS: settled 0 matches",
   "2026-12-19: 764 fixtures, 743 not started, 412 in pro leagues and cups",
   "18 picks dropped for odds under 1.2",
-  "ITSS: 616 teams priced (391 odds calls), 47 qualified at 5%+ value",
-  "API calls used: 812, provider says 6952 left today"
+  "ITSS: 616 teams priced (391 odds calls), 7 qualified at 5%+ value",
+  "API calls used: 812, provider says 5871 left today"
  ]
 }
