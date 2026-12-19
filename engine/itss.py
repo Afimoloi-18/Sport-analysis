@@ -239,11 +239,11 @@ def summary():
 OPT_LABEL = {"score": "to score", "dc": "double chance", "win": "to win"}
 
 
-def telegram(q, tz, page_url, limit=15):
+def telegram(q, tz, page_url, limit=80):
     from datetime import datetime
     from zoneinfo import ZoneInfo
     s = summary()
-    lines = [f"<b>🧪 ITSS paper trades</b> (no money) · {len(q)} qualified today"]
+    lines = [f"<b>🧪 ITSS paper trades</b> (NO MONEY, test only) · {len(q)} qualified today"]
     for r in q[:limit]:
         ko = datetime.fromisoformat(r["kickoff"]).astimezone(ZoneInfo(tz)).strftime("%a %H:%M")
         opt = r["best"]
