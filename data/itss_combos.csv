@@ -54,9 +54,11 @@ date,leg1,leg2,odds,p_model,status,result
 2026-12-14,1564321:away:dc,1636446:home:score,1.61,0.6959,settled,lost
 2026-12-14,1584502:home:dc,1555232:away:dc,1.88,0.5918,settled,won
 2026-12-19,1556197:home:score,1635051:away:score,3.06,0.3897,settled,lost
-2026-12-19,1563339:away:score,1580965:home:score,2.84,0.412,pending,
+2026-12-19,1563339:away:score,1580965:home:score,2.84,0.412,settled,lost
 2026-12-19,1649618:home:score,1556194:away:score,2.53,0.4426,settled,lost
-2026-12-20,1607752:away:score,1637758:home:score,2.67,0.4484,pending,
-2026-12-20,1607751:away:score,1598112:away:score,2.56,0.4538,pending,
-2026-12-20,1657473:away:score,1585412:away:score,2.5,0.4605,pending,
-2026-12-20,1575109:away:score,1637026:away:score,2.34,0.4754,pending,
+2026-12-20,1607752:away:score,1637758:home:score,2.67,0.4484,settled,lost
+2026-12-20,1607751:away:score,1598112:away:score,2.56,0.4538,settled,won
+2026-12-20,1657473:away:score,1585412:away:score,2.5,0.4605,settled,won
+2026-12-20,1575109:away:score,1637026:away:score,2.34,0.4754,settled,lost
+2026-12-21,1565341:away:score,1657931:away:score,3.62,0.3365,pending,
+2026-12-21,1633972:home:score,1603646:home:score,2.4,0.4676,pending,
