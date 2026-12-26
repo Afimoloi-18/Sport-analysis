@@ -211,7 +211,7 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-19,1657656,2026-12-19T10:15:00+00:00,Lesotho,Premier League,Lijabatho,Limkokwing University,home,1,3,,1-1,lost
 2026-12-19,1645730,2026-12-19T11:00:00+00:00,Syria,Premier League,Damascus Al-Ahli,Al Karama,away,2,3,,1-1,lost
 2026-12-19,1576039,2026-12-19T12:45:00+00:00,Wales,Premier League,Cambrian & Clydach,Haverfordwest County AFC,home,1X,2,1.36,0-3,lost
-2026-12-19,1634159,2026-12-19T17:00:00+00:00,Botswana,Premier League,Galaxy,Tonota,home,1X,2,,,pending
+2026-12-19,1634159,2026-12-19T17:00:00+00:00,Botswana,Premier League,Galaxy,Tonota,home,1X,2,,2-0,won
 2026-12-19,1646655,2026-12-19T13:00:00+00:00,India,I-League,Nagaland United,Mohammedan,home,1X,2,,,void
 2026-12-20,1607070,2026-12-20T13:00:00+00:00,Germany,2. Frauen Bundesliga,SGS Essen W,Carl Zeiss Jena  W,home,1,3,1.74,5-1,won
 2026-12-20,1650032,2026-12-19T23:00:00+00:00,Antigua-And-Barbuda,Premier Division,Grenades,All Saints United,home,1,3,,6-0,won
@@ -222,9 +222,17 @@ date,fixture_id,kickoff,country,league,home,away,backed,verdict,rules,odds,score
 2026-12-20,1639152,2026-12-20T15:30:00+00:00,Qatar,QSL Cup,Al-Rayyan SC,Al Kharaitiyat,home,1X,2,,2-1,void (red card)
 2026-12-20,1619790,2026-12-20T18:30:00+00:00,Gibraltar,Premier Division,Lincoln Red Imps FC,Mons Calpe,home,1X,2,,3-1,won
 2026-12-20,1655381,2026-12-20T01:00:00+00:00,Nicaragua,Primera Division,Managua,Real Estelí,home,1X,2,1.4,1-2,lost
-2026-12-20,1648561,2026-12-20T15:30:00+00:00,Burkina-Faso,Ligue 1,Rahimo,ASFB,home,1X,2,,,pending
+2026-12-20,1648561,2026-12-20T15:30:00+00:00,Burkina-Faso,Ligue 1,Rahimo,ASFB,home,1X,2,,5-1,won
 2026-12-20,1637759,2026-12-20T12:00:00+00:00,Indonesia,Liga 2,Bekasi City,PSIS Semarang,away,X2,3,1.25,1-2,won
-2026-12-21,1653308,2026-12-21T16:00:00+00:00,Sudan,Sudani Premier League,Al-Hilal Omdurman II,Al Rabita Alsaleem,home,1,2,,,pending
-2026-12-21,1649644,2026-12-23T16:00:00+00:00,Jordan,League,Al Hussein,Shabab Al Ordon,home,1X,2,,,pending
-2026-12-21,1653358,2026-12-24T16:05:00+00:00,Kuwait,Emir Cup,Al Kuwait,Al Fahaheel,home,1,3,,,pending
+2026-12-21,1653308,2026-12-21T16:00:00+00:00,Sudan,Sudani Premier League,Al-Hilal Omdurman II,Al Rabita Alsaleem,home,1,2,,1-0,won
+2026-12-21,1649644,2026-12-23T16:00:00+00:00,Jordan,League,Al Hussein,Shabab Al Ordon,home,1X,2,,1-4,void (red card)
+2026-12-21,1653358,2026-12-24T16:05:00+00:00,Kuwait,Emir Cup,Al Kuwait,Al Fahaheel,home,1,3,,2-0,void (red card)
 2026-12-21,1600799,2026-12-24T15:15:00+00:00,Tanzania,Ligi kuu Bara,Simba,Mbeya City,home,1,3,,,pending
+2026-12-26,1562153,2026-12-26T15:00:00+00:00,Northern-Ireland,Premiership,Coleraine FC,Ballymena United,home,1,3,1.36,,pending
+2026-12-26,1557103,2026-12-26T15:00:00+00:00,Scotland,League One,East Kilbride,Queen of the South,home,1,3,1.29,,pending
+2026-12-26,1585415,2026-12-26T15:00:00+00:00,England,National League,Boreham Wood,Wealdstone,home,1,3,1.29,,pending
+2026-12-26,1556925,2026-12-26T15:00:00+00:00,Scotland,Championship,Partick,Queen's Park,home,1,2,1.25,,pending
+2026-12-26,1631087,2026-12-26T15:00:00+00:00,Ghana,Division One League,Koforidua,Kotoku Royals,home,1,2,,,pending
+2026-12-26,1653318,2026-12-26T16:00:00+00:00,Sudan,Sudani Premier League,Al-Hilal Omdurman II,Al Amir Dongola,home,1,2,,,pending
+2026-12-26,1610689,2026-12-26T11:00:00+00:00,Cambodia,C-League,National Defense,Svay Rieng,away,2,3,,,pending
+2026-12-26,1563348,2026-12-26T12:30:00+00:00,England,Championship,Bolton,Burnley,home,1X,2,1.4,,pending
