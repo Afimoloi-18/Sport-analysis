@@ -1,0 +1,16 @@
+{
+ "day": "2026-12-28",
+ "picks": [],
+ "cuts": [],
+ "notes": [
+  "The data provider refused the request: {\"plan\": \"Free plans do not have access to this season, try from 2022 to 2024.\"}. The free plan may not cover this; see README."
+ ],
+ "log": [
+  "Settling stopped: {\"plan\": \"Free plans do not have access to the Ids parameter.\"}",
+  "ITSS settle stopped: {\"plan\": \"Free plans do not have access to the Ids parameter.\"}",
+  "ITSS: settled 0 matches",
+  "Monday batch: 2026-12-28 to 2027-01-01",
+  "2026-12-28: 113 fixtures, 110 not started, 64 in pro leagues and cups",
+  "API calls used: 4, provider says 94 left today"
+ ]
+}
