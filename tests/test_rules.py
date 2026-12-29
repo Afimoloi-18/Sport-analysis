@@ -77,6 +77,20 @@ class Rules(unittest.TestCase):
         self.assertIsNone(ev["verdict"])
         self.assertIn("points per game", ev["reason"])
 
+    def test_v4_veto_when_common_opponents_favour_opponent(self):
+        # make team 2 better than team 1 against common opponent 10 and 11 -> team 1 must not be backed
+        games = strong_home() + [g("2026-02-25", 2, 10, 1, 0), g("2026-02-26", 2, 11, 1, 0), g("2026-02-27", 2, 12, 1, 0)]  # 1-0s keep team 2 under the goals gate
+        ev = rules.evaluate(FIX, games, dict(CFG, co_veto=True))
+        self.assertTrue(ev["common"]["away_pass"])
+        self.assertIsNone(ev["verdict"])
+        self.assertIn("veto", ev["reason"])
+
+    def test_v4_straight_win_needs_common_opponents(self):
+        ev = rules.evaluate(FIX, strong_home(), dict(CFG, straight_needs_co=True, co_min_shared_upgrade=5))
+        self.assertEqual(ev["verdict"], "1X")  # only 2 shared opponents -> no straight win
+        ev = rules.evaluate(FIX, strong_home(), dict(CFG, straight_needs_co=True, co_min_shared_upgrade=2))
+        self.assertEqual(ev["verdict"], "1")
+
     def test_gate_fail_cuts(self):
         games = [x for x in strong_home()]
         for x in games:  # team 1 home goals -> 1 each, so 1+2+1+1+2 = 7 in last 5

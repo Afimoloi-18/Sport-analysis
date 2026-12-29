@@ -6,7 +6,7 @@ from datetime import date, datetime, timedelta
 from html import escape
 from zoneinfo import ZoneInfo
 
-from engine import itss, ledger, notify, odds, report, rules
+from engine import itss, ledger, notify, odds, report, rules, tickets
 from engine.api import Api, ApiError, BudgetExceeded, PlanError
 from engine.data import Filter, fetch_league_seasons, fetch_standings, fetch_team_previous, fetch_team_season, finished, load_league_types, norm
 
@@ -116,6 +116,8 @@ def main():
                             merged[g["id"]] = g
                     pool = list(merged.values())
                     rc = dict(cfg["rules"], ruleset=cfg.get("ruleset", "v1"))
+                    if rc["ruleset"] == "v4":
+                        rc.update(cfg.get("v4", {}))
                     kw = {}
                     if rc["ruleset"] == "v2" and filt.is_cup(f["league_id"]):
                         kw = cup_tables(api, f, cup_hist, standings_cache, log)
@@ -134,6 +136,14 @@ def main():
                     p["odds"], p["bookmaker"] = odds.pick_odds(api, p["fixture"]["id"], p["eval"]["verdict"])
                 except BudgetExceeded:
                     break
+
+            # v4: only bet what can be priced (the minimum-odds check cannot run without a price)
+            if cfg.get("ruleset") == "v4" and cfg.get("v4", {}).get("require_odds"):
+                unpriced = [p for p in picks if not p.get("odds")]
+                for p in unpriced:
+                    p["eval"]["reason"] = "No odds available yet"
+                    cuts.append(p)
+                picks = [p for p in picks if p.get("odds")]
 
             # drop picks the bookmakers price too short to be worth a leg
             min_odds = cfg.get("min_odds", 0)
@@ -178,8 +188,10 @@ def main():
             fh.write(html)
     open("docs/.nojekyll", "w").close()
 
+    legs = cfg.get("ticket_legs", 5)
+    tix = tickets.build(picks, legs, cfg.get("ticket_max", 4), min_legs=legs) if cfg.get("tickets", True) else []
     if not os.environ.get("ITSS_ONLY"):
-        notify.send(telegram_text(day, tz, picks, st, notes, checked), log)
+        notify.send(telegram_text(day, tz, picks, st, notes, checked) + ticket_text(tix, tz), log)
     if itss_q is not None:
         with open("docs/itss.html", "w") as fh:
             fh.write(itss.render(itss_q, tz))
@@ -206,6 +218,16 @@ def cup_tables(api, f, cup_hist, cache, log):
         if tid in cache.get((lid, season), {}):
             tables[tid] = cache[(lid, season)][tid]
     return {"tables": tables, "team_league": team_league}
+
+
+def ticket_text(tix, tz):
+    if not tix:
+        return ""
+    out = [f"\n<b>🎟 Suggested tickets</b> ({len(tix[0]['legs'])} legs each, equal stakes, never two legs from one match)"]
+    for i, t in enumerate(tix, 1):
+        legs = " + ".join(f'{escape(p["fixture"]["home"] if p["eval"]["backed"] == "home" else p["fixture"]["away"])} {p["eval"]["verdict"]} @{p["odds"]:.2f}' for p in t["legs"])
+        out.append(f"{i}. {legs} = <b>{t['odds']:.2f}</b>")
+    return "\n".join(out)
 
 
 def page_url():

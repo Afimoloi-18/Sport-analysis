@@ -83,12 +83,28 @@ def settle(api, rows, log):
     return rows
 
 
+def real_result(r):
+    """What Betway paid: a red card does not void a bet, so red-card games count as won or lost."""
+    if r["result"] in ("won", "lost"):
+        return r["result"]
+    if r["result"] == "void (red card)" and r.get("score") and "-" in r["score"]:
+        hg, ag = (int(x) for x in r["score"].split("-"))
+        return "won" if won(r["verdict"], hg, ag) else "lost"
+    return None
+
+
 def stats(rows):
-    def rate(sub):
-        s = [r for r in sub if r["result"] in ("won", "lost")]
-        w = sum(1 for r in s if r["result"] == "won")
+    """Main record = real money (red cards counted). 'model_*' = red-card games left out."""
+    def rate(sub, key=real_result):
+        s = [key(r) for r in sub if key(r) in ("won", "lost")]
+        w = s.count("won")
         return {"won": w, "settled": len(s), "pct": round(100 * w / len(s)) if s else None}
 
+    model = lambda r: r["result"] if r["result"] in ("won", "lost") else None
+    by_bet = {}
+    for v in sorted({r["verdict"] for r in rows if r.get("verdict")}):
+        sub = [r for r in rows if r["verdict"] == v]
+        by_bet[v] = dict(rate(sub), roi=roi(sub))
     return {
         "all": rate(rows),
         "home": rate([r for r in rows if r["backed"] == "home"]),
@@ -97,15 +113,17 @@ def stats(rows):
         "1X": rate([r for r in rows if r["verdict"] == "1X"]),
         "X2": rate([r for r in rows if r["verdict"] == "X2"]),
         "roi": roi(rows),
+        "model_all": rate(rows, model),
+        "by_bet": by_bet,
         "pending": sum(1 for r in rows if r["result"] == "pending"),
         "red_void": sum(1 for r in rows if r["result"] == "void (red card)"),
     }
 
 
 def roi(rows):
-    """Return per 1 unit staked on each settled single that has odds, in %."""
-    s = [r for r in rows if r["result"] in ("won", "lost") and r.get("odds")]
+    """Real-money return per 1 unit staked on each settled single that has odds, in % (red cards count)."""
+    s = [(r, real_result(r)) for r in rows if r.get("odds") and real_result(r) in ("won", "lost")]
     if not s:
         return None
-    profit = sum((float(r["odds"]) - 1) if r["result"] == "won" else -1 for r in s)
+    profit = sum((float(r["odds"]) - 1) if res == "won" else -1 for r, res in s)
     return 100 * profit / len(s)

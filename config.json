@@ -111,5 +111,14 @@
   ],
   "ruleset": "v1",
   "itss_min_odds": 1.5,
-  "itss_max_odds": 2.0
+  "itss_max_odds": 2.0,
+  "v4": {
+    "co_veto": true,
+    "straight_needs_co": true,
+    "co_min_shared_upgrade": 2,
+    "require_odds": true
+  },
+  "tickets": true,
+  "ticket_legs": 5,
+  "ticket_max": 4
 }

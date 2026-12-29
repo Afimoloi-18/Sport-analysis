@@ -75,6 +75,10 @@ def _pick_card(i, item, tz):
 </article>"""
 
 
+def _roi(v):
+    return "–" if v is None else f"{v:+.1f}%"
+
+
 def _stat(label, s):
     if not s["settled"]:
         return f'<div class="stat"><b>–</b><span>{e(label)}</span></div>'
@@ -139,7 +143,8 @@ footer{{margin-top:32px;color:var(--muted);font-size:12px}}
 {cards}
 <h2>Track record</h2>
 <div class="stats">{_stat("All picks", stats["all"])}{_stat("Home picks", stats["home"])}{_stat("Away picks", stats["away"])}{_stat("Straight 1", stats["1"])}{_stat("1X", stats["1X"])}{_stat("X2", stats["X2"])}</div>
-<p class="muted" style="font-size:13px;margin:8px 0 0">Return on 1 unit per pick (singles, settled picks with odds): <b>{"–" if stats.get("roi") is None else f'{stats["roi"]:+.0f}%'}</b> · red-card matches void: {stats.get("red_void", 0)}</p>
+<p class="muted" style="font-size:13px;margin:8px 0 0">Real-money record (red cards count, as at the bookmaker). Return on 1 unit per priced pick: <b>{"–" if stats.get("roi") is None else f'{stats["roi"]:+.1f}%'}</b> · model view without the {stats.get("red_void", 0)} red-card games: {stats["model_all"]["won"]}/{stats["model_all"]["settled"]}</p>
+<div class="tablewrap" style="margin-top:8px"><table><thead><tr><th>Bet</th><th>Won</th><th>Hit</th><th>Return</th></tr></thead><tbody>{"".join(f'<tr><td>{e(k)}</td><td>{v["won"]}/{v["settled"]}</td><td>{"–" if v["pct"] is None else str(v["pct"]) + "%"}</td><td>{_roi(v["roi"])}</td></tr>' for k, v in stats.get("by_bet", {}).items())}</tbody></table></div>
 <h2>Recent picks</h2>
 <div class="tablewrap"><table><thead><tr><th>Date</th><th>Match</th><th>Bet</th><th>Score</th><th>Result</th></tr></thead><tbody>{recent_rows}</tbody></table></div>
 <details><summary>Matches cut today ({len(cuts)})</summary>

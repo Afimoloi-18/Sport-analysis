@@ -187,6 +187,18 @@ def evaluate(fixture, games, cfg):
             verdict = "1" if backed == "home" else "2"
             reason = f"Mismatch upgrade: {edge:.2f} points per game stronger"
 
+    # v4 trump card: common opponents (off unless the v4 profile switches these on)
+    if verdict and cfg.get("co_veto"):
+        opp = "away" if backed == "home" else "home"
+        if co[f"{opp}_pass"]:
+            reason = "Common opponents favour the opponent (veto)"
+            verdict, backed = None, None
+    if verdict in ("1", "2") and cfg.get("straight_needs_co"):
+        shared_ok = len(co["rows"]) >= cfg.get("co_min_shared_upgrade", 2)
+        if not (co[f"{backed}_pass"] and shared_ok):
+            verdict = "1X" if backed == "home" else "X2"
+            reason = "Straight win needs common opponents in our favour (2+ shared): double chance instead"
+
     return {
         "verdict": verdict,
         "backed": backed,
@@ -337,7 +349,10 @@ def evaluate_v2(fixture, games, cfg, tables=None, team_league=None):
 
 
 def evaluate_any(fixture, games, cfg, **kw):
-    return evaluate_v2(fixture, games, cfg, **kw) if cfg.get("ruleset") == "v2" else evaluate(fixture, games, cfg)
+    """v1 = current live rules; v4 = v1 + common-opponent veto/upgrade (flags from the v4 profile)."""
+    if cfg.get("ruleset") == "v2":
+        return evaluate_v2(fixture, games, cfg, **kw)
+    return evaluate(fixture, games, cfg)
 
 
 def bet_type_v2(side, fails, avg, cfg):

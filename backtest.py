@@ -61,6 +61,7 @@ def main():
     except (BudgetExceeded, PlanError, ApiError) as ex:
         notes.append(f"Stopped early: {ex}")
 
+    all_matches = list(matches)  # red-card games included: what the bookmaker actually settles
     voided = 0
     try:
         reds = fetch_red_cards(api, [m["f"]["id"] for m in matches])
@@ -71,6 +72,7 @@ def main():
         notes.append(f"Red-card check incomplete: {ex}")
 
     out = analyse(matches)
+    out["ruleset_compare"] = ruleset_compare(all_matches, cfg)
     out["variants"] = variants(matches, R)
     if os.environ.get("BACKTEST_FEATURES"):
         dump_side_features(matches, R)
@@ -211,6 +213,7 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}td,th{{text-align:lef
 <h2>Picks per day</h2><div class="box"><table><tr><th>Day</th><th>Picks</th></tr>{"".join(f"<tr><td>{e(d)}</td><td>{n}</td></tr>" for d, n in o["per_day"].items())}<tr><td><b>Average</b></td><td><b>{o["per_day_summary"]["avg"]}</b> · {o["per_day_summary"]["days_under_12"]} days under 12</td></tr></table></div>
 <h2>Loosening one rule at a time (extra picks it adds)</h2><div class="box"><table><tr><th>Change</th><th>All picks</th><th>Extra picks only</th></tr>{"".join(f'<tr><td>{e(k)}</td><td>{pct(v["picks"])}</td><td>{pct(v["extra"])}</td></tr>' for k, v in o.get("variants", {}).items())}</table></div>
 <h2>Poisson model calibration (predicted vs actual)</h2>{"".join(f'<div class="box" style="margin-bottom:10px"><table><tr><th colspan="3">{e(k)} · {v["n"]} matches · skill vs no model {v["skill_pct"]}%</th></tr><tr><th>Band</th><th>Predicted</th><th>Actual</th></tr>' + "".join(f'<tr><td>{bk["range"]} ({bk["n"]})</td><td>{bk["predicted"]}%</td><td>{bk["actual"]}%</td></tr>' for bk in v["buckets"]) + '</table></div>' for k, v in o.get("calibration", {}).items())}
+<h2>Live rules vs v4 (red cards counted; unseen = last third of days)</h2><div class="box"><table><tr><th>Rules</th><th>Training</th><th>Unseen</th></tr>{"".join(f'<tr><td>{e(k)}</td><td>{pct(v["train"]["all"])} · {v["train"]["per_day"]}/day</td><td>{pct(v["unseen"]["all"])} · {v["unseen"]["per_day"]}/day</td></tr>' for k, v in o.get("ruleset_compare", {}).items() if k != "split_day")}</table></div>
 <h2>Blind-bet baseline (every match)</h2><div class="box"><table>{rows(o['base'])}</table></div>
 <h2>What each rule is worth (sides that passed the goals gate)</h2><div class="box"><table><tr><th>Rule</th><th>Side won</th><th>Side didn't lose</th></tr>{sides}</table></div>
 <h2>Matches we cut: would they have landed?</h2><div class="box"><table><tr><th>Group</th><th>Bet</th><th>Hit rate</th></tr>{cuts}</table></div>
@@ -437,6 +440,30 @@ def dump_side_features(M, R):
             })
     with open("data/side_features.json", "w") as fh:
         json.dump(rows, fh)
+
+
+
+def ruleset_compare(M, cfg):
+    """Live rules (v1) vs v4 on the same matches, red cards counted (real money).
+    Earliest two-thirds of days = training period, last third = unseen test period."""
+    R = cfg["rules"]
+    days = sorted({m["day"] for m in M})
+    cut = days[(2 * len(days)) // 3] if len(days) >= 3 else days[-1]
+    profiles = {"v1 (live)": dict(R), "v4": dict(R, **cfg.get("v4", {}))}
+    out = {"split_day": cut}
+    for name, rc in profiles.items():
+        res = {}
+        for period, sel in (("train", [m for m in M if m["day"] < cut]), ("unseen", [m for m in M if m["day"] >= cut])):
+            picks = []
+            for m in sel:
+                ev = rules.evaluate(m["f"], m["games"], rc)
+                if ev["verdict"]:
+                    picks.append((ev["verdict"], hit(ev["verdict"], m["r"], (m["f"]["hg"], m["f"]["ag"]))))
+            nd = max(len({m["day"] for m in sel}), 1)
+            by = {v: rate([h for vv, h in picks if vv == v]) for v in ("1", "2", "1X", "X2")}
+            res[period] = {"all": rate([h for _, h in picks]), "per_day": round(len(picks) / nd, 1), "by": by}
+        out[name] = res
+    return out
 
 
 if __name__ == "__main__":

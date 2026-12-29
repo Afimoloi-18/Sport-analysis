@@ -29,3 +29,11 @@ Edge cases: if a team played a common opponent twice, the most recent meeting co
 All thresholds and league filters live in `config.json`. Add a league id to `exclude_league_ids` to block a league, or list ids in `include_only_league_ids` to check only those.
 
 The free API plan allows 100 calls a day. One league costs 2 calls (this + last season) and covers every match in it that day, so the biggest leagues are checked first.
+
+## How changes are made (from Dec 2026)
+1. **Rules are frozen for a month at a time.** Changes happen at a scheduled review, not after one good or bad day.
+2. **Every change is tested on days the model has not seen** (backtest `ruleset_compare`: training = first two-thirds of the days, unseen = last third). A change goes live only if it holds up on the unseen days.
+3. **The record is real money:** red-card games count as won or lost, as the bookmaker settles them. The red-card-free view is shown only as a secondary "model view".
+4. **Markets are judged on return, not hit rate.** A bet type stays only if it shows a positive return over 200+ priced bets.
+5. **Profiles:** `ruleset` = `v1` (live). `v4` adds the common-opponent veto, the straight-win-needs-common-opponents rule (2+ shared) and priced-picks-only; it goes live only after it beats v1 on unseen days.
+6. **Tickets:** suggested tickets of 5 legs, equal stakes, never two legs from one match.
