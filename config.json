@@ -99,10 +99,10 @@
   "include_only_league_ids": [],
   "min_picks": 12,
   "top_up_days": 1,
-  "min_odds": 1.2,
+  "min_odds": 0,
   "monday_span_days": 5,
   "include_cups": true,
-  "itss_enabled": true,
+  "itss_enabled": false,
   "itss_min_ev": 0.05,
   "itss_min_prob": 0.5,
   "itss_max_gap": 0.06,
@@ -116,9 +116,10 @@
     "co_veto": true,
     "straight_needs_co": true,
     "co_min_shared_upgrade": 2,
-    "require_odds": true
+    "require_odds": false
   },
   "tickets": true,
   "ticket_legs": 5,
-  "ticket_max": 4
+  "ticket_max": 4,
+  "odds_in_messages": false
 }

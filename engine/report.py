@@ -49,7 +49,7 @@ def _pick_card(i, item, tz):
 <article class="card">
   <div class="top">
     <span class="rank">{i}</span>
-    <span class="badge v{e(ev['verdict']).replace('.', '')}">{e(ev['verdict'])}</span>{f'<span class="odds">@{item["odds"]:.2f}</span>' if item.get("odds") else ""}
+    <span class="badge v{e(ev['verdict']).replace('.', '')}">{e(ev['verdict'])}</span>
     <span class="meta">{_local(f['date'], tz)} · {e(f['country'])} · {e(f['league'])}</span>
   </div>
   <h3><span class="{home_cls}">{e(f['home'])}</span> <span class="vs">v</span> <span class="{away_cls}">{e(f['away'])}</span></h3>

@@ -34,6 +34,6 @@ The free API plan allows 100 calls a day. One league costs 2 calls (this + last 
 1. **Rules are frozen for a month at a time.** Changes happen at a scheduled review, not after one good or bad day.
 2. **Every change is tested on days the model has not seen** (backtest `ruleset_compare`: training = first two-thirds of the days, unseen = last third). A change goes live only if it holds up on the unseen days.
 3. **The record is real money:** red-card games count as won or lost, as the bookmaker settles them. The red-card-free view is shown only as a secondary "model view".
-4. **Markets are judged on return, not hit rate.** A bet type stays only if it shows a positive return over 200+ priced bets.
-5. **Profiles:** `ruleset` = `v1` (live). `v4` adds the common-opponent veto, the straight-win-needs-common-opponents rule (2+ shared) and priced-picks-only; it goes live only after it beats v1 on unseen days.
+4. **Bookmaker odds play no part in choosing picks** (owner's decision, Dec 2026): no minimum odds, no value filter, ITSS paper trading off. Odds are still logged quietly after selection as a scoreboard only, so profitability can be checked.
+5. **Profiles:** `ruleset` = `v1` (live). `v4` adds the common-opponent veto and the straight-win-needs-common-opponents rule (2+ shared); it goes live only after it beats v1 on unseen days.
 6. **Tickets:** suggested tickets of 5 legs, equal stakes, never two legs from one match.

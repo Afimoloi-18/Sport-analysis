@@ -1,13 +1,13 @@
 """Suggested tickets: small accumulators only (bookmaker margin compounds with every leg).
 
-- priced picks only (odds known), each match used once
+- picks in our own rank order, each match used once (bookmaker odds not used)
 - `max_legs` legs per ticket (5 by the owner's choice), only full tickets, at most `max_tickets` tickets
 - snake draft in rank order, so every ticket gets one of the strongest picks
 """
 
 
 def build(picks, max_legs=3, max_tickets=4, min_legs=2):
-    priced = [p for p in picks if p.get("odds")]
+    priced = list(picks)  # chosen by our own rules and ranking; bookmaker prices play no part
     n = min(max_tickets, len(priced) // min_legs)
     if n == 0:
         return []
@@ -37,6 +37,6 @@ def build(picks, max_legs=3, max_tickets=4, min_legs=2):
         if len(t) >= min_legs:
             odds = 1.0
             for p in t:
-                odds *= p["odds"]
-            out.append({"legs": t, "odds": round(odds, 2)})
+                odds = odds * p["odds"] if p.get("odds") and odds else None
+            out.append({"legs": t, "odds": round(odds, 2) if odds else None})
     return out

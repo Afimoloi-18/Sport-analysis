@@ -12,8 +12,10 @@ from engine.data import Filter, fetch_league_seasons, fetch_standings, fetch_tea
 
 
 def main():
+    global SHOW_ODDS
     with open("config.json") as fh:
         cfg = json.load(fh)
+    SHOW_ODDS = cfg.get("odds_in_messages", False)
     tz = cfg["timezone"]
     day = os.environ.get("RUN_DATE") or datetime.now(ZoneInfo(tz)).date().isoformat()
     notes, lines = [], []
@@ -220,13 +222,16 @@ def cup_tables(api, f, cup_hist, cache, log):
     return {"tables": tables, "team_league": team_league}
 
 
+SHOW_ODDS = False  # set from config in main(); odds are never used to choose picks
+
+
 def ticket_text(tix, tz):
     if not tix:
         return ""
     out = [f"\n<b>🎟 Suggested tickets</b> ({len(tix[0]['legs'])} legs each, equal stakes, never two legs from one match)"]
     for i, t in enumerate(tix, 1):
-        legs = " + ".join(f'{escape(p["fixture"]["home"] if p["eval"]["backed"] == "home" else p["fixture"]["away"])} {p["eval"]["verdict"]} @{p["odds"]:.2f}' for p in t["legs"])
-        out.append(f"{i}. {legs} = <b>{t['odds']:.2f}</b>")
+        legs = " + ".join(f'{escape(p["fixture"]["home"] if p["eval"]["backed"] == "home" else p["fixture"]["away"])} {p["eval"]["verdict"]}' for p in t["legs"])
+        out.append(f"{i}. {legs}")
     return "\n".join(out)
 
 
@@ -250,13 +255,13 @@ def telegram_text(day, tz, picks, st, notes, checked):
                 h = f"<b>{h}</b>"
             else:
                 a = f"<b>{a}</b>"
-            od = f' @{p["odds"]:.2f}' if p.get("odds") else ""
+            od = f' @{p["odds"]:.2f}' if p.get("odds") and SHOW_ODDS else ""
             out.append(f'{i}. <b>{ev["verdict"]}</b>{od} · {h} v {a} · {ko} · {escape(f["country"])} ({ev[ev["backed"]]["score"]}/3)')
     else:
         out.append(f"No match passed the rules today ({checked} checked).")
     a = st["all"]
     if a["settled"]:
-        roi = f' · return {st["roi"]:+.0f}%' if st.get("roi") is not None else ""
+        roi = f' · return {st["roi"]:+.0f}%' if st.get("roi") is not None and SHOW_ODDS else ""
         out.append(f'\nTrack record: {a["won"]}/{a["settled"]} ({a["pct"]}%){roi} · home {st["home"]["won"]}/{st["home"]["settled"]} · away {st["away"]["won"]}/{st["away"]["settled"]}')
     for n in notes:
         out.append(f"⚠️ {escape(n)}")
